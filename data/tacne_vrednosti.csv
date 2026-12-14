@@ -1,0 +1,1001 @@
+id,prava_kategorija,prava_opstina
+OG-00001,magacin,Novi Beograd
+OG-00002,ketering,Mladenovac
+OG-00003,gradiliste,Surčin
+OG-00004,selidbe,Stari grad
+OG-00005,utovar-istovar,Voždovac
+OG-00006,sezonski,Barajevo
+OG-00007,selidbe,Grocka
+OG-00008,gradiliste,Pančevo
+OG-00009,magacin,Zemun
+OG-00010,ostalo,Voždovac
+OG-00011,aerodrom,Surčin
+OG-00012,ketering,Novi Beograd
+OG-00013,ostalo,Pančevo
+OG-00014,magacin,Pančevo
+OG-00015,ketering,Novi Beograd
+OG-00016,ketering,Stari grad
+OG-00017,aerodrom,Surčin
+OG-00018,selidbe,Sopot
+OG-00019,selidbe,Mladenovac
+OG-00020,gradiliste,Mladenovac
+OG-00021,magacin,Pančevo
+OG-00022,sezonski,Obrenovac
+OG-00023,sezonski,Barajevo
+OG-00024,magacin,Palilula
+OG-00025,ostalo,Savski venac
+OG-00026,gradiliste,Zemun
+OG-00027,utovar-istovar,Vračar
+OG-00028,utovar-istovar,Mladenovac
+OG-00029,ostalo,Stari grad
+OG-00030,aerodrom,Surčin
+OG-00031,magacin,Mladenovac
+OG-00032,selidbe,Savski venac
+OG-00033,ostalo,Pančevo
+OG-00034,sezonski,Mladenovac
+OG-00035,selidbe,Palilula
+OG-00036,selidbe,Voždovac
+OG-00037,ketering,Novi Beograd
+OG-00038,ketering,Lazarevac
+OG-00039,selidbe,Palilula
+OG-00040,sezonski,Obrenovac
+OG-00041,utovar-istovar,Stari grad
+OG-00042,selidbe,Novi Beograd
+OG-00043,gradiliste,Mladenovac
+OG-00044,drva,Rakovica
+OG-00045,sezonski,Grocka
+OG-00046,utovar-istovar,Pančevo
+OG-00047,selidbe,Surčin
+OG-00048,utovar-istovar,Mladenovac
+OG-00049,utovar-istovar,Lazarevac
+OG-00050,sezonski,Barajevo
+OG-00051,ketering,Novi Beograd
+OG-00052,gradiliste,Novi Beograd
+OG-00053,utovar-istovar,Stara Pazova
+OG-00054,utovar-istovar,Surčin
+OG-00055,magacin,Savski venac
+OG-00056,selidbe,Barajevo
+OG-00057,ostalo,Surčin
+OG-00058,utovar-istovar,Grocka
+OG-00059,ostalo,Zvezdara
+OG-00060,gradiliste,Obrenovac
+OG-00061,ketering,Lazarevac
+OG-00062,sezonski,Barajevo
+OG-00063,aerodrom,Surčin
+OG-00064,ketering,Voždovac
+OG-00065,drva,Lazarevac
+OG-00066,selidbe,Zemun
+OG-00067,ketering,Barajevo
+OG-00068,selidbe,Obrenovac
+OG-00069,magacin,Stara Pazova
+OG-00070,magacin,Voždovac
+OG-00071,utovar-istovar,Rakovica
+OG-00072,gradiliste,Mladenovac
+OG-00073,gradiliste,Novi Beograd
+OG-00074,ostalo,Stari grad
+OG-00075,gradiliste,Pančevo
+OG-00076,ketering,Novi Beograd
+OG-00077,selidbe,Savski venac
+OG-00078,ostalo,Pančevo
+OG-00079,ketering,Barajevo
+OG-00080,utovar-istovar,Vračar
+OG-00081,ostalo,Barajevo
+OG-00082,ketering,Stara Pazova
+OG-00083,ketering,Lazarevac
+OG-00084,magacin,Rakovica
+OG-00085,selidbe,Stara Pazova
+OG-00086,ketering,Čukarica
+OG-00087,ketering,Pančevo
+OG-00088,utovar-istovar,Savski venac
+OG-00089,utovar-istovar,Stara Pazova
+OG-00090,sezonski,Mladenovac
+OG-00091,ketering,Voždovac
+OG-00092,drva,Sopot
+OG-00093,selidbe,Palilula
+OG-00094,ketering,Vračar
+OG-00095,magacin,Zemun
+OG-00096,utovar-istovar,Zvezdara
+OG-00097,aerodrom,Surčin
+OG-00098,ketering,Obrenovac
+OG-00099,gradiliste,Voždovac
+OG-00100,gradiliste,Čukarica
+OG-00101,utovar-istovar,Grocka
+OG-00102,magacin,Vračar
+OG-00103,utovar-istovar,Lazarevac
+OG-00104,utovar-istovar,Zvezdara
+OG-00105,utovar-istovar,Mladenovac
+OG-00106,utovar-istovar,Obrenovac
+OG-00107,ketering,Čukarica
+OG-00108,utovar-istovar,Rakovica
+OG-00109,selidbe,Grocka
+OG-00110,gradiliste,Novi Beograd
+OG-00111,utovar-istovar,Stari grad
+OG-00112,magacin,Mladenovac
+OG-00113,gradiliste,Rakovica
+OG-00114,sezonski,Sopot
+OG-00115,aerodrom,Surčin
+OG-00116,ostalo,Voždovac
+OG-00117,selidbe,Savski venac
+OG-00118,utovar-istovar,Palilula
+OG-00119,gradiliste,Rakovica
+OG-00120,utovar-istovar,Rakovica
+OG-00121,utovar-istovar,Savski venac
+OG-00122,ostalo,Novi Beograd
+OG-00123,utovar-istovar,Palilula
+OG-00124,gradiliste,Zvezdara
+OG-00125,utovar-istovar,Surčin
+OG-00126,sezonski,Obrenovac
+OG-00127,magacin,Novi Beograd
+OG-00128,ketering,Palilula
+OG-00129,utovar-istovar,Obrenovac
+OG-00130,gradiliste,Palilula
+OG-00131,gradiliste,Zvezdara
+OG-00132,ostalo,Zemun
+OG-00133,ostalo,Voždovac
+OG-00134,aerodrom,Surčin
+OG-00135,utovar-istovar,Novi Beograd
+OG-00136,utovar-istovar,Voždovac
+OG-00137,ketering,Obrenovac
+OG-00138,selidbe,Sopot
+OG-00139,ketering,Savski venac
+OG-00140,selidbe,Surčin
+OG-00141,magacin,Pančevo
+OG-00142,ostalo,Lazarevac
+OG-00143,ketering,Savski venac
+OG-00144,gradiliste,Lazarevac
+OG-00145,utovar-istovar,Surčin
+OG-00146,drva,Lazarevac
+OG-00147,utovar-istovar,Savski venac
+OG-00148,magacin,Pančevo
+OG-00149,sezonski,Sopot
+OG-00150,utovar-istovar,Mladenovac
+OG-00151,ketering,Mladenovac
+OG-00152,ketering,Mladenovac
+OG-00153,ketering,Lazarevac
+OG-00154,aerodrom,Surčin
+OG-00155,aerodrom,Surčin
+OG-00156,utovar-istovar,Pančevo
+OG-00157,ketering,Pančevo
+OG-00158,ketering,Mladenovac
+OG-00159,drva,Sopot
+OG-00160,drva,Grocka
+OG-00161,magacin,Sopot
+OG-00162,selidbe,Pančevo
+OG-00163,ketering,Novi Beograd
+OG-00164,utovar-istovar,Palilula
+OG-00165,sezonski,Obrenovac
+OG-00166,aerodrom,Surčin
+OG-00167,utovar-istovar,Mladenovac
+OG-00168,utovar-istovar,Pančevo
+OG-00169,utovar-istovar,Voždovac
+OG-00170,magacin,Zemun
+OG-00171,magacin,Savski venac
+OG-00172,selidbe,Barajevo
+OG-00173,ostalo,Stara Pazova
+OG-00174,drva,Grocka
+OG-00175,sezonski,Sopot
+OG-00176,selidbe,Savski venac
+OG-00177,ketering,Rakovica
+OG-00178,gradiliste,Grocka
+OG-00179,drva,Barajevo
+OG-00180,selidbe,Surčin
+OG-00181,magacin,Zvezdara
+OG-00182,magacin,Mladenovac
+OG-00183,ketering,Barajevo
+OG-00184,drva,Barajevo
+OG-00185,ketering,Čukarica
+OG-00186,utovar-istovar,Palilula
+OG-00187,selidbe,Čukarica
+OG-00188,selidbe,Rakovica
+OG-00189,sezonski,Barajevo
+OG-00190,utovar-istovar,Sopot
+OG-00191,gradiliste,Stari grad
+OG-00192,ketering,Stari grad
+OG-00193,magacin,Zvezdara
+OG-00194,gradiliste,Zemun
+OG-00195,gradiliste,Pančevo
+OG-00196,drva,Grocka
+OG-00197,gradiliste,Grocka
+OG-00198,ostalo,Stara Pazova
+OG-00199,ketering,Obrenovac
+OG-00200,utovar-istovar,Mladenovac
+OG-00201,utovar-istovar,Novi Beograd
+OG-00202,gradiliste,Vračar
+OG-00203,magacin,Surčin
+OG-00204,gradiliste,Zvezdara
+OG-00205,selidbe,Mladenovac
+OG-00206,gradiliste,Grocka
+OG-00207,magacin,Zvezdara
+OG-00208,ketering,Stari grad
+OG-00209,selidbe,Vračar
+OG-00210,magacin,Mladenovac
+OG-00211,ostalo,Zvezdara
+OG-00212,utovar-istovar,Savski venac
+OG-00213,magacin,Zvezdara
+OG-00214,utovar-istovar,Zemun
+OG-00215,drva,Sopot
+OG-00216,gradiliste,Stara Pazova
+OG-00217,magacin,Zvezdara
+OG-00218,magacin,Grocka
+OG-00219,ketering,Obrenovac
+OG-00220,drva,Rakovica
+OG-00221,selidbe,Grocka
+OG-00222,aerodrom,Surčin
+OG-00223,selidbe,Novi Beograd
+OG-00224,utovar-istovar,Stara Pazova
+OG-00225,ostalo,Stari grad
+OG-00226,utovar-istovar,Savski venac
+OG-00227,ketering,Zvezdara
+OG-00228,ostalo,Novi Beograd
+OG-00229,utovar-istovar,Stara Pazova
+OG-00230,aerodrom,Surčin
+OG-00231,utovar-istovar,Čukarica
+OG-00232,gradiliste,Barajevo
+OG-00233,ostalo,Mladenovac
+OG-00234,ostalo,Rakovica
+OG-00235,utovar-istovar,Barajevo
+OG-00236,ostalo,Zvezdara
+OG-00237,magacin,Zemun
+OG-00238,ketering,Obrenovac
+OG-00239,utovar-istovar,Vračar
+OG-00240,magacin,Rakovica
+OG-00241,aerodrom,Surčin
+OG-00242,magacin,Grocka
+OG-00243,ostalo,Sopot
+OG-00244,sezonski,Obrenovac
+OG-00245,utovar-istovar,Surčin
+OG-00246,utovar-istovar,Novi Beograd
+OG-00247,magacin,Zvezdara
+OG-00248,aerodrom,Surčin
+OG-00249,ostalo,Zvezdara
+OG-00250,ostalo,Zvezdara
+OG-00251,utovar-istovar,Zvezdara
+OG-00252,ketering,Voždovac
+OG-00253,utovar-istovar,Rakovica
+OG-00254,magacin,Vračar
+OG-00255,utovar-istovar,Savski venac
+OG-00256,ostalo,Stari grad
+OG-00257,gradiliste,Rakovica
+OG-00258,ketering,Sopot
+OG-00259,ostalo,Savski venac
+OG-00260,utovar-istovar,Obrenovac
+OG-00261,aerodrom,Surčin
+OG-00262,utovar-istovar,Mladenovac
+OG-00263,ketering,Palilula
+OG-00264,utovar-istovar,Stara Pazova
+OG-00265,utovar-istovar,Stara Pazova
+OG-00266,utovar-istovar,Zemun
+OG-00267,aerodrom,Surčin
+OG-00268,magacin,Obrenovac
+OG-00269,gradiliste,Savski venac
+OG-00270,utovar-istovar,Barajevo
+OG-00271,ketering,Grocka
+OG-00272,drva,Barajevo
+OG-00273,aerodrom,Surčin
+OG-00274,utovar-istovar,Obrenovac
+OG-00275,aerodrom,Surčin
+OG-00276,sezonski,Barajevo
+OG-00277,sezonski,Sopot
+OG-00278,utovar-istovar,Palilula
+OG-00279,aerodrom,Surčin
+OG-00280,utovar-istovar,Stari grad
+OG-00281,ketering,Obrenovac
+OG-00282,magacin,Rakovica
+OG-00283,selidbe,Zvezdara
+OG-00284,drva,Rakovica
+OG-00285,ketering,Surčin
+OG-00286,selidbe,Mladenovac
+OG-00287,ketering,Pančevo
+OG-00288,utovar-istovar,Palilula
+OG-00289,aerodrom,Surčin
+OG-00290,utovar-istovar,Zvezdara
+OG-00291,ketering,Obrenovac
+OG-00292,utovar-istovar,Stari grad
+OG-00293,utovar-istovar,Grocka
+OG-00294,drva,Čukarica
+OG-00295,utovar-istovar,Mladenovac
+OG-00296,aerodrom,Surčin
+OG-00297,magacin,Čukarica
+OG-00298,drva,Barajevo
+OG-00299,utovar-istovar,Voždovac
+OG-00300,selidbe,Sopot
+OG-00301,sezonski,Mladenovac
+OG-00302,utovar-istovar,Barajevo
+OG-00303,ostalo,Rakovica
+OG-00304,aerodrom,Surčin
+OG-00305,magacin,Obrenovac
+OG-00306,ketering,Zvezdara
+OG-00307,utovar-istovar,Zvezdara
+OG-00308,ketering,Voždovac
+OG-00309,drva,Čukarica
+OG-00310,utovar-istovar,Stara Pazova
+OG-00311,sezonski,Sopot
+OG-00312,magacin,Savski venac
+OG-00313,aerodrom,Surčin
+OG-00314,sezonski,Mladenovac
+OG-00315,ketering,Zvezdara
+OG-00316,sezonski,Barajevo
+OG-00317,aerodrom,Surčin
+OG-00318,ketering,Voždovac
+OG-00319,utovar-istovar,Surčin
+OG-00320,ostalo,Pančevo
+OG-00321,selidbe,Palilula
+OG-00322,ostalo,Sopot
+OG-00323,ketering,Zvezdara
+OG-00324,magacin,Savski venac
+OG-00325,utovar-istovar,Voždovac
+OG-00326,selidbe,Vračar
+OG-00327,selidbe,Sopot
+OG-00328,ostalo,Mladenovac
+OG-00329,drva,Barajevo
+OG-00330,selidbe,Vračar
+OG-00331,sezonski,Barajevo
+OG-00332,ketering,Surčin
+OG-00333,ostalo,Savski venac
+OG-00334,utovar-istovar,Grocka
+OG-00335,selidbe,Zemun
+OG-00336,utovar-istovar,Barajevo
+OG-00337,gradiliste,Palilula
+OG-00338,ketering,Obrenovac
+OG-00339,ketering,Stara Pazova
+OG-00340,sezonski,Sopot
+OG-00341,sezonski,Grocka
+OG-00342,gradiliste,Zvezdara
+OG-00343,utovar-istovar,Palilula
+OG-00344,gradiliste,Stara Pazova
+OG-00345,selidbe,Barajevo
+OG-00346,drva,Sopot
+OG-00347,utovar-istovar,Novi Beograd
+OG-00348,gradiliste,Lazarevac
+OG-00349,sezonski,Grocka
+OG-00350,selidbe,Lazarevac
+OG-00351,utovar-istovar,Obrenovac
+OG-00352,magacin,Stara Pazova
+OG-00353,magacin,Palilula
+OG-00354,drva,Rakovica
+OG-00355,ketering,Lazarevac
+OG-00356,magacin,Stari grad
+OG-00357,utovar-istovar,Surčin
+OG-00358,aerodrom,Surčin
+OG-00359,drva,Grocka
+OG-00360,gradiliste,Mladenovac
+OG-00361,selidbe,Zemun
+OG-00362,ketering,Mladenovac
+OG-00363,ostalo,Barajevo
+OG-00364,utovar-istovar,Stara Pazova
+OG-00365,magacin,Voždovac
+OG-00366,ketering,Voždovac
+OG-00367,drva,Grocka
+OG-00368,magacin,Zvezdara
+OG-00369,ostalo,Vračar
+OG-00370,utovar-istovar,Stari grad
+OG-00371,sezonski,Barajevo
+OG-00372,magacin,Čukarica
+OG-00373,ostalo,Obrenovac
+OG-00374,sezonski,Grocka
+OG-00375,gradiliste,Zemun
+OG-00376,selidbe,Obrenovac
+OG-00377,sezonski,Mladenovac
+OG-00378,ketering,Obrenovac
+OG-00379,utovar-istovar,Sopot
+OG-00380,ketering,Mladenovac
+OG-00381,selidbe,Zvezdara
+OG-00382,sezonski,Grocka
+OG-00383,drva,Rakovica
+OG-00384,aerodrom,Surčin
+OG-00385,magacin,Stara Pazova
+OG-00386,utovar-istovar,Rakovica
+OG-00387,ketering,Zemun
+OG-00388,utovar-istovar,Barajevo
+OG-00389,gradiliste,Surčin
+OG-00390,utovar-istovar,Obrenovac
+OG-00391,sezonski,Obrenovac
+OG-00392,selidbe,Pančevo
+OG-00393,sezonski,Obrenovac
+OG-00394,utovar-istovar,Lazarevac
+OG-00395,ostalo,Lazarevac
+OG-00396,sezonski,Barajevo
+OG-00397,aerodrom,Surčin
+OG-00398,utovar-istovar,Barajevo
+OG-00399,magacin,Vračar
+OG-00400,drva,Rakovica
+OG-00401,utovar-istovar,Čukarica
+OG-00402,sezonski,Sopot
+OG-00403,utovar-istovar,Stari grad
+OG-00404,ketering,Obrenovac
+OG-00405,gradiliste,Savski venac
+OG-00406,sezonski,Grocka
+OG-00407,utovar-istovar,Savski venac
+OG-00408,utovar-istovar,Zvezdara
+OG-00409,gradiliste,Mladenovac
+OG-00410,ostalo,Pančevo
+OG-00411,gradiliste,Stari grad
+OG-00412,ostalo,Zvezdara
+OG-00413,ostalo,Stara Pazova
+OG-00414,magacin,Savski venac
+OG-00415,aerodrom,Surčin
+OG-00416,utovar-istovar,Sopot
+OG-00417,aerodrom,Surčin
+OG-00418,utovar-istovar,Vračar
+OG-00419,ostalo,Voždovac
+OG-00420,magacin,Vračar
+OG-00421,magacin,Stara Pazova
+OG-00422,drva,Sopot
+OG-00423,utovar-istovar,Grocka
+OG-00424,gradiliste,Palilula
+OG-00425,magacin,Stara Pazova
+OG-00426,utovar-istovar,Stari grad
+OG-00427,utovar-istovar,Stara Pazova
+OG-00428,ostalo,Palilula
+OG-00429,utovar-istovar,Vračar
+OG-00430,selidbe,Stari grad
+OG-00431,utovar-istovar,Savski venac
+OG-00432,selidbe,Vračar
+OG-00433,magacin,Vračar
+OG-00434,ostalo,Savski venac
+OG-00435,ketering,Pančevo
+OG-00436,sezonski,Obrenovac
+OG-00437,ketering,Voždovac
+OG-00438,drva,Barajevo
+OG-00439,ostalo,Stara Pazova
+OG-00440,ketering,Stara Pazova
+OG-00441,sezonski,Mladenovac
+OG-00442,selidbe,Voždovac
+OG-00443,ketering,Stari grad
+OG-00444,utovar-istovar,Rakovica
+OG-00445,ketering,Palilula
+OG-00446,gradiliste,Stari grad
+OG-00447,utovar-istovar,Grocka
+OG-00448,gradiliste,Stari grad
+OG-00449,aerodrom,Surčin
+OG-00450,selidbe,Obrenovac
+OG-00451,gradiliste,Savski venac
+OG-00452,sezonski,Obrenovac
+OG-00453,utovar-istovar,Lazarevac
+OG-00454,drva,Grocka
+OG-00455,sezonski,Mladenovac
+OG-00456,aerodrom,Surčin
+OG-00457,ketering,Novi Beograd
+OG-00458,utovar-istovar,Obrenovac
+OG-00459,gradiliste,Pančevo
+OG-00460,gradiliste,Palilula
+OG-00461,gradiliste,Lazarevac
+OG-00462,selidbe,Čukarica
+OG-00463,selidbe,Vračar
+OG-00464,magacin,Čukarica
+OG-00465,drva,Rakovica
+OG-00466,drva,Lazarevac
+OG-00467,gradiliste,Rakovica
+OG-00468,utovar-istovar,Zvezdara
+OG-00469,gradiliste,Grocka
+OG-00470,ostalo,Zvezdara
+OG-00471,ostalo,Barajevo
+OG-00472,drva,Lazarevac
+OG-00473,utovar-istovar,Grocka
+OG-00474,magacin,Rakovica
+OG-00475,drva,Sopot
+OG-00476,selidbe,Grocka
+OG-00477,aerodrom,Surčin
+OG-00478,sezonski,Mladenovac
+OG-00479,sezonski,Mladenovac
+OG-00480,gradiliste,Zvezdara
+OG-00481,sezonski,Mladenovac
+OG-00482,aerodrom,Surčin
+OG-00483,gradiliste,Stara Pazova
+OG-00484,selidbe,Barajevo
+OG-00485,magacin,Vračar
+OG-00486,ostalo,Barajevo
+OG-00487,ostalo,Vračar
+OG-00488,ketering,Vračar
+OG-00489,magacin,Pančevo
+OG-00490,drva,Sopot
+OG-00491,utovar-istovar,Surčin
+OG-00492,utovar-istovar,Surčin
+OG-00493,selidbe,Vračar
+OG-00494,utovar-istovar,Palilula
+OG-00495,selidbe,Sopot
+OG-00496,magacin,Palilula
+OG-00497,magacin,Grocka
+OG-00498,aerodrom,Surčin
+OG-00499,utovar-istovar,Zvezdara
+OG-00500,ostalo,Barajevo
+OG-00501,utovar-istovar,Stara Pazova
+OG-00502,utovar-istovar,Zvezdara
+OG-00503,utovar-istovar,Rakovica
+OG-00504,ketering,Zemun
+OG-00505,magacin,Novi Beograd
+OG-00506,utovar-istovar,Zvezdara
+OG-00507,ostalo,Pančevo
+OG-00508,drva,Lazarevac
+OG-00509,sezonski,Grocka
+OG-00510,ostalo,Palilula
+OG-00511,selidbe,Zvezdara
+OG-00512,gradiliste,Obrenovac
+OG-00513,gradiliste,Pančevo
+OG-00514,utovar-istovar,Obrenovac
+OG-00515,gradiliste,Surčin
+OG-00516,sezonski,Barajevo
+OG-00517,gradiliste,Grocka
+OG-00518,ketering,Rakovica
+OG-00519,magacin,Palilula
+OG-00520,drva,Grocka
+OG-00521,utovar-istovar,Mladenovac
+OG-00522,ostalo,Grocka
+OG-00523,drva,Sopot
+OG-00524,sezonski,Barajevo
+OG-00525,sezonski,Grocka
+OG-00526,ketering,Čukarica
+OG-00527,ketering,Rakovica
+OG-00528,ketering,Pančevo
+OG-00529,utovar-istovar,Novi Beograd
+OG-00530,utovar-istovar,Stara Pazova
+OG-00531,ketering,Zvezdara
+OG-00532,selidbe,Pančevo
+OG-00533,selidbe,Zvezdara
+OG-00534,selidbe,Sopot
+OG-00535,magacin,Voždovac
+OG-00536,sezonski,Sopot
+OG-00537,utovar-istovar,Pančevo
+OG-00538,magacin,Stara Pazova
+OG-00539,utovar-istovar,Obrenovac
+OG-00540,utovar-istovar,Grocka
+OG-00541,gradiliste,Palilula
+OG-00542,utovar-istovar,Pančevo
+OG-00543,gradiliste,Pančevo
+OG-00544,ketering,Rakovica
+OG-00545,magacin,Palilula
+OG-00546,utovar-istovar,Zemun
+OG-00547,magacin,Rakovica
+OG-00548,utovar-istovar,Lazarevac
+OG-00549,sezonski,Grocka
+OG-00550,sezonski,Grocka
+OG-00551,gradiliste,Mladenovac
+OG-00552,magacin,Mladenovac
+OG-00553,utovar-istovar,Mladenovac
+OG-00554,ketering,Voždovac
+OG-00555,ketering,Savski venac
+OG-00556,ketering,Barajevo
+OG-00557,utovar-istovar,Surčin
+OG-00558,ketering,Obrenovac
+OG-00559,aerodrom,Surčin
+OG-00560,ostalo,Barajevo
+OG-00561,ketering,Lazarevac
+OG-00562,ketering,Zemun
+OG-00563,magacin,Rakovica
+OG-00564,sezonski,Barajevo
+OG-00565,drva,Rakovica
+OG-00566,selidbe,Vračar
+OG-00567,gradiliste,Novi Beograd
+OG-00568,sezonski,Sopot
+OG-00569,gradiliste,Lazarevac
+OG-00570,ostalo,Rakovica
+OG-00571,utovar-istovar,Zvezdara
+OG-00572,gradiliste,Grocka
+OG-00573,selidbe,Čukarica
+OG-00574,gradiliste,Savski venac
+OG-00575,gradiliste,Lazarevac
+OG-00576,aerodrom,Surčin
+OG-00577,utovar-istovar,Pančevo
+OG-00578,drva,Barajevo
+OG-00579,selidbe,Barajevo
+OG-00580,utovar-istovar,Zemun
+OG-00581,aerodrom,Surčin
+OG-00582,magacin,Palilula
+OG-00583,magacin,Pančevo
+OG-00584,ketering,Stari grad
+OG-00585,utovar-istovar,Grocka
+OG-00586,gradiliste,Stara Pazova
+OG-00587,ketering,Surčin
+OG-00588,ketering,Palilula
+OG-00589,magacin,Lazarevac
+OG-00590,utovar-istovar,Surčin
+OG-00591,utovar-istovar,Stara Pazova
+OG-00592,ketering,Surčin
+OG-00593,magacin,Surčin
+OG-00594,ostalo,Rakovica
+OG-00595,utovar-istovar,Rakovica
+OG-00596,utovar-istovar,Barajevo
+OG-00597,utovar-istovar,Sopot
+OG-00598,drva,Grocka
+OG-00599,utovar-istovar,Zvezdara
+OG-00600,magacin,Grocka
+OG-00601,drva,Sopot
+OG-00602,magacin,Palilula
+OG-00603,aerodrom,Surčin
+OG-00604,ketering,Čukarica
+OG-00605,sezonski,Obrenovac
+OG-00606,aerodrom,Surčin
+OG-00607,ostalo,Mladenovac
+OG-00608,drva,Lazarevac
+OG-00609,ketering,Stara Pazova
+OG-00610,drva,Grocka
+OG-00611,ketering,Surčin
+OG-00612,utovar-istovar,Palilula
+OG-00613,gradiliste,Lazarevac
+OG-00614,ketering,Zvezdara
+OG-00615,ketering,Savski venac
+OG-00616,utovar-istovar,Grocka
+OG-00617,selidbe,Čukarica
+OG-00618,utovar-istovar,Zemun
+OG-00619,gradiliste,Palilula
+OG-00620,magacin,Sopot
+OG-00621,sezonski,Barajevo
+OG-00622,selidbe,Rakovica
+OG-00623,utovar-istovar,Surčin
+OG-00624,drva,Barajevo
+OG-00625,aerodrom,Surčin
+OG-00626,utovar-istovar,Zvezdara
+OG-00627,sezonski,Grocka
+OG-00628,ostalo,Zemun
+OG-00629,magacin,Stara Pazova
+OG-00630,selidbe,Zemun
+OG-00631,ostalo,Novi Beograd
+OG-00632,ketering,Rakovica
+OG-00633,utovar-istovar,Voždovac
+OG-00634,sezonski,Mladenovac
+OG-00635,ostalo,Obrenovac
+OG-00636,drva,Barajevo
+OG-00637,utovar-istovar,Lazarevac
+OG-00638,magacin,Mladenovac
+OG-00639,utovar-istovar,Surčin
+OG-00640,ketering,Novi Beograd
+OG-00641,utovar-istovar,Surčin
+OG-00642,drva,Rakovica
+OG-00643,selidbe,Čukarica
+OG-00644,utovar-istovar,Barajevo
+OG-00645,utovar-istovar,Obrenovac
+OG-00646,utovar-istovar,Mladenovac
+OG-00647,sezonski,Obrenovac
+OG-00648,ostalo,Stari grad
+OG-00649,sezonski,Mladenovac
+OG-00650,magacin,Barajevo
+OG-00651,magacin,Pančevo
+OG-00652,ostalo,Grocka
+OG-00653,utovar-istovar,Zvezdara
+OG-00654,utovar-istovar,Novi Beograd
+OG-00655,utovar-istovar,Novi Beograd
+OG-00656,gradiliste,Voždovac
+OG-00657,utovar-istovar,Grocka
+OG-00658,ketering,Zemun
+OG-00659,utovar-istovar,Stari grad
+OG-00660,selidbe,Zemun
+OG-00661,ketering,Pančevo
+OG-00662,utovar-istovar,Stara Pazova
+OG-00663,selidbe,Grocka
+OG-00664,magacin,Zvezdara
+OG-00665,ostalo,Zvezdara
+OG-00666,gradiliste,Zemun
+OG-00667,gradiliste,Stari grad
+OG-00668,ketering,Rakovica
+OG-00669,magacin,Grocka
+OG-00670,selidbe,Stari grad
+OG-00671,selidbe,Lazarevac
+OG-00672,utovar-istovar,Čukarica
+OG-00673,gradiliste,Zemun
+OG-00674,sezonski,Grocka
+OG-00675,ostalo,Rakovica
+OG-00676,gradiliste,Pančevo
+OG-00677,utovar-istovar,Sopot
+OG-00678,ketering,Stari grad
+OG-00679,utovar-istovar,Rakovica
+OG-00680,utovar-istovar,Vračar
+OG-00681,ketering,Mladenovac
+OG-00682,ostalo,Stara Pazova
+OG-00683,aerodrom,Surčin
+OG-00684,aerodrom,Surčin
+OG-00685,utovar-istovar,Surčin
+OG-00686,drva,Rakovica
+OG-00687,magacin,Grocka
+OG-00688,utovar-istovar,Palilula
+OG-00689,ketering,Palilula
+OG-00690,selidbe,Palilula
+OG-00691,aerodrom,Surčin
+OG-00692,ketering,Voždovac
+OG-00693,magacin,Rakovica
+OG-00694,aerodrom,Surčin
+OG-00695,utovar-istovar,Barajevo
+OG-00696,aerodrom,Surčin
+OG-00697,magacin,Barajevo
+OG-00698,utovar-istovar,Voždovac
+OG-00699,ketering,Voždovac
+OG-00700,sezonski,Grocka
+OG-00701,magacin,Čukarica
+OG-00702,ostalo,Barajevo
+OG-00703,ketering,Čukarica
+OG-00704,magacin,Čukarica
+OG-00705,magacin,Savski venac
+OG-00706,utovar-istovar,Grocka
+OG-00707,magacin,Obrenovac
+OG-00708,selidbe,Voždovac
+OG-00709,ostalo,Obrenovac
+OG-00710,utovar-istovar,Lazarevac
+OG-00711,gradiliste,Zvezdara
+OG-00712,aerodrom,Surčin
+OG-00713,aerodrom,Surčin
+OG-00714,utovar-istovar,Stari grad
+OG-00715,ketering,Grocka
+OG-00716,selidbe,Grocka
+OG-00717,ostalo,Stari grad
+OG-00718,gradiliste,Zvezdara
+OG-00719,gradiliste,Čukarica
+OG-00720,aerodrom,Surčin
+OG-00721,utovar-istovar,Rakovica
+OG-00722,drva,Barajevo
+OG-00723,ketering,Čukarica
+OG-00724,utovar-istovar,Savski venac
+OG-00725,magacin,Pančevo
+OG-00726,gradiliste,Voždovac
+OG-00727,ostalo,Palilula
+OG-00728,utovar-istovar,Grocka
+OG-00729,aerodrom,Surčin
+OG-00730,ostalo,Lazarevac
+OG-00731,sezonski,Grocka
+OG-00732,gradiliste,Voždovac
+OG-00733,ketering,Obrenovac
+OG-00734,drva,Rakovica
+OG-00735,gradiliste,Pančevo
+OG-00736,gradiliste,Novi Beograd
+OG-00737,ketering,Stari grad
+OG-00738,utovar-istovar,Vračar
+OG-00739,selidbe,Zemun
+OG-00740,selidbe,Vračar
+OG-00741,gradiliste,Stara Pazova
+OG-00742,ostalo,Rakovica
+OG-00743,aerodrom,Surčin
+OG-00744,utovar-istovar,Barajevo
+OG-00745,selidbe,Mladenovac
+OG-00746,ostalo,Sopot
+OG-00747,selidbe,Voždovac
+OG-00748,utovar-istovar,Mladenovac
+OG-00749,selidbe,Stara Pazova
+OG-00750,magacin,Čukarica
+OG-00751,sezonski,Grocka
+OG-00752,utovar-istovar,Stara Pazova
+OG-00753,sezonski,Barajevo
+OG-00754,aerodrom,Surčin
+OG-00755,drva,Čukarica
+OG-00756,utovar-istovar,Savski venac
+OG-00757,selidbe,Lazarevac
+OG-00758,ostalo,Pančevo
+OG-00759,ketering,Vračar
+OG-00760,aerodrom,Surčin
+OG-00761,magacin,Surčin
+OG-00762,utovar-istovar,Obrenovac
+OG-00763,ostalo,Novi Beograd
+OG-00764,utovar-istovar,Barajevo
+OG-00765,utovar-istovar,Mladenovac
+OG-00766,drva,Lazarevac
+OG-00767,utovar-istovar,Stara Pazova
+OG-00768,sezonski,Grocka
+OG-00769,ketering,Zemun
+OG-00770,magacin,Čukarica
+OG-00771,ketering,Zemun
+OG-00772,aerodrom,Surčin
+OG-00773,sezonski,Grocka
+OG-00774,utovar-istovar,Vračar
+OG-00775,drva,Grocka
+OG-00776,sezonski,Obrenovac
+OG-00777,magacin,Zemun
+OG-00778,magacin,Rakovica
+OG-00779,gradiliste,Rakovica
+OG-00780,ostalo,Zemun
+OG-00781,utovar-istovar,Zvezdara
+OG-00782,utovar-istovar,Surčin
+OG-00783,utovar-istovar,Zvezdara
+OG-00784,drva,Barajevo
+OG-00785,magacin,Surčin
+OG-00786,gradiliste,Vračar
+OG-00787,utovar-istovar,Palilula
+OG-00788,ketering,Voždovac
+OG-00789,ketering,Rakovica
+OG-00790,ostalo,Obrenovac
+OG-00791,selidbe,Stara Pazova
+OG-00792,sezonski,Barajevo
+OG-00793,sezonski,Obrenovac
+OG-00794,magacin,Stara Pazova
+OG-00795,utovar-istovar,Stara Pazova
+OG-00796,gradiliste,Grocka
+OG-00797,drva,Grocka
+OG-00798,selidbe,Barajevo
+OG-00799,utovar-istovar,Mladenovac
+OG-00800,ostalo,Vračar
+OG-00801,ketering,Surčin
+OG-00802,gradiliste,Stara Pazova
+OG-00803,utovar-istovar,Zvezdara
+OG-00804,selidbe,Čukarica
+OG-00805,magacin,Grocka
+OG-00806,aerodrom,Surčin
+OG-00807,ketering,Grocka
+OG-00808,ketering,Novi Beograd
+OG-00809,ketering,Grocka
+OG-00810,ketering,Lazarevac
+OG-00811,ostalo,Zvezdara
+OG-00812,gradiliste,Sopot
+OG-00813,selidbe,Novi Beograd
+OG-00814,ostalo,Surčin
+OG-00815,ketering,Čukarica
+OG-00816,sezonski,Obrenovac
+OG-00817,drva,Čukarica
+OG-00818,ketering,Pančevo
+OG-00819,utovar-istovar,Zvezdara
+OG-00820,ketering,Palilula
+OG-00821,magacin,Savski venac
+OG-00822,ketering,Zemun
+OG-00823,magacin,Vračar
+OG-00824,utovar-istovar,Voždovac
+OG-00825,selidbe,Barajevo
+OG-00826,selidbe,Vračar
+OG-00827,gradiliste,Pančevo
+OG-00828,utovar-istovar,Obrenovac
+OG-00829,utovar-istovar,Zvezdara
+OG-00830,ketering,Lazarevac
+OG-00831,sezonski,Sopot
+OG-00832,magacin,Sopot
+OG-00833,selidbe,Čukarica
+OG-00834,ostalo,Novi Beograd
+OG-00835,sezonski,Obrenovac
+OG-00836,selidbe,Rakovica
+OG-00837,magacin,Surčin
+OG-00838,ostalo,Novi Beograd
+OG-00839,aerodrom,Surčin
+OG-00840,aerodrom,Surčin
+OG-00841,magacin,Palilula
+OG-00842,aerodrom,Surčin
+OG-00843,utovar-istovar,Savski venac
+OG-00844,gradiliste,Zvezdara
+OG-00845,aerodrom,Surčin
+OG-00846,gradiliste,Rakovica
+OG-00847,ketering,Zvezdara
+OG-00848,sezonski,Obrenovac
+OG-00849,utovar-istovar,Obrenovac
+OG-00850,ketering,Grocka
+OG-00851,ostalo,Obrenovac
+OG-00852,ostalo,Obrenovac
+OG-00853,ostalo,Mladenovac
+OG-00854,sezonski,Obrenovac
+OG-00855,ostalo,Voždovac
+OG-00856,ketering,Lazarevac
+OG-00857,aerodrom,Surčin
+OG-00858,magacin,Surčin
+OG-00859,aerodrom,Surčin
+OG-00860,ostalo,Zvezdara
+OG-00861,aerodrom,Surčin
+OG-00862,utovar-istovar,Barajevo
+OG-00863,utovar-istovar,Savski venac
+OG-00864,magacin,Pančevo
+OG-00865,sezonski,Obrenovac
+OG-00866,ketering,Stari grad
+OG-00867,drva,Sopot
+OG-00868,gradiliste,Mladenovac
+OG-00869,ketering,Stara Pazova
+OG-00870,ostalo,Lazarevac
+OG-00871,ketering,Novi Beograd
+OG-00872,ostalo,Palilula
+OG-00873,selidbe,Savski venac
+OG-00874,aerodrom,Surčin
+OG-00875,magacin,Lazarevac
+OG-00876,utovar-istovar,Vračar
+OG-00877,sezonski,Mladenovac
+OG-00878,selidbe,Savski venac
+OG-00879,drva,Lazarevac
+OG-00880,utovar-istovar,Surčin
+OG-00881,utovar-istovar,Obrenovac
+OG-00882,ketering,Rakovica
+OG-00883,ketering,Surčin
+OG-00884,magacin,Novi Beograd
+OG-00885,utovar-istovar,Čukarica
+OG-00886,selidbe,Savski venac
+OG-00887,ostalo,Palilula
+OG-00888,ostalo,Rakovica
+OG-00889,gradiliste,Mladenovac
+OG-00890,utovar-istovar,Rakovica
+OG-00891,magacin,Novi Beograd
+OG-00892,utovar-istovar,Novi Beograd
+OG-00893,ketering,Rakovica
+OG-00894,magacin,Lazarevac
+OG-00895,utovar-istovar,Lazarevac
+OG-00896,sezonski,Obrenovac
+OG-00897,ketering,Vračar
+OG-00898,aerodrom,Surčin
+OG-00899,sezonski,Sopot
+OG-00900,magacin,Lazarevac
+OG-00901,selidbe,Barajevo
+OG-00902,aerodrom,Surčin
+OG-00903,gradiliste,Grocka
+OG-00904,magacin,Vračar
+OG-00905,ostalo,Grocka
+OG-00906,gradiliste,Novi Beograd
+OG-00907,aerodrom,Surčin
+OG-00908,utovar-istovar,Mladenovac
+OG-00909,selidbe,Pančevo
+OG-00910,utovar-istovar,Obrenovac
+OG-00911,utovar-istovar,Grocka
+OG-00912,utovar-istovar,Novi Beograd
+OG-00913,utovar-istovar,Novi Beograd
+OG-00914,magacin,Novi Beograd
+OG-00915,aerodrom,Surčin
+OG-00916,magacin,Obrenovac
+OG-00917,gradiliste,Mladenovac
+OG-00918,ketering,Zvezdara
+OG-00919,sezonski,Obrenovac
+OG-00920,gradiliste,Savski venac
+OG-00921,gradiliste,Surčin
+OG-00922,selidbe,Barajevo
+OG-00923,magacin,Voždovac
+OG-00924,aerodrom,Surčin
+OG-00925,magacin,Palilula
+OG-00926,selidbe,Stara Pazova
+OG-00927,magacin,Surčin
+OG-00928,utovar-istovar,Čukarica
+OG-00929,ostalo,Grocka
+OG-00930,aerodrom,Surčin
+OG-00931,aerodrom,Surčin
+OG-00932,utovar-istovar,Surčin
+OG-00933,sezonski,Obrenovac
+OG-00934,utovar-istovar,Vračar
+OG-00935,selidbe,Voždovac
+OG-00936,utovar-istovar,Palilula
+OG-00937,utovar-istovar,Čukarica
+OG-00938,utovar-istovar,Lazarevac
+OG-00939,drva,Rakovica
+OG-00940,ostalo,Barajevo
+OG-00941,drva,Čukarica
+OG-00942,ostalo,Sopot
+OG-00943,utovar-istovar,Čukarica
+OG-00944,magacin,Pančevo
+OG-00945,utovar-istovar,Stara Pazova
+OG-00946,utovar-istovar,Lazarevac
+OG-00947,drva,Barajevo
+OG-00948,selidbe,Grocka
+OG-00949,ostalo,Stari grad
+OG-00950,aerodrom,Surčin
+OG-00951,selidbe,Voždovac
+OG-00952,ostalo,Obrenovac
+OG-00953,utovar-istovar,Vračar
+OG-00954,utovar-istovar,Stara Pazova
+OG-00955,ostalo,Stara Pazova
+OG-00956,selidbe,Zemun
+OG-00957,ostalo,Savski venac
+OG-00958,utovar-istovar,Surčin
+OG-00959,selidbe,Barajevo
+OG-00960,magacin,Grocka
+OG-00961,ostalo,Pančevo
+OG-00962,magacin,Rakovica
+OG-00963,utovar-istovar,Savski venac
+OG-00964,sezonski,Sopot
+OG-00965,aerodrom,Surčin
+OG-00966,ostalo,Surčin
+OG-00967,ketering,Novi Beograd
+OG-00968,selidbe,Sopot
+OG-00969,ketering,Zemun
+OG-00970,ketering,Rakovica
+OG-00971,drva,Grocka
+OG-00972,utovar-istovar,Zvezdara
+OG-00973,utovar-istovar,Rakovica
+OG-00974,magacin,Čukarica
+OG-00975,magacin,Čukarica
+OG-00976,selidbe,Pančevo
+OG-00977,gradiliste,Barajevo
+OG-00978,ostalo,Zvezdara
+OG-00979,selidbe,Obrenovac
+OG-00980,utovar-istovar,Palilula
+OG-00981,utovar-istovar,Zvezdara
+OG-00982,ostalo,Zemun
+OG-00983,magacin,Stara Pazova
+OG-00984,aerodrom,Surčin
+OG-00985,ostalo,Stara Pazova
+OG-00986,magacin,Rakovica
+OG-00987,gradiliste,Grocka
+OG-00988,utovar-istovar,Rakovica
+OG-00989,ostalo,Pančevo
+OG-00990,magacin,Rakovica
+OG-00991,gradiliste,Palilula
+OG-00992,gradiliste,Voždovac
+OG-00993,utovar-istovar,Zvezdara
+OG-00994,drva,Sopot
+OG-00995,gradiliste,Pančevo
+OG-00996,gradiliste,Zemun
+OG-00997,drva,Grocka
+OG-00998,drva,Čukarica
+OG-00999,sezonski,Mladenovac
+OG-01000,ketering,Surčin

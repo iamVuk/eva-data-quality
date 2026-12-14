@@ -1,0 +1,1001 @@
+id,employer_name,employer_phone,title,description,category,municipality,starts_at,duration_hours,workers_needed,pay_type,pay_amount_rsd,created_at
+OG-00584,Event Tim,0695667265,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",ketering i dogadjaji,Stari grad,2027-01-09 09:00,8,10,Po satu,700 din,2026-11-22 09:00
+OG-00636,Drvara Sopot,0644684531,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",DRVA,barajevo  ,26/12/2026 08:00,10,2,HOURLY,800,2026-12-06 20:00
+OG-00102,Nikola R.,+381667402509,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,magacin,Vračar,2026-12-22 16:00,4,6,Po satu,800,2026-11-24 19:00
+OG-00806,Aero Pomoć,+381 60 4842788,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,Surčin,2027-01-16 08:00,4,3,satnica,750,2026-11-26 08:00
+OG-00096,Paleta d.o.o.,+381677120868,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Zvezdara,2027-01-12 22:00,8,10,HOURLY,850,2026-12-09 09:00
+OG-00685,Paleta d.o.o.,0677120868,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Niš,2027-01-26 09:00,8,6,HOURLY,900,2026-11-21 09:00
+OG-00088,Sava Logistika d.o.o.,0605614226,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",istovar,Savski venac,2027-01-16 07:00,8,6,HOURLY,700,2026-11-17 11:00
+OG-00719,Stanogradnja,0654514944,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",GRADILIŠTE,čukarica  ,20.01.2027 16:00,8,6,satnica,-900,2026-12-09 15:00
+OG-00354,Ogrev Plus,068 803 8374,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Rakovica,05.01.2027 18:00,4,10,HOURLY,700,2026-12-08 13:00
+OG-00317,Aero Pomoć,0604842788,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",Aerodrom,Aerodrom Nikola Tesla,26.12.2026 06:00,8,6,HOURLY,850 din,2026-11-20 17:00
+OG-00391,Stefan J.,061 547 6583,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",berba,Obrenovac,16.12.2026. 16:00,8,5,HOURLY,500,2026-11-20 21:00
+OG-00679,Logistik Zemun,+381 11 2423630,Potreban radnik,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",Utovar i istovar,Раковица,2027-01-23 07:00,8,4,Po satu,800,2026-12-11 17:00
+OG-00677,Kargo Servis,+381 60 3678638,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,UTOVAR I ISTOVAR,Sopot,2027-01-22 06:00,4,10,HOURLY,750,2026-12-05 16:00
+OG-00299,Magacin Centar,0622719583,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Vozdovac,2026-12-30 08:00,4,3,satnica,800 din,2026-11-17 09:00
+OG-00350,Ana D.,0652871534,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,lazarevac  ,2026-12-29 22:00,6,10,Po satu,750,2026-12-11 15:00
+OG-00862,Magacin Centar,0622719583,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,barajevo  ,19.01.2027 18:00,6,1,HOURLY,600,2026-11-27 07:00
+OG-00767,Paleta d.o.o.,0677120868,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Ketering i događaji,stara pazova  ,14/12/2026 22:00,4,1,satnica,700,2026-12-04 15:00
+OG-00867,Drvara Sopot,064/4684531,  Potreban  radnik ,"Potrebna dva vredna momka, javite se.",Drva,Sopot,23.12.2026 08:00,8,6,?,3500,2026-11-25 18:00
+OG-00101,Milan K.,0602839607,RADNICI ZA ISTOVAR ROBE!!!,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Grocka,2026-11-30 08:00,6,5,HOURLY,800,2026-12-02 19:00
+OG-00179,Petar M.,066 770 0828,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Barajevo,24.12.2026. 07:00,8,10,FIXED,6000 din,2026-12-06 19:00
+OG-00181,Ivana P.,+381628082668,HITNO: Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,Zvezdara,2027-01-13 09:00,6,6,Po satu,650,2026-11-24 17:00
+OG-00585,Paleta d.o.o.,0677120868,HITNO: Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Ketering i događaji,grocka  ,25.01.2027 16h,4,5,HOURLY,800,2026-12-04 17:00
+OG-00080,Nikola R.,0667402509,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,istovar,Vračar,11.01.2027. 07:00,6,1,HOURLY,800 RSD,2026-11-30 21:00
+OG-00594,Flajer Tim,065/7730428,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,ostalo,Rakovica,09/01/2027 07:00,4,6,po satu,550 RSD,2026-11-27 22:00
+OG-00542,Kargo Servis,0603678638,UTOVAR KAMIONA!!!,"Potrebni radnici za utovar robe u kamion, palete i kutije.",utovar-istovar,Pančevo,2026-12-23 09:00,8,2,po satu,700 din,2026-12-05 11:00
+OG-00804,Ivana P.,0628082668,POMOĆ OKO SELIDBE!!!,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,Čukarica,14.12.2026. 18:00,8,3,HOURLY,700,2026-11-30 12:00
+OG-00526,Ivana P.,0628082668,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,Čukarica,2027-01-27 08:00,8,3,HOURLY,750,2026-11-24 20:00
+OG-00467,Zidar Plus,067 999 6414,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,rakovica  ,15.01.2027. 16:00,8,2,HOURLY,700,2026-12-03 22:00
+OG-00144,Zidar Plus,0679996414,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,gradiliste,lazarevac  ,29/12/2026 09:00,10,3,satnica,800,2026-11-21 15:00
+OG-00718,Ana D.,0652871534,  Iznošenje  šuta ,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,zvezdara  ,08/01/2027 14:00,10,10,Po satu,700 din,2026-11-26 17:00
+OG-00993,Kamion Express,067 763 7601,Pomoć pri utovru,Utovar nameštaja iz fabrike u kamione za isporuku.,UTOVAR I ISTOVAR,ZVEZDARA,2027-01-28 06:00,10,5,po satu,750 din,2026-11-30 23:00
+OG-00353,Market Sunce,0652714803,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,Palilula,22.12.2026 07:00,6,5,po satu,750 din,2026-12-09 08:00
+OG-00557,Milan K.,0602839607,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,SURČIN,15.01.2027 18:00,8,4,satnica,850,2026-12-08 21:00
+OG-00631,Petar M.,+381667700828,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,Novi Beograd,25/12/2026 18:00,8,2,satnica,700 RSD,2026-11-22 22:00
+OG-00372,Milan K.,0602839607,RAD U MAGACINU!!!,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Čukarica,2027-01-22 22:00,10,1,HOURLY,600,2026-12-09 15:00
+OG-00343,Stefan J.,381615476583,  Radnici  za  istovar  robe ,Istovar kombija i nošenje džakova do magacinske rampe.,UTOVAR I ISTOVAR,palilula  ,2027-01-18 14:00,6,2,Po satu,750 din,2026-12-12 22:00
+OG-00817,Marija V.,+381681192619,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Čukarica,2027-01-17 16:00,8,2,fiksno,7.500,2026-11-26 07:00
+OG-00296,Kargo Servis,0603678638,Posao za vikend,"Potrebna dva vredna momka, javite se.",Aerodrom,surčin  ,07.01.2027. 16:00,8,4,po satu,650 RSD,2026-12-05 14:00
+OG-00976,Petar M.,+381 66 7700828,Selidba kancelarije (potrebno više radnika),"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",preseljenje,Pančevo,23.01.2027 22:00,10,10,satnica,900,2026-12-02 11:00
+OG-00118,Ivana P.,062/8082668,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Gradilište,Palilula,02.01.2027. 14:00,8,6,satnica,800,2026-11-18 09:00
+OG-00113,Jelena S.,062/9548432,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",gradiliste,Rakovica,2027-01-05 07:00,10,2,satnica,750,2026-11-23 07:00
+OG-00777,Dragan T.,067 987 7065,Potreban radnik,"Fizički posao, dobra dnevnica, detalji na telefon.",Magacin i inventar,Zemun,23/01/2027 07:00,4,2,po satu,650 din,2026-11-30 11:00
+OG-00178,Jelena S.,0629548432,  Iznošenje  šuta ,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Ketering i događaji,Grocka,2027-01-21 07:00,8,6,HOURLY,900,2026-11-15 09:00
+OG-00171,Dragan T.,0679877065,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,,SAVSKI VENAC,2027-01-02 09:00,10,1,satnica,600,2026-11-29 14:00
+OG-00869,Event Tim,069 566 7265,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Stara Pazova,18/12/2026 16:00,6,4,po satu,650 din,2026-12-03 12:00
+OG-00982,Flajer Tim,0657730428,HITNO ČIŠĆENJE POSLE DOGAĐAJA,Čišćenje sale i spremanje posle koncerta.,Ostalo,Zemun,19.01.2027 09:00,6,5,HOURLY,600 RSD,2026-12-02 16:00
+OG-00615,Jelena S.,0629548432,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Senjak,2026-12-02 08:00,8,5,Po satu,850,2026-11-10 10:00
+OG-00349,Ivana P.,0628082668,  Berba  jabuka ,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",sezonski,Grocka,04.01.2027. 06:00,6,1,satnica,500,2026-11-30 13:00
+OG-00282,Skladište Istok,0617022674,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,rakovica  ,2027-01-04 06:00,10,4,satnica,700,2026-12-07 21:00
+OG-00177,Ketering Lipa,0639478454,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,rakovica  ,2026-13-05,8,2,Po satu,700,2026-11-18 09:00
+OG-00681,Ivana P.,0628082668,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Mladenovac,2027-01-07 09:00,10,1,HOURLY,700,2026-11-24 13:00
+OG-00618,Sava Logistika d.o.o.,+381 60 5614226,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,ZEMUN,2027-01-02 09:00,8,4,Po satu,650,2026-11-17 15:00
+OG-00042,Renovacija Plus,011/4696316,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",SELIDBE,Novi Beograd,14.01.2027 18:00,10,10,po satu,800,2026-12-02 07:00
+OG-00735,Gradnja Nova d.o.o.,381601499914,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,GRADILIŠTE,PANČEVO,31.12.2026 7h,8,5,po satu,1000,2026-11-21 20:00
+OG-00897,Banket Sala Ruža,+381662322047,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",ketering,Vracar,05.01.2027 16:00,8,10,HOURLY,850,2026-12-04 15:00
+OG-00894,Magacin Centar,0622719583,   ,Slaganje robe na police i sređivanje lagera u magacinu.,magacin,lazarevac  ,28.01.2027 14:00,10,10,HOURLY,650,2026-11-18 07:00
+OG-00387,Banket Sala Ruža,066 232 2047,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",ketering,Zemun,09.01.2027 06:00,8,10,Po satu,700,2026-12-12 11:00
+OG-00210,Magacin Centar,062 271 9583,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",magacin,Mladenovac,2027-01-14 09:00,8,2,HOURLY,800 RSD,2026-11-30 19:00
+OG-00596,Kargo Servis,060/3678638,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Barajevo,2027-01-08 18:00,8,2,po satu,850,2026-12-07 11:00
+OG-00965,Kargo Servis,0603678638,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",aerodromski poslovi,surčin  ,21.12.2026 08:00,8,10,HOURLY,800,2026-12-09 21:18
+OG-00921,Renovacija Plus,011 469 6316,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,gradiliste,surčin  ,2027-01-21 07:00,8,2,HOURLY,900,2026-11-19 08:00
+OG-00284,Dragan T.,+381 67 9877065,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Rakovica,25/01/2027 22:00,6,10,HOURLY,0,2026-11-16 10:00
+OG-00108,Magacin Centar,0622719583,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",utovar-istovar,Раковица,15.01.2027. 18:00,6,6,HOURLY,750 RSD,2026-11-15 20:00
+OG-00469,Gradnja Nova d.o.o.,0601499914,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,Grocka,2027-01-16 08:00,8,10,HOURLY,800,2026-12-04 12:00
+OG-00524,Milan K.,060 283 9607,Berba maline,"Sezonski posao: berba maline, rad od jutra.",poljoprivreda,barajevo  ,16.01.2027 22:00,4,10,satnica,-600,2026-11-19 20:00
+OG-00873,Selidbe Pajić,069 543 7923,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Drva,Savski venac,2026-12-14 06:00,8,2,HOURLY,850,2026-11-25 18:00
+OG-00628,Petar M.,381667700828,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,Ostalo,Batajnica,17/01/2027 09:00,8,4,po satu,550,2026-11-26 10:00
+OG-00410,Promo Agencija Klik,061/1768805,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,ostalo,Pančevo,28/01/2027 07:00,8,2,Po satu,700,2026-12-07 14:00
+OG-00964,Voćar Grocka,0697067228,Berba jabuka,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",SEZONSKI POSLOVI,Sopot,2027-01-28 08:00,8,4,po satu,500,2026-11-17 20:33
+OG-00644,Jelena S.,381629548432,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",fizicki poslovi,Barajevo,28.12.2026 14:00,10,4,HOURLY,750 din,2026-12-10 21:00
+OG-00423,Petar M.,066 770 0828,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Grocka,2027-01-26 18:00,8,10,HOURLY,850,2026-11-16 12:00
+OG-00242,Market Sunce,065 271 4803,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,Grocka,24.12.2026. 18:00,8,2,HOURLY,550,2026-11-17 17:00
+OG-00047,Dragan T.,+381679877065,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,Surčin,23.12.2026. 06:00,8,2,ukupno,15000 din,2026-11-18 09:00
+OG-00842,Aero Pomoć,060 484 2788,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",prtljag,Surčin,28.01.2027 07:00,10,6,po satu,850,2026-11-15 10:00
+OG-00109,Ana D.,+381652871534,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,grocka  ,22.12.2026 08:00,10,2,za ceo posao,13.000,2026-12-11 17:00
+OG-00962,Dragan T.,+381 67 9877065,  Rad  u  magacinu ,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Rakovica,17.12.2026 06:00,8,6,po satu,700,2026-11-23 10:07
+OG-00881,Paleta d.o.o.,0677120868,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,utovar,Obrenovac,2027-01-23 16:00,10,6,satnica,700 din,2026-11-19 14:00
+OG-00825,Brzi Kombi Selidbe,381682458591,POMOĆ OKO SELIDBE!!!,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,BARAJEVO,2027-01-09 08:00,8,2,FIXED,-12000,2026-12-10 07:00
+OG-00684,Kargo Servis,0603678638,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,Surčin,2026-11-19 08:00,4,3,po satu,750 din,2026-11-20 16:00
+OG-00057,Dragan T.,0679877065,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,drugo,SURČIN,28.01.2027. 09:00,8,1,po satu,600 din,2026-11-18 07:00
+OG-00770,Market Sunce,065 271 4803,SLAGANJE ROBE NA POLICE!!!,Slaganje robe na police i sređivanje lagera u magacinu.,MAGACIN I INVENTAR,Čukarica,24.01.2027 22h,4,1,satnica,750,2026-11-15 15:00
+OG-00355,Marija V.,068 119 2619,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,Lazarevac,2026-12-01 08:00,8,2,HOURLY,800 din,2026-12-03 12:00
+OG-00244,Petar M.,066 770 0828,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",,Obrenovac,2026-12-20 09:00,8,10,Po satu,500,2026-11-23 16:00
+OG-00365,Inventar Pro,063 627 9418,INVENTAR U PRODAVNICI!!!,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,Voždovac,2027-01-09 18:00,6,1,Po satu,600 din,2026-12-09 17:00
+OG-00518,Ketering Lipa,0639478454,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,rakovica  ,01.01.2027 08:00,6,10,po satu,850,2026-11-29 20:00
+OG-00946,Dunav Trans,0655661907,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Lazarevac,2026-12-22 09:00,4,3,po satu,850,2026-11-30 14:00
+OG-00025,Flajer Tim,065/7730428,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,OSTALO,Savski venac,27.12.2026 14:00,8,5,HOURLY,650,2026-12-02 07:00
+OG-00943,Dunav Trans,+381655661907,HITNO: Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",istovar,Čukarica,19.01.2027. 08:00,8,2,HOURLY,650,2026-12-04 10:00
+OG-00120,Magacin Centar,+381 62 2719583,Potreban radnik,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",UTOVAR I ISTOVAR,Rakovica,2027-01-26 08:00,8,5,HOURLY,750,2026-11-26 19:00
+OG-00525,Milan K.,0602839607,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",sezonski,Grocka,2027-01-10 08:00,8,1,Po satu,500,2026-11-25 17:00
+OG-00036,Renovacija Plus,0114696316,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,Vozdovac,15.12.2026 09:00,6,10,po satu,800,2026-12-09 07:00
+OG-00845,Petar M.,066 770 0828,Hitno potrebni momci,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",prtljag,Surčin,2027-01-18 06:00,8,1,Po satu,800,2026-12-11 21:00
+OG-00844,Gradnja Nova d.o.o.,0601499914,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,Zvezdara,28.12.2026 22:00,6,3,HOURLY,850,2026-12-06 15:00
+OG-00499,Ivana P.,+381 62 8082668,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",,Звездара,26.12.2026 14:00,8,5,satnica,650,2026-12-12 20:00
+OG-00760,Kargo Servis,0603678638,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",prtljag,Aerodrom Nikola Tesla,27.01.2027 16:00,8,6,po satu,850,2026-11-23 20:00
+OG-00838,Flajer Tim,0657730428,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,NOVI BEOGRAD,28/01/2027 07:00,8,6,po satu,650,2026-11-18 21:00
+OG-00847,Ketering Lipa,+381 63 9478454,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",ketering,zvezdara  ,20.01.2027 16:00,4,2,po satu,600,2026-12-09 17:00
+OG-00176,Ana D.,0652871534,SELIDBA STANA!!!,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidbe,Savski,2027-01-28 09:00,6,6,FIXED,10000,2026-11-17 16:00
+OG-00319,Nikola R.,066/7402509,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,UTOVAR I ISTOVAR,Surčin,10.01.2027 07:00,8,10,HOURLY,650,2026-12-10 19:00
+OG-00438,Ana D.,0652871534,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Barajevo,03.01.2027. 18:00,8,2,fiksno,8000 din,2026-11-28 17:00
+OG-00463,Stefan J.,+381 61 5476583,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",preseljenje,Vračar,11.01.2027 18:00,10,6,po satu,65 din,2026-11-21 21:00
+OG-00500,Market Sunce,+381652714803,DOSTAVA LETAKA!!!,Ubacivanje letaka u poštanske sandučiće.,Ketering i događaji,Barajevo,2026-12-26 22:00,10,2,po satu,600 din,2026-12-02 14:00
+OG-00392,Renovacija Plus,+381114696316,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,pančevo  ,22.01.2027 09:00,10,2,ukupno,15.000,2026-11-17 16:00
+OG-00493,Renovacija Plus,0114696316,HITNO: Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,vračar  ,19/01/2027 07:00,8,4,po satu,700,2026-11-27 11:00
+OG-00285,Event Tim,+381695667265,KONOBARI ZA PROSLAVU!!!,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Surcin,25.01.2027 18:00,8,5,Po satu,800,2026-12-01 12:00
+OG-00229,Marija V.,0681192619,POMOĆ PRI UTOVARU!!!,Utovar nameštaja iz fabrike u kamione za isporuku.,utovar/istovar,Stara Pazova,2027-01-05 08:00,6,4,HOURLY,650,2026-11-28 19:00
+OG-00022,Dragan T.,067 987 7065,Berba maline,"Sezonski posao: berba maline, rad od jutra.",Sezonski poslovi,Obrenovac,30.12.2026 09:00,10,6,?,500,2026-11-18 19:00
+OG-00566,Brzi Kombi Selidbe,068 245 8591,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,Vračar,11/01/2027 08:00,8,2,FIXED,7000,2026-11-24 21:00
+OG-00987,Renovacija Plus,+381 11 4696316,HITNO MONTAŽA SKELE,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Grocka,21.12.2026 09:00,8,2,Po satu,1000,2026-11-19 13:00
+OG-00085,Marija V.,0681192619,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,STARA PAZOVA,2027-01-09 07:00,8,1,HOURLY,950 RSD,2026-12-02 17:00
+OG-00465,Ogrev Plus,068 803 8374,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Rakovica,20.01.2027 14h,10,10,za ceo posao,7000,2026-11-24 22:00
+OG-00938,Kamion Express,0677637601,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,LAZAREVAC,20.01.2027 22:00,10,2,HOURLY,900,2026-12-02 15:00
+OG-00437,Milan K.,060 283 9607,KONOBAR ZA SVADBU!!!,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",catering,voždovac  ,2027-01-20 08:00,4,2,HOURLY,600,2026-11-24 10:00
+OG-00226,Milan K.,0602839607,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",utovar/istovar,savski venac  ,25.12.2026 14:00,8,10,HOURLY,650,2026-12-01 08:00
+OG-00368,Jelena S.,0629548432,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,inventar,Zvezdara,2027-01-14 09:00,10,3,po satu,750,2026-12-09 11:00
+OG-00503,Dragan T.,067 987 7065,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,Rakovica,08.01.2027 14:00,8,2,Po satu,900,2026-12-04 08:00
+OG-00942,Market Sunce,381652714803,Deljenje flajera,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,Novi Sad,2027-01-02 22:00,8,1,HOURLY,600 din,2026-11-17 18:00
+OG-00939,Ogrev Plus,068 803 8374,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,rakovica  ,2027-01-11 06:00,8,1,FIXED,7.500,2026-11-27 17:00
+OG-00841,Skladište Istok,0617022674,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,Palilula,2027-01-28 14:00,8,5,HOURLY,700,2026-12-04 22:00
+OG-00750,Nikola R.,0667402509,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,Čukarica,30.12.2026 09:00,6,10,satnica,700,2026-11-25 15:00
+OG-00470,Ana D.,+381652871534,HITNO: Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,OSTALO,Mirijevo,18.01.2027. 09:00,10,2,Po satu,700,2026-12-01 14:00
+OG-00650,Logistik Zemun,011/2423630,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,Barajevo,2027-01-13 16:00,6,1,HOURLY,600,2026-12-10 10:00
+OG-00382,Dragan T.,067 987 7065,HITNO: Berba jabuka,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",Sezonski poslovi,Grocka,2027-01-27 22:00,8,3,Po satu,600 RSD,2026-11-20 21:00
+OG-00146,Ana D.,0652871534,  Slaganje  drva ,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Lazarevac,17.01.2027 09:00,6,6,HOURLY,600 RSD,2026-11-16 09:00
+OG-00957,Milan K.,381602839607,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,SAVSKI VENAC,27.01.2027. 07:00,8,5,HOURLY,700,2026-12-12 12:16
+OG-00793,Ivana P.,0628082668,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,obrenovac  ,2027-01-12 08:00,6,2,Po satu,650,2026-11-28 17:00
+OG-00549,Stefan J.,+381615476583,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",SEZONSKI POSLOVI,Grocka,22.12.2026 07:00,8,3,HOURLY,600,2026-12-03 11:00
+OG-00533,Kamion Express,0677637601,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,ZVEZDARA,2027-01-27 07:00,4,2,ukupno,13.000,2026-11-30 21:00
+OG-00336,Jelena S.,062 954 8432,   ,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Barajevo,08/01/2027 06:00,10,2,satnica,650,2026-11-20 20:00
+OG-00572,Gradnja Nova d.o.o.,0601499914,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Grocka,2026-12-15 22:00,6,2,po satu,850,2026-12-06 12:00
+OG-00173,Flajer Tim,0657730428,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,OSTALO,Pazova,25.12.2026. 06:00,4,3,po satu,600,2026-11-30 15:00
+OG-00442,Selidbe Pajić,+381695437923,  Selidba  stana ,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,Voždovac,2027-01-05 14:00,0,3,po satu,900,2026-12-04 12:00
+OG-00638,Sava Logistika d.o.o.,060 561 4226,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,skladiste,Mladenovac,2026-12-27 16:00,8,4,po satu,650,2026-11-25 08:00
+OG-00225,Market Sunce,0652714803,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,Ostalo,beograd,26.01.2027 08:00,10,1,po satu,600,2026-11-23 10:00
+OG-00053,Jelena S.,062 954 8432,HITNO: Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,Stara Pazova,2026-12-25 06:00,8,10,po satu,800 din,2026-12-03 07:00
+OG-00119,Marija V.,+381 68 1192619,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,Rakovica,2027-01-06 18:00,10,2,satnica,900,2026-12-04 20:00
+OG-00604,Ketering Lipa,0639478454,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,čukarica  ,15/12/2026 16:00,8,1,satnica,850,2026-11-28 13:00
+OG-00412,Čista Sala,064 233 8687,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,ZVEZDARA,02.01.2027 16:00,10,4,HOURLY,700 RSD,2026-11-29 16:00
+OG-00890,Sava Logistika d.o.o.,+381 00 0000000,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Rakovica,31.12.2026 14h,8,6,po satu,800 din,2026-12-01 12:00
+OG-00932,Dunav Trans,0655661907,  Istovar  šlepera ,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,beograd,2027-01-21 22:00,10,4,satnica,700,2026-11-18 15:00
+OG-00462,Milan K.,0602839607,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",,Čukarica,28/01/2027 08:00,8,5,HOURLY,800,2026-11-16 18:00
+OG-00213,Petar M.,0667700828,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Звездара,02.01.2027 07:00,10,3,HOURLY,9000 RSD,2026-12-02 17:00
+OG-00661,Svadbeni Salon Bela,061 387 1230,POSAO ZA VIKEND!!!,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",ketering,Pančevo,02/01/2027 06:00,8,3,HOURLY,650,2026-11-18 09:00
+OG-00692,Nikola R.,+381667402509,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Beograd,15/12/2026 07:00,4,1,po satu,650 din,2026-11-27 16:00
+OG-00798,Selidbe Pajić,+381695437923,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,BARAJEVO,2026-12-15 16:00,8,3,po satu,950,2026-12-04 14:00
+OG-00029,Ana D.,065 287 1534,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,Ostalo,Stari grad,24.12.2026 22:00,8,4,HOURLY,650 din,2026-12-04 20:00
+OG-00267,Jelena S.,062 954 8432,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,Aerodrom,02.01.2027 16:00,4,6,po satu,700,2026-12-05 14:00
+OG-00791,Dragan T.,+381 67 9877065,SELIDBA STANA!!!,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,STARA PAZOVA,27.12.2026 22:00,8,2,HOURLY,850 din,2026-11-23 16:00
+OG-00313,Aero Pomoć,060/4842788,Rad u kargo terminalu,Sortiranje paketa u cargo terminalu aerodroma.,Aerodrom,Surčin,27.12.2026 14:00,6,2,satnica,700,2026-12-01 11:00
+OG-00637,Magacin Centar,062/2719583,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",UTOVAR I ISTOVAR,Lazarevac,24.01.2027 18:00,8,2,HOURLY,600,2026-11-19 20:00
+OG-00658,Event Tim,069/5667265,HITNO: Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",KETERING I DOGAĐAJI,Zemun,17.12.2026. 08:00,4,2,HOURLY,850,2026-11-30 11:00
+OG-00929,Nikola R.,0667402509,DELJENJE FLAJERA!!!,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,grocka  ,2027-01-08 09:00,6,4,Po satu,650,2026-11-24 14:00
+OG-00523,Ogrev Plus,0688038374,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",drva,Sopot,13.01.2027 09:00,6,2,fiksno,7000 RSD,2026-11-19 18:00
+OG-00753,Plastenik Obrenovac,+381685408072,Berba maline,"Sezonski posao: berba maline, rad od jutra.",SEZONSKI POSLOVI,Barajevo,17.12.2026 18:00,8,5,HOURLY,600,2026-12-09 22:00
+OG-00125,Marija V.,068/1192619,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Surčin,2026-12-22 07:00,10,2,Po satu,700 RSD,2026-12-01 20:00
+OG-00521,Jelena S.,0629548432,HITNO: Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,mladenovac  ,27.01.2027. 08:00,8,2,HOURLY,850 RSD,2026-11-30 15:00
+OG-00497,Dragan T.,0679877065,  Inventar  u  prodavnici ,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,Grocka,15.01.2027. 14:00,8,6,HOURLY,600,2026-12-11 12:00
+OG-00936,Logistik Zemun,0112423630,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",utovar-istovar,PALILULA,2026-12-14 07:00,4,4,satnica,700,2026-12-06 15:00
+OG-00193,Petar M.,+381667700828,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",popis,zvezdara  ,19.01.2027 08:00,8,2,Po satu,700,2026-12-01 19:00
+OG-00433,Magacin Centar,062/2719583,POPIS ROBE U MAGACINU!!!,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,Vracar,01.01.2027. 22:00,6,2,Po satu,800,2026-11-26 17:00
+OG-00150,Dragan T.,067 987 7065,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,mladenovac  ,11.01.2027 09:00,8,4,HOURLY,750,2026-11-15 15:00
+OG-00342,Petar M.,+381 66 7700828,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",gradiliste,Mirijevo,sutra ujutru,8,2,HOURLY,900,2026-11-17 19:00
+OG-00504,Event Tim,069 566 7265,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,Zemun,28/01/2027 16:00,8,2,HOURLY,800,2026-12-01 22:00
+OG-00478,Plastenik Obrenovac,068 540 8072,Berba jabuka,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",poljoprivreda,Mladenovac,2026-12-21 18:00,8,10,HOURLY,550 din,2026-12-07 10:00
+OG-00182,Logistik Zemun,+381 11 2423630,HITNO: Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,Mladenovac,06.01.2027. 18:00,8,3,satnica,600,2026-11-25 19:00
+OG-00539,Jelena S.,0629548432,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,beograd,2026-12-23 07:00,8,2,HOURLY,700 din,2026-11-19 12:00
+OG-00536,Voćar Grocka,0697067228,Berba jabuka,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",SEZONSKI POSLOVI,Sopot,2027-01-28 08:00,8,4,po satu,500,2026-11-17 20:00
+OG-00341,Milan K.,0602839607,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",,Grocka,20/12/2026 07:00,8,1,HOURLY,500,2026-11-21 12:00
+OG-00974,Nikola R.,0667402509,Popis robe u mgacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",magacin,Čukarica,2026-12-30 09:00,6,10,po satu,700,2026-11-26 21:00
+OG-00666,Dragan T.,067 987 7065,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",GRADILIŠTE,Земун,05.01.2027 16:00,4,2,satnica,750,2026-11-17 15:00
+OG-00239,Ivana P.,0628082668,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,utovar-istovar,vračar  ,23/01/2027 08:00,10,5,po satu,600,2026-11-22 18:00
+OG-00212,Marija V.,+381681192619,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Savski venac,27.01.2027 18:00,4,2,satnica,750,2026-12-01 16:00
+OG-00366,Petar M.,+381 66 7700828,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Voždovac,2026-12-23 09:00,10,6,Po satu,600,2026-11-25 11:00
+OG-00298,Ana D.,065 287 1534,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",ogrev,barajevo  ,2026-12-20 18:00,10,2,FIXED,6000,2026-12-06 13:00
+OG-00457,Petar M.,066 770 0828,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Novi Beograd,2026-12-17 14:00,8,4,Po satu,650,2026-11-22 22:00
+OG-00496,Stefan J.,061 547 6583,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Palilula,14.01.2027 07:00,10,6,po satu,700,2026-12-10 20:00
+OG-00756,Logistik Zemun,0112423630,Potreban radnik,"Potrebna dva vredna momka, javite se.",Utovar i istovar,Senjak,20.01.2027. 07:00,6,4,satnica,800,2026-11-19 15:00
+OG-00016,Ivana P.,0628082668,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Stari grad,21.12.2026. 06:00,10,2,HOURLY,600,2026-12-02 20:00
+OG-00725,Magacin Centar,0622719583,POPIS ROBE U MAGACINU!!!,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",magacin,Pancevo,2027-01-21 18:00,8,2,HOURLY,800 din,2026-12-11 17:00
+OG-00165,Milan K.,+381602839607,Berba maline,"Sezonski posao: berba maline, rad od jutra.",Sezonski poslovi,obrenovac  ,17/01/2027 22:00,8,4,satnica,600,2026-11-25 16:00
+OG-00683,Kargo Servis,0603678638,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",Gradilište,Surčin,2026-12-18 18:00,10,2,HOURLY,800,2026-12-11 13:00
+OG-00055,Jelena S.,0629548432,INVENTAR U PRODAVNICI!!!,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,SAVSKI VENAC,2027-01-03 07:00,8,2,HOURLY,700,2026-12-11 08:00
+OG-00448,Renovacija Plus,0114696316,HITNO: Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,Stari grad,10.01.2027 16:00,8,2,po satu,850,2026-11-23 07:00
+OG-00069,Ana D.,000 000 0000,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,MAGACIN I INVENTAR,Stara Pazova,2027-01-01 22:00,8,5,satnica,650 RSD,2026-12-12 08:00
+OG-00675,Event Tim,0695667265,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,drugo,Rakovica,02.01.2027 14:00,4,10,HOURLY,700,2026-12-11 18:00
+OG-00160,Stefan J.,+381615476583,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",ogrev,Grocka,29/12/2026 16:00,10,3,za ceo posao,4.000,2026-11-22 17:00
+OG-00832,Skladište Istok,061/7022674,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,MAGACIN I INVENTAR,sopot  ,2027-01-16 16:00,6,1,po satu,750,2026-12-02 09:00
+OG-00992,Jelena S.,062 954 8432,Montža skele,Postavljanje i skidanje skele na stambenoj zgradi.,gradjevinski radovi,Voždovac,2027-01-10 18:00,10,1,HOURLY,1100,2026-11-22 22:00
+OG-00969,Event Tim,069 566 7265,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,Zemun,28/01/2027 16:00,8,2,HOURLY,800,2026-12-01 22:26
+OG-00063,Ana D.,0652871534,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",Aerodrom,Surčin,2027-01-04 07:00,8,6,HOURLY,900,2026-11-25 19:00
+OG-00006,Ana D.,+381 65 2871534,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",sezonski,barajevo  ,2026-12-26 18:00,4,6,Po satu,500 din,2026-12-10 22:00
+OG-00116,Flajer Tim,0657730428,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,Ostalo,Voždovac,17.12.2026. 16:00,8,2,HOURLY,600,2026-12-09 13:00
+OG-00989,Čista Sala,0642338687,PROMOTER U TRŽNOM CENTRU (POTREBNO VIŠE RADNIKA)!!!,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,Pančevo,2027-01-28 06:00,4,2,po satu,750,2026-11-28 18:00
+OG-00570,Jelena S.,+381629548432,PROMOTER U TRŽNOM CENTRU!!!,"Promocija novog proizvoda, deljenje flajera kupcima.",OSTALO,Rakovica,26.01.2027 18:00,8,4,HOURLY,800,2026-11-25 14:00
+OG-00731,Agro Voćnjak,+381684335942,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",,Grocka,31/12/2026 14:00,8,2,po satu,650,2026-11-15 22:00
+OG-00428,Stefan J.,061 547 6583,Deljenje flajera,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,Palilula,31/12/2026 07:00,8,6,po satu,500,2026-11-23 12:00
+OG-00647,Marija V.,068/1192619,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",sezonski,Obrenovac,23/12/2026 18:00,6,6,Po satu,650,2026-12-02 13:00
+OG-00060,Stanogradnja,065 451 4944,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,Obrenovac,2027-01-17 22:00,8,5,HOURLY,1050 RSD,2026-12-11 22:00
+OG-00277,Marija V.,068 119 2619,Berba jabuka,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",poljoprivreda,Sopot,13.01.2027 08:00,4,6,satnica,650,2026-12-04 07:00
+OG-00697,Inventar Pro,381636279418,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,MAGACIN I INVENTAR,Barajevo,21.12.2026 14:00,4,5,Po satu,800,2026-11-30 21:00
+OG-00110,Nikola R.,+381667402509,Potreban radnik,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",gradjevinski radovi,NBGD,21.12.2026 18:00,8,3,Po satu,1.000,2026-11-21 11:00
+OG-00625,Stefan J.,061 547 6583,RAD U KARGO TERMINALU!!!,Sortiranje paketa u cargo terminalu aerodroma.,prtljag,Surcin,2026-12-19 06:00,8,10,Po satu,900,2026-12-12 09:00
+OG-00688,Kamion Express,067 763 7601,  Radnici  za  istovar  robe ,Istovar kombija i nošenje džakova do magacinske rampe.,UTOVAR I ISTOVAR,Palilula,2026-12-20 09:00,8,2,HOURLY,800,2026-11-21 21:00
+OG-00235,Sava Logistika d.o.o.,0605614226,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,Barajevo,22/01/2027 16:00,6,5,satnica,700,2026-12-01 22:00
+OG-00694,Aero Pomoć,+381604842788,Rad u kargo terminalu,Sortiranje paketa u cargo terminalu aerodroma.,Aerodrom,SURČIN,2027-01-18 16:00,10,3,Po satu,700 din,2026-12-01 14:00
+OG-00955,Flajer Tim,0657730428,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,OSTALO,Pazova,25.12.2026. 06:00,4,3,po satu,600,2026-11-30 15:02
+OG-00364,Ivana P.,062 808 2668,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Pazova,2026-12-25 22:00,10,2,po satu,750 RSD,2026-11-22 14:00
+OG-00537,Kamion Express,0677637601,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",utovar,pančevo  ,2027-01-15 22:00,4,2,HOURLY,600 din,2026-12-03 08:00
+OG-00799,Paleta d.o.o.,067 712 0868,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,utovar-istovar,Mladenovac,15/01/2027 22:00,4,5,satnica,850,2026-11-20 22:00
+OG-00876,Kargo Servis,060 367 8638,ISTOVAR ŠLEPERA!!!,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Vračar,20/01/2027 16:00,10,2,HOURLY,750,2026-11-21 12:00
+OG-00902,Kargo Servis,060/3678638,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,aerodrom,surčin  ,2026-12-25 14:00,8,10,HOURLY,700,2026-11-27 17:00
+OG-00716,Brzi Kombi Selidbe,068/2458591,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",,grocka  ,2026-12-16 14:00,8,10,Po satu,950,2026-12-03 19:00
+OG-00945,Kamion Express,+381677637601,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Stara Pazova,24.12.2026. 08:00,10,3,satnica,850 RSD,2026-11-15 10:00
+OG-00473,Kargo Servis,+381603678638,Potreban radnik,"Potrebna dva vredna momka, javite se.",Utovar i istovar,Grocka,2027-01-25 14:00,4,2,HOURLY,600 din,2026-11-23 08:00
+OG-00198,Nikola R.,066 740 2509,  Degustacija  u  marketu ,Hostese za degustaciju i promociju u marketu.,Ostalo,Stara Pazova,27.12.2026. 08:00,4,5,HOURLY,550,2026-12-07 18:00
+OG-00979,Brzi Kombi Selidbe,0682458591,HITNO SELIDBA STANA,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,Obrenovac,25/01/2027 22:00,8,1,Po satu,950,2026-11-23 03:00
+OG-00370,Stefan J.,+381615476583,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,utovar-istovar,Centar,28.12.2026. 06:00,10,5,HOURLY,6.500,2026-12-04 11:00
+OG-00515,Zidar Plus,+381 67 9996414,MONTAŽA SKELE!!!,Postavljanje i skidanje skele na stambenoj zgradi.,gradjevinski radovi,Surcin,22/12/2026 08:00,6,2,HOURLY,800,2026-11-24 18:00
+OG-00592,Nikola R.,066/7402509,HITNO: Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",svadbe,Surčin,18.01.2027 08:00,6,4,po satu,850,2026-11-15 19:00
+OG-00730,Flajer Tim,,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,Ostalo,Lazarevac,21/12/2026 09:00,10,2,satnica,650,2026-11-19 14:00
+OG-00676,Zidar Plus,0679996414,MONTAŽA SKELE!!!,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,PANČEVO,12/01/2027 08:00,8,2,HOURLY,950 din,2026-11-28 17:00
+OG-00682,Market Sunce,065 271 4803,PROMOTER U TRŽNOM CENTRU!!!,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,St Pazova,21.01.2027. 22:00,4,2,HOURLY,500,2026-12-12 10:00
+OG-00950,Aero Pomoć,060/4842788,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",Aerodrom,Surčin,01.01.2027 09:00,6,2,po satu,750 din,2026-11-28 07:00
+OG-00941,Ogrev Plus,0688038374,HITNO: Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,čukarica  ,2027-01-25 14:00,10,4,po satu,650 RSD,2026-12-11 20:00
+OG-00436,Agro Voćnjak,+381 68 4335942,Berba maline,"Sezonski posao: berba maline, rad od jutra.",Sezonski poslovi,obrenovac  ,2027-01-14 08:00,8,1,HOURLY,500,2026-11-29 11:00
+OG-00439,Market Sunce,0652714803,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,Ostalo,Stara Pazova,31/12/2026 07:00,8,2,po satu,550 RSD,2026-11-20 17:00
+OG-00333,Milan K.,381602839607,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,SAVSKI VENAC,27.01.2027. 07:00,8,5,HOURLY,700,2026-12-12 12:00
+OG-00944,Logistik Zemun,011 242 3630,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",magacin,Pančevo,2026-12-19 18:00,8,4,satnica,800 RSD,2026-12-03 16:00
+OG-00092,Petar M.,066 770 0828,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Sopot,2027-01-07 08:00,8,5,HOURLY,0,2026-11-30 20:00
+OG-00757,Renovacija Plus,011 469 6316,Posao za vikend,"Potrebna dva vredna momka, javite se.",Selidbe,lazarevac  ,2027-01-18 18:00,10,3,ukupno,10000,2026-11-18 15:00
+OG-00671,Brzi Kombi Selidbe,0682458591,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",,Lazarevac,31.12.2026. 18:00,4,2,FIXED,8000 din,2026-11-16 13:00
+OG-00075,Ivana P.,381628082668,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,Pančevo,2027-01-25 16:00,8,2,po satu,1100,2026-11-19 19:00
+OG-00952,Market Sunce,065 271 4803,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",drugo,Obrenovac,29.12.2026 18:00,6,2,HOURLY,700 RSD,2026-11-24 22:24
+OG-00393,Petar M.,+381667700828,RAD U PLASTENIKU!!!,"Sezonski rad u plasteniku, sadnja i branje povrća.",SEZONSKI POSLOVI,Obrenovac,22.12.2026. 16:00,8,10,Po satu,650 RSD,2026-12-12 17:00
+OG-00892,Magacin Centar,+381622719583,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,novi beograd  ,2026-12-31 06:00,8,10,Po satu,650,2026-11-21 07:00
+OG-00724,Magacin Centar,0622719583,Posao za vikend,"Potrebna dva vredna momka, javite se.",Gradilište,savski venac  ,20.01.2027. 07:00,8,1,HOURLY,750,2026-12-07 18:00
+OG-00680,Kargo Servis,060 367 8638,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,VRAČAR,15/12/2026 18:00,10,2,po satu,850,2026-11-15 20:00
+OG-00642,Petar M.,0667700828,  Slaganje  drva ,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Rakovica,2026-12-16 14:00,10,3,satnica,600 RSD,2026-12-05 10:00
+OG-00708,Renovacija Plus,011 469 6316,  Selidba  kancelarije ,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",selidba,voždovac  ,13.01.2027 6h,10,6,po satu,800 din,2026-11-23 11:00
+OG-00134,Nikola R.,066 740 2509,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,Surčin,19/01/2027 06:00,6,5,HOURLY,850 din,2026-11-26 08:00
+OG-00621,Plastenik Obrenovac,0685408072,HITNO: Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,barajevo  ,31.12.2026 07:00,8,2,HOURLY,500 din,2026-11-17 15:00
+OG-00800,Promo Agencija Klik,+381611768805,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,OSTALO,Vracar,2027-01-20 14:00,10,2,HOURLY,500,2026-11-15 08:00
+OG-00429,Dragan T.,+381679877065,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,UTOVAR I ISTOVAR,Vračar,24.01.2027 08:00,4,2,HOURLY,750,2026-11-30 13:00
+OG-00903,Nikola R.,0667402509,  Iznošenje  šuta ,"Iznošenje šuta posle renoviranja, rad na gradilištu.",gradiliste,Grocka,2027-01-23 16:00,4,6,HOURLY,900,2026-11-18 12:00
+OG-00880,Marija V.,0681192619,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Surcin,24.12.2026 18:00,10,1,HOURLY,750,2026-12-04 22:00
+OG-00960,Skladište Istok,+381617022674,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,GROCKA,27.12.2026 07:00,8,2,HOURLY,650 din,2026-11-20 18:08
+OG-00287,Svadbeni Salon Bela,+381613871230,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",ketering i dogadjaji,Pancevo,22.01.2027 09:00,8,5,Po satu,850,2026-12-05 13:00
+OG-00345,Jelena S.,381629548432,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,Barajevo,13.01.2027. 14:00,8,10,po satu,950,2026-12-01 11:00
+OG-00378,Nikola R.,+381667402509,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,OBRENOVAC,04.12.2026 08:00,8,2,HOURLY,600,2026-12-07 11:00
+OG-00998,Ogrev Plus,0688038374,SLGANJE DRVA!!!,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Čukarica,25.01.2027 14:00,10,4,HOURLY,650,2026-12-12 19:00
+OG-00564,Jelena S.,0629548432,Berba maline,"Sezonski posao: berba maline, rad od jutra.",berba,Barajevo,17.12.2026 09:00,6,10,po satu,9.000,2026-11-16 13:00
+OG-00808,Gala Ketering,064/3342608,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",ketering,Novi Beograd,30.12.2026 14:00,6,5,HOURLY,800,2026-12-09 20:00
+OG-00935,Brzi Kombi Selidbe,0682458591,POMOĆ OKO SELIDBE!!!,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,Voždovac,23.01.2027 06:00,8,5,po satu,800,2026-12-11 15:00
+OG-00367,Petar M.,0667700828,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Grocka,2027-01-04 08:00,10,1,za ceo posao,7500,2026-12-10 19:00
+OG-00619,Gradnja Nova d.o.o.,060 149 9914,  Iznošenje  šuta ,"Iznošenje šuta posle renoviranja, rad na gradilištu.",gradiliste,Palilula,2026-12-23 09:00,6,2,HOURLY,800,2026-12-01 18:00
+OG-00253,Ana D.,065 287 1534,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,utovar-istovar,Rakovica,2026-12-28 07:00,8,10,satnica,650,2026-11-15 17:00
+OG-00783,Paleta d.o.o.,0677120868,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Zvezdara,06.01.2027 09:00,8,1,HOURLY,750,2026-11-27 17:00
+OG-00588,Petar M.,066 770 0828,HITNO: Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,PALILULA,16.01.2027 06:00,10,4,HOURLY,750,2026-11-19 15:00
+OG-00815,Banket Sala Ruža,066 232 2047,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,čukarica  ,12.01.2027 16:00,8,5,HOURLY,650,2026-12-11 16:00
+OG-00811,Čista Sala,0642338687,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,ostalo,Звездара,2026-12-24 18:00,8,2,HOURLY,550 din,2026-11-25 12:00
+OG-00256,Dragan T.,067/9877065,  Degustacija  u  marketu ,Hostese za degustaciju i promociju u marketu.,Ostalo,Stari grad,26.01.2027 07:00,6,5,po satu,500,2026-12-01 19:00
+OG-00582,Market Sunce,+381652714803,  Potreban  radnik ,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",Magacin i inventar,PALILULA,2026-12-16 08:00,8,2,Po satu,700,2026-12-11 13:00
+OG-00796,Renovacija Plus,0114696316,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Grocka,2026-12-21 09:00,8,2,satnica,1000,2026-11-18 19:00
+OG-00516,Marija V.,068/1192619,  Berba  jabuka ,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",SEZONSKI POSLOVI,Barajevo,2027-01-10 09:00,6,2,HOURLY,700,2026-11-30 11:00
+OG-00396,Ana D.,065/2871534,RAD U PLASTENIKU!!!,"Sezonski rad u plasteniku, sadnja i branje povrća.",SEZONSKI POSLOVI,Barajevo,2027-01-24 06:00,8,2,HOURLY,550,2026-11-21 17:00
+OG-00484,Jelena S.,,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",selidba,Barajevo,2026-12-20 18:00,8,5,satnica,800,2026-12-03 08:00
+OG-00613,Zidar Plus,+381679996414,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,Lazarevac,13.01.2027 16:00,4,2,po satu,800,2026-12-08 07:00
+OG-00435,Milan K.,060 283 9607,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Pancevo,15/12/2026 22:00,8,1,HOURLY,600,2026-12-05 16:00
+OG-00166,Jelena S.,0629548432,Rad u kargo terminalu,Sortiranje paketa u cargo terminalu aerodroma.,Aerodrom,Aerodrom Nikola Tesla,2026-12-15 08:00,8,6,satnica,750,2026-12-09 17:00
+OG-00958,Sava Logistika d.o.o.,381605614226,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Surčin,2026-12-24 09:00,8,2,HOURLY,850,2026-11-21 10:32
+OG-00624,Ivana P.,062/8082668,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Barajevo,15.01.2027 22:00,8,3,FIXED,6.000,2026-11-23 07:00
+OG-00531,Event Tim,381695667265,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",KETERING I DOGAĐAJI,Zvezdara,10.01.2027 06:00,8,3,HOURLY,650 din,2026-12-07 20:00
+OG-00802,Stanogradnja,+381654514944,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,STARA PAZOVA,21.01.2027 08:00,8,4,HOURLY,900,2026-11-23 08:00
+OG-00420,Stefan J.,0615476583,POPIS ROBE U MAGACINU!!!,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,vračar  ,30.12.2026. 14:00,8,4,Po satu,600,2026-11-19 09:00
+OG-00311,Ivana P.,+381 62 8082668,  Rad  u  plasteniku ,"Sezonski rad u plasteniku, sadnja i branje povrća.",berba,Sopot,16.12.2026 6h,4,4,Po satu,600,2026-11-27 22:00
+OG-00795,Sava Logistika d.o.o.,0605614226,  Istovar  šlepera ,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,Pazova,18.01.2027 14:00,8,3,HOURLY,900 RSD,2026-11-28 20:00
+OG-00381,Renovacija Plus,0114696316,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,Zvezdara,09/01/2027 06:00,8,6,HOURLY,700,2026-11-20 13:00
+OG-00326,Stefan J.,+381615476583,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,Vračar,2027-01-05 16:00,6,3,Po satu,800,2026-11-17 16:00
+OG-00532,Petar M.,066 770 0828,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,PANČEVO,23.01.2027 22:00,10,10,HOURLY,900 din,2026-12-01 19:00
+OG-00900,Sava Logistika d.o.o.,060 561 4226,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Utovar i istovar,lazarevac  ,2026-12-21 14:00,6,2,satnica,600 din,2026-11-15 07:00
+OG-00312,Milan K.,0602839607,  Rad  u  magacinu ,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Savski venac,2027-01-07 14:00,8,6,Po satu,600,2026-11-26 09:00
+OG-00062,Berba Tim,+381633741438,Berba maline,"Sezonski posao: berba maline, rad od jutra.",SEZONSKI POSLOVI,Barajevo,28.11.2026 8h,4,10,po satu,650,2026-11-30 08:00
+OG-00203,Ana D.,065 287 1534,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,magacin,surčin  ,2026-13-05,10,10,po satu,550 din,2026-12-10 17:00
+OG-00104,Logistik Zemun,0112423630,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",fizicki poslovi,Zvezdara,25.12.2026. 08:00,10,2,satnica,900,2026-12-04 19:00
+OG-00079,Petar M.,066 770 0828,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Barajevo,20.01.2027. 09:00,4,2,HOURLY,700,2026-11-19 07:00
+OG-00424,Zidar Plus,0679996414,Dnevnica,"Potrebna dva vredna momka, javite se.",GRADILIŠTE,palilula  ,10/01/2027 16:00,10,4,Po satu,1000 RSD,2026-12-01 08:00
+OG-00668,Jelena S.,+381 62 9548432,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,Rakovica,30.12.2026. 22:00,4,1,satnica,850,2026-12-01 17:00
+OG-00875,Logistik Zemun,060 123 45 67 89 1,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Lazarevac,11.01.2027 06:00,8,1,po satu,600,2026-12-07 22:00
+OG-00404,Banket Sala Ruža,066 232 2047,KONOBARI ZA PROSLAVU!!!,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",konobar,OBRENOVAC,2027-01-02 07:00,8,10,HOURLY,-800,2026-12-03 14:00
+OG-00971,Milan K.,0602839607,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",drva,Grocka,26.01.2027 16h,4,2,fiksno,7000,2026-12-07 10:08
+OG-00314,Plastenik Obrenovac,381685408072,Berba jabuka,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",Sezonski poslovi,Mladenovac,32.12.2026,4,3,HOURLY,650,2026-12-10 17:00
+OG-00748,Kamion Express,0677637601,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,UTOVAR I ISTOVAR,MLADENOVAC,2026-12-15 08:00,4,3,HOURLY,-800,2026-11-20 16:00
+OG-00138,Ana D.,+381652871534,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",preseljenje,Sopot,21.01.2027 06:00,8,3,satnica,1000,2026-12-03 16:00
+OG-00984,Marija V.,068 119 2619,Pomoć na terminalu - hitno,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,Surčin,22.01.2027. 06:00,10,5,HOURLY,700,2026-11-19 20:00
+OG-00456,Stefan J.,061 547 6583,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,AERODROM,surčin  ,2027-01-24 16:00,8,10,po satu,750,2026-11-24 20:00
+OG-00781,Paleta d.o.o.,067 712 0868,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,ZVEZDARA,27.12.2026 09:00,4,3,keš,750,2026-12-10 18:00
+OG-00963,Marija V.,+381681192619,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Savski venac,27.01.2027 18:00,4,2,satnica,750,2026-12-01 17:07
+OG-00728,Kargo Servis,060 367 8638,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,UTOVAR I ISTOVAR,Grocka,2027-01-17 14:00,8,5,satnica,650,2026-12-06 09:00
+OG-00201,Stefan J.,061 547 6583,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",UTOVAR I ISTOVAR,Novi Beograd,03.01.2027 22:00,4,2,Po satu,800,2026-12-07 18:00
+OG-00468,Magacin Centar,062 271 9583,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,UTOVAR I ISTOVAR,Kragujevac,2027-01-06 14:00,10,5,HOURLY,750 din,2026-11-26 12:00
+OG-00275,Petar M.,+381667700828,  Pomoć  na  terminalu ,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,SURČIN,08.01.2027 07:00,8,4,HOURLY,800,2026-11-26 17:00
+OG-00640,Dragan T.,067 987 7065,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Utovar i istovar,N.Beograd,16/12/2026 07:00,10,3,satnica,800 din,2026-11-21 19:00
+OG-00240,Dragan T.,+381 67 9877065,  Rad  u  magacinu ,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Rakovica,17.12.2026 06:00,8,6,po satu,700,2026-11-23 10:00
+OG-00157,Marija V.,381681192619,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Pančevo,14.12.2026. 09:00,8,10,Po satu,600,2026-11-27 11:00
+OG-00511,Brzi Kombi Selidbe,0682458591,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,ZVEZDARA,2027-01-12 16:00,10,2,Po satu,1000 RSD,2026-11-18 16:00
+OG-00190,Kamion Express,0677637601,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Sopot,2026-12-31 09:00,4,2,Po satu,900,2026-11-27 07:00
+OG-00653,Marija V.,068 119 2619,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Zvezdara,25.01.2027. 08:00,8,4,Po satu,850,2026-11-20 20:00
+OG-00131,Petar M.,066 770 0828,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,gradiliste,Zvezdara,2027-01-22 18:00,6,2,HOURLY,950,2026-11-18 08:00
+OG-00997,Ogrev Plus,068 803 8374,Cepanje drva (potrebno više radnika),"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",DRVA,Grocka,2027-01-14 08:00,10,2,satnica,700 din,2026-12-02 04:00
+OG-00910,Dunav Trans,0655661907,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Obrenovac,25.12.2026. 08:00,8,1,satnica,80,2026-11-21 18:00
+OG-00197,Petar M.,066 770 0828,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,grocka  ,11.01.2027. 06:00,8,2,HOURLY,900,2026-12-08 14:00
+OG-00026,Petar M.,+381667700828,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,zemun  ,19.12.2026 16:00,10,4,satnica,850 din,2026-12-06 09:00
+OG-00414,Petar M.,0667700828,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,,savski venac  ,2027-01-25 09:00,8,2,Po satu,650,2026-11-27 19:00
+OG-00199,Stefan J.,0615476583,KONOBAR ZA SVADBU!!!,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",svadbe,Obrenovac,17.12.2026. 18:00,10,2,HOURLY,700,2026-11-24 15:00
+OG-00513,Petar M.,0667700828,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Pančevo,2026-13-05,4,10,HOURLY,800,2026-11-17 08:00
+OG-00977,Gradnja Nova d.o.o.,060 149 9914,MONTŽA SKELE!!!,Postavljanje i skidanje skele na stambenoj zgradi.,gradjevina,barajevo  ,17.12.2026 14h,8,5,HOURLY,1100,2026-11-26 00:00
+OG-00321,Marija V.,0681192619,SELIDBA STANA!!!,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidba,PALILULA,30.12.2026 14:00,8,5,HOURLY,850 RSD,2026-11-28 18:00
+OG-00751,Agro Voćnjak,0684335942,Berba maline,"Sezonski posao: berba maline, rad od jutra.",berba,Grocka,2026-12-18 18:00,8,3,HOURLY,650,2026-12-01 13:00
+OG-00821,Sava Logistika d.o.o.,060 561 4226,  Dnevnica ,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",Magacin i inventar,Savski venac,2027-01-11 22:00,6,3,HOURLY,700 din,2026-11-15 21:00
+OG-00606,Aero Pomoć,060 484 2788,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,Surcin,2027-01-26 14:00,8,2,HOURLY,850,2026-11-19 22:00
+OG-00780,Flajer Tim,0657730428,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,Ostalo,Zemun,19/01/2027 09:00,6,5,HOURLY,600 din,2026-12-01 12:00
+OG-00840,Aero Pomoć,060/4842788,  Pomoć  na  terminalu ,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,Surčin,2027-01-05 16:00,8,3,HOURLY,850 din,2026-12-06 07:00
+OG-00430,Selidbe Pajić,+381695437923,  Selidba  kancelarije ,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,Stari grad,18.12.2026 6h,8,1,FIXED,10000 din,2026-12-07 15:00
+OG-00105,Stefan J.,061/5476583,RADNICI ZA ISTOVAR ROBE!!!,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Mladenovac,2027-01-17 09:00,8,10,po satu,650 din,2026-11-29 16:00
+OG-00377,Milan K.,+381602839607,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,Mladenovac,2026-11-19 08:00,8,2,satnica,600 din,2026-11-22 11:00
+OG-00553,Ivana P.,0628082668,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,UTOVAR I ISTOVAR,mladenovac  ,2026-12-18 09:00,8,10,satnica,800 RSD,2026-11-18 22:00
+OG-00270,Dunav Trans,065/5661907,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",UTOVAR I ISTOVAR,barajevo  ,2027-01-13 14:00,6,3,Po satu,850,2026-11-16 10:00
+OG-00257,Petar M.,060 12,  Montaža  skele ,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Rakovica,2027-01-01 07:00,8,1,satnica,800,2026-11-26 12:00
+OG-00263,Stefan J.,061/5476583,KONOBAR ZA SVADBU!!!,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",konobar,Палилула,06.01.2027. 16:00,8,4,HOURLY,700,2026-12-05 09:00
+OG-00033,Milan K.,381602839607,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,ostalo,Pancevo,31/12/2026 09:00,8,1,satnica,700,2026-12-10 14:00
+OG-00528,Ketering Lipa,0639478454,  Konobar  za  svadbu ,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",ketering i dogadjaji,pančevo  ,29.12.2026 14:00,8,6,HOURLY,900,2026-11-24 17:00
+OG-00259,Milan K.,0602839607,Deljenje flajera,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,Savski venac,27.12.2026. 14:00,8,6,Po satu,650 RSD,2026-12-12 18:00
+OG-00801,Marija V.,+381681192619,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",KETERING I DOGAĐAJI,Aerodrom Nikola Tesla,29.12.2026 22:00,8,5,po satu,900 RSD,2026-11-21 15:00
+OG-00699,Svadbeni Salon Bela,0613871230,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,VOŽDOVAC,2027-01-17 07:00,8,3,po satu,600 din,2026-11-16 15:00
+OG-00175,Agro Voćnjak,0684335942,Berba jabuka,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",Sezonski poslovi,Sopot,11.01.2027. 14:00,6,5,HOURLY,650,2026-11-16 10:00
+OG-00083,Svadbeni Salon Bela,0613871230,HITNO: Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,LAZAREVAC,04/01/2027 18:00,8,6,Po satu,750,2026-11-28 21:00
+OG-00714,Dunav Trans,+381655661907,  Utovar  kamiona ,"Potrebni radnici za utovar robe u kamion, palete i kutije.",UTOVAR I ISTOVAR,Stari grad,2027-01-08 14:00,6,3,HOURLY,750,2026-11-27 08:00
+OG-00089,Magacin Centar,0622719583,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Stara Pazova,2026-12-24 08:00,4,2,Po satu,800,2026-12-04 09:00
+OG-00154,Marija V.,+381 68 1192619,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,AERODROM,Surčin,21.12.2026 22:00,30,10,HOURLY,700,2026-11-20 17:00
+OG-00889,Zidar Plus,+381 67 9996414,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,Mladenovac,2026-12-26 06:00,6,3,Po satu,700 din,2026-11-19 11:00
+OG-00771,Event Tim,0695667265,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,Batajnica,21.12.2026 18h,8,1,HOURLY,600,2026-12-12 11:00
+OG-00617,Selidbe Pajić,069 543 7923,  Dnevnica ,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",Selidbe,ČUKARICA,2027-01-21 08:00,8,10,po satu,750,2026-12-11 10:00
+OG-00427,Dunav Trans,+381655661907,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Stara Pazova,2026-12-30 08:00,8,2,HOURLY,750,2026-12-10 12:00
+OG-00972,Paleta d.o.o.,+381677120868,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Zvezdara,2027-01-12 22:00,8,10,HOURLY,850,2026-12-09 09:25
+OG-00669,Market Sunce,+381652714803,  Popis  robe  u  magacinu ,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",MAGACIN I INVENTAR,Grocka,18.12.2026. 18:00,8,10,Po satu,600,2026-11-24 19:00
+OG-00084,Magacin Centar,0622719583,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,magacin,rakovica  ,2026-12-19 07:00,8,2,HOURLY,550,2026-11-19 22:00
+OG-00739,Brzi Kombi Selidbe,068 245 8591,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",SELIDBE,ZEMUN,21.01.2027 07:00,8,5,FIXED,11000,2026-11-26 08:00
+OG-00773,Stefan J.,061 547 6583,Berba jabuka,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",Sezonski poslovi,GROCKA,25.12.2026 18:00,8,4,HOURLY,500,2026-11-23 13:00
+OG-00094,Svadbeni Salon Bela,0613871230,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,VRAČAR,2027-01-20 18:00,8,2,Po satu,750,2026-11-28 10:00
+OG-00038,Event Tim,+381695667265,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",ketering,LAZAREVAC,26.01.2027 14:00,4,1,HOURLY,800,2026-11-17 14:00
+OG-00883,Banket Sala Ruža,+381 66 2322047,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,surčin  ,17.12.2026. 16:00,6,3,HOURLY,750,2026-11-15 17:00
+OG-00837,Logistik Zemun,+381112423630,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",popis,BEOGRAD,17.01.2027 07:00,8,10,Po satu,800,2026-11-22 21:00
+OG-00129,Dragan T.,+381679877065,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Ketering i događaji,Obrenovac,12.01.2027. 14:00,10,1,satnica,600,2026-11-30 14:00
+OG-00117,Ivana P.,0628082668,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,Savski venac,06.01.2027 22:00,8,2,po satu,900,2026-11-25 12:00
+OG-00174,Stefan J.,0615476583,SLAGANJE DRVA!!!,"Slaganje drva za ogrev u šupu, posao za dva radnika.",drva,Grocka,2027-01-26 18:00,8,2,Po satu,700,2026-11-20 14:00
+OG-00288,Nikola R.,0667402509,  Istovar  šlepera ,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",utovar,PALILULA,20.01.2027. 22:00,10,6,HOURLY,850,2026-12-07 10:00
+OG-00483,Gradnja Nova d.o.o.,0601499914,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",gradiliste,Stara Pazova,2026-12-30 18:00,8,6,satnica,850,2026-11-30 22:00
+OG-00316,Ivana P.,0628082668,Berba maline,"Sezonski posao: berba maline, rad od jutra.",SEZONSKI POSLOVI,Barajevo,28.12.2026 08:00,8,2,HOURLY,650 RSD,2026-11-29 22:00
+OG-00826,Ivana P.,0628082668,  Selidba  stana ,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidbe,Vračar,2027-01-17 18:00,8,1,po satu,1000 din,2026-11-18 22:00
+OG-00444,Sava Logistika d.o.o.,060 561 4226,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",utovar,Rakovica,15.01.2027. 22:00,4,3,po satu,600 din,2026-11-24 13:00
+OG-00510,Čista Sala,0642338687,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,Ostalo,Palilula,19/12/2026 18:00,6,2,HOURLY,500 din,2026-11-16 21:00
+OG-00039,Ivana P.,+381 62 8082668,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",SELIDBE,Палилула,10.01.2027 07:00,8,2,Po satu,950,2026-11-15 20:00
+OG-00334,Ana D.,+381652871534,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",,Grocka,06.01.2027 16:00,8,6,Po satu,700,2026-11-25 18:00
+OG-00274,Magacin Centar,062/2719583,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Obrenovac,22.12.2026 06:00,10,2,Po satu,900,2026-11-26 17:00
+OG-00361,Kamion Express,+381 67 7637601,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,Zemun,2027-01-05 22:00,8,5,Po satu,900,2026-12-02 19:00
+OG-00300,Brzi Kombi Selidbe,+381 68 2458591,  Pomoć  oko  selidbe ,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,sopot  ,2027-01-20 07:00,8,2,FIXED,7000,2026-11-25 07:00
+OG-00281,Dragan T.,381679877065,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",KETERING I DOGAĐAJI,Obrenovac,04.01.2027 22:00,4,3,satnica,700 RSD,2026-12-01 13:00
+OG-00983,Skladište Istok,+381 61 7022674,  popis  robe  u  magacinu!! ,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",skladiste,Stara Pazova,02.01.2027 16:00,8,10,satnica,650,2026-11-18 20:00
+OG-00371,Agro Voćnjak,068 433 5942,  Berba  jabuka ,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",Sezonski poslovi,BARAJEVO,2027-01-27 16:00,8,10,po satu,500,2026-12-12 16:00
+OG-00565,Jelena S.,0629548432,HITNO: Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,RAKOVICA,27.12.2026 18:00,8,2,FIXED,6000 din,2026-12-09 18:00
+OG-00052,Ivana P.,+381628082668,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Novi Beograd,2027-01-21 07:00,8,5,Po satu,800 din,2026-12-01 22:00
+OG-00196,Dragan T.,067 987 7065,  Cepanje  drva ,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,GROCKA,19.01.2027 07:00,8,1,za ceo posao,7000,2026-11-22 16:00
+OG-00541,Zidar Plus,0679996414,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,PALILULA,15.12.2026 22h,10,3,po satu,1000,2026-11-29 20:00
+OG-00784,Ogrev Plus,068 803 8374,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Barajevo,2027-01-02 09:00,8,2,FIXED,5500,2026-11-30 13:00
+OG-00114,Marija V.,0681192619,Berba maline,"Sezonski posao: berba maline, rad od jutra.",sezonski poslovi,SOPOT,26.01.2027 8h,10,10,Po satu,650,2026-12-02 17:00
+OG-00471,Flajer Tim,0657730428,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,Kragujevac,22.12.2026 16h,8,5,HOURLY,800 din,2026-11-30 18:00
+OG-00912,Dunav Trans,0655661907,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",istovar,Novi Beograd,2026-12-29 07:00,6,3,satnica,800,2026-12-10 22:00
+OG-00111,Ana D.,065 287 1534,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,utovar,Stari grad,23/01/2027 06:00,8,3,satnica,800 din,2026-11-17 10:00
+OG-00152,Milan K.,0602839607,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,mladenovac  ,2027-01-12 08:00,8,5,HOURLY,850,2026-11-22 11:00
+OG-00704,Market Sunce,065/2714803,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Gradilište,Čukarica,2026-12-28 18:00,8,10,HOURLY,650,2026-12-08 07:00
+OG-00214,Logistik Zemun,011 242 3630,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Zemun,15.11.2026 08:00,8,4,HOURLY,750,2026-11-18 07:00
+OG-00074,Dragan T.,+381 67 9877065,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,OSTALO,Dorcol,21.12.2026 18:00,4,1,satnica,550,2026-12-07 16:00
+OG-00913,Kamion Express,0677637601,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",,NOVI BEOGRAD,2026-12-23 16:00,4,6,HOURLY,900,2026-11-18 07:00
+OG-00641,Logistik Zemun,+381 11 2423630,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,utovar istovar,Surčin,2026-12-22 06:00,8,4,satnica,650,2026-12-09 13:00
+OG-00360,Nikola R.,066 740 2509,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",gradiliste,Mladenovac,2026-12-20 18:00,10,10,Po satu,950,2026-12-03 12:00
+OG-00306,Milan K.,0602839607,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,zvezdara  ,11.01.2027 22:00,8,10,HOURLY,700,2026-12-06 17:00
+OG-00514,Dunav Trans,065 566 1907,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,UTOVAR I ISTOVAR,Obrenovac,2026-13-05,4,6,Po satu,600,2026-11-25 21:00
+OG-00464,Ana D.,0652871534,  Inventar  u  prodavnici ,Popis artikala i inventar u prodavnici tokom noći.,magacin,Čukarica,09.01.2027 14:00,8,10,HOURLY,650 RSD,2026-11-25 09:00
+OG-00834,Flajer Tim,0657730428,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,Ostalo,NOVI BEOGRAD,2027-01-16 18:00,8,10,Po satu,700,2026-11-16 19:00
+OG-00421,Nikola R.,066 740 2509,POPIS ROBE U MAGACINU!!!,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,STARA PAZOVA,06.01.2027 22:00,8,3,Po satu,600 din,2026-12-08 11:00
+OG-00722,Ana D.,0652871534,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,barajevo  ,27.12.2026 07:00,4,5,FIXED,4000 din,2026-11-17 07:00
+OG-00379,Stefan J.,0615476583,   ,Istovar kombija i nošenje džakova do magacinske rampe.,fizicki poslovi,sopot  ,23.12.2026 14h,4,2,po satu,650 din,2026-11-28 16:00
+OG-00302,Dunav Trans,0655661907,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Barajevo,2026-12-14 06:00,8,6,satnica,800,2026-12-02 11:00
+OG-00494,Kamion Express,+381677637601,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Palilula,11.01.2027 14:00,8,1,Po satu,750 din,2026-11-25 19:00
+OG-00765,Kamion Express,067 763 7601,HITNO: Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,UTOVAR I ISTOVAR,MLADENOVAC,2027-01-01 14:00,8,4,po satu,750,2026-11-26 07:00
+OG-00458,Logistik Zemun,011 242 3630,ISTOVAR ŠLEPERA!!!,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,OBRENOVAC,2026-12-29 08:00,4,5,HOURLY,650 din,2026-11-20 12:00
+OG-00790,Event Tim,0695667265,PROMOTER U TRŽNOM CENTRU!!!,"Promocija novog proizvoda, deljenje flajera kupcima.",OSTALO,Obrenovac,2026-12-30 08:00,10,2,HOURLY,750,2026-11-28 19:00
+OG-00520,Milan K.,0602839607,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",drva,Grocka,26.01.2027 16h,4,2,fiksno,7000,2026-12-07 09:00
+OG-00522,Market Sunce,+381652714803,  Čišćenje  posle  događaja ,Čišćenje sale i spremanje posle koncerta.,Ostalo,Kraljevo,2027-01-23 08:00,6,5,HOURLY,550 RSD,2026-11-18 10:00
+OG-00040,Ivana P.,062 808 2668,  Rad  u  plasteniku ,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,Obrenovac,20.01.2027 18h,8,3,Po satu,600,2026-12-09 22:00
+OG-00307,Jelena S.,+381629548432,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Zvezdara,2026-12-18 07:00,8,1,HOURLY,600,2026-12-02 13:00
+OG-00723,Jelena S.,+381 62 9548432,KONOBAR ZA SVADBU!!!,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Čukarica,19.01.2027 07:00,6,0,HOURLY,600,2026-11-30 13:00
+OG-00787,Sava Logistika d.o.o.,060 561 4226,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,BEOGRAD,25.12.2026. 14:00,8,6,HOURLY,700 din,2026-12-06 16:00
+OG-00278,Nikola R.,066/7402509,HITNO: Hitno potrebni momci,"Fizički posao, dobra dnevnica, detalji na telefon.",UTOVAR I ISTOVAR,Palilula,2026-13-05,8,1,satnica,800,2026-12-01 10:00
+OG-00295,Ivana P.,+381 62 8082668,POMOĆ PRI UTOVARU!!!,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Mladenovac,01.01.2027 16:00,8,10,HOURLY,650 din,2026-11-21 17:00
+OG-00626,Kamion Express,0677637601,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Zvezdara,2027-01-28 06:00,10,5,HOURLY,750,2026-11-30 22:00
+OG-00726,Stanogradnja,+381654514944,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,voždovac  ,2026-12-10 08:00,8,2,HOURLY,1.000,2026-11-10 10:00
+OG-00814,Flajer Tim,065 773 0428,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,ostalo,Surčin,18.01.2027 09:00,8,3,Po satu,550,2026-11-22 15:00
+OG-00878,Ivana P.,062 808 2668,  Pomoć  oko  selidbe ,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,Savski venac,2026-12-23 08:00,8,1,HOURLY,850,2026-11-29 21:00
+OG-00395,Flajer Tim,065 773 0428,Posao za vikend,"Fizički posao, dobra dnevnica, detalji na telefon.",Ostalo,LAZAREVAC,2026-12-14 16:00,10,5,HOURLY,550,2026-11-15 13:00
+OG-00810,Gala Ketering,064/3342608,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,Lazarevac,2027-01-03 14:00,8,2,satnica,800,2026-12-09 10:00
+OG-00417,Stefan J.,061 547 6583,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",Aerodrom,surčin  ,2027-01-27 22:00,6,4,HOURLY,650,2026-11-28 18:00
+OG-00112,Market Sunce,+381 65 2714803,HITNO: Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",MAGACIN I INVENTAR,Mladenovac,16.01.2027 07:00,4,1,satnica,650 din,2026-12-03 20:00
+OG-00268,Dragan T.,381679877065,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,obrenovac  ,10.01.2027. 16:00,6,5,HOURLY,800,2026-11-24 21:00
+OG-00999,Voćar Grocka,0697067228,Berba jabuka - hitno,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",Sezonski poslovi,mladenovac  ,24/01/2027 06:00,6,3,HOURLY,500,2026-11-28 03:00
+OG-00828,Paleta d.o.o.,067 712 0868,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,OBRENOVAC,2027-01-04 14:00,8,4,HOURLY,850,2026-12-04 10:00
+OG-00558,Gala Ketering,+381643342608,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Obrenovac,14.12.2026 16h,48,2,Po satu,800 RSD,2026-12-04 17:00
+OG-00635,Market Sunce,065 271 4803,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",drugo,Obrenovac,29.12.2026 18:00,6,2,HOURLY,700 RSD,2026-11-24 22:00
+OG-00634,Berba Tim,063 374 1438,BERBA MALINE!!!,"Sezonski posao: berba maline, rad od jutra.",poljoprivreda,Beograd,15.01.2027 16:00,10,3,HOURLY,500,2026-12-01 19:00
+OG-00721,Kamion Express,0677637601,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Rakovica,2026-12-30 09:00,8,4,po satu,750,2026-12-04 07:00
+OG-00813,Selidbe Pajić,069 543 7923,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,Novi Beograd,29/12/2026 07:00,10,10,ukupno,13000,2026-11-15 13:00
+OG-00924,Kargo Servis,381603678638,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,aerodrom,surčin  ,2027-01-23 09:00,8,1,HOURLY,850,2026-11-17 18:00
+OG-00577,Kamion Express,381677637601,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Pancevo,09/12/2026 08:00,4,5,Po satu,850,2026-11-10 10:00
+OG-00294,Drvara Sopot,0644684531,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,ČUKARICA,16.01.2027. 16:00,8,2,ukupno,4000,2026-12-02 18:00
+OG-00574,Stanogradnja,0654514944,  Montaža  skele ,Postavljanje i skidanje skele na stambenoj zgradi.,gradjevina,Niš,02.01.2027. 09:00,10,10,HOURLY,950 din,2026-12-12 13:00
+OG-00037,Banket Sala Ruža,066 232 2047,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",ketering,Novi Beograd,24.12.2026 07:00,4,1,HOURLY,700 RSD,2026-12-09 18:00
+OG-00508,Drvara Sopot,064 468 4531,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Lazarevac,14/01/2027 09:00,4,4,HOURLY,700,2026-12-03 13:00
+OG-00211,Stefan J.,0615476583,Deljenje flajera,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,ZVEZDARA,2026-12-15 07:00,4,1,po satu,700,2026-11-27 20:00
+OG-00709,Promo Agencija Klik,061 176 8805,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,obrenovac  ,2027-01-26 18:00,8,2,HOURLY,600,2026-12-04 16:00
+OG-00487,Flajer Tim,0657730428,DEGUSTACIJA U MARKETU!!!,Hostese za degustaciju i promociju u marketu.,OSTALO,vračar  ,2026-12-28 18:00,10,2,satnica,700 din,2026-12-11 13:00
+OG-00535,Jelena S.,0629548432,HITNO: Posao za vikend,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",Magacin i inventar,Vozdovac,22.12.2026 08:00,10,10,po satu,800 RSD,2026-11-28 22:00
+OG-00597,Dragan T.,067 987 7065,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,UTOVAR I ISTOVAR,Sopot,09.01.2027 14h,4,2,HOURLY,850,2026-11-23 16:00
+OG-00407,Sava Logistika d.o.o.,060/5614226,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,utovar istovar,Savski venac,2027-01-13 07:00,8,10,Po satu,600,2026-11-20 17:00
+OG-00325,Sava Logistika d.o.o.,+381605614226,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Voždovac,19.12.2026 08:00,8,5,HOURLY,750 RSD,2026-11-26 14:00
+OG-00183,Marija V.,0681192619,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,barajevo  ,11/01/2027 09:00,10,2,po satu,700 RSD,2026-12-08 21:00
+OG-00576,Nikola R.,0667402509,RAD U KARGO TERMINALU!!!,Sortiranje paketa u cargo terminalu aerodroma.,AERODROM,Surčin,2027-01-27 08:00,4,6,HOURLY,850,2026-12-08 09:00
+OG-00261,Kargo Servis,060/3678638,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,prtljag,Aerodrom,01.01.2027 22:00,8,6,HOURLY,750,2026-12-06 11:00
+OG-00953,Kargo Servis,060 367 8638,ISTOVAR ŠLEPERA!!!,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Vračar,20/01/2027 16:00,10,2,HOURLY,750,2026-11-21 12:48
+OG-00098,Ketering Lipa,0639478454,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",KETERING I DOGAĐAJI,Obrenovac,06/01/2027 06:00,4,2,HOURLY,700 din,2026-11-29 21:00
+OG-00208,Event Tim,+381695667265,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",svadbe,Stari grad,2026-12-22 07:00,4,6,HOURLY,900,2026-12-12 13:00
+OG-00707,Skladište Istok,061 702 2674,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,MAGACIN I INVENTAR,obrenovac  ,20.01.2027 14:00,4,10,HOURLY,550,2026-11-17 16:00
+OG-00126,Nikola R.,066 740 2509,Berba maline,"Sezonski posao: berba maline, rad od jutra.",sezonski,Obrenovac,2027-01-02 08:00,6,5,HOURLY,550,2026-12-05 12:00
+OG-00021,Magacin Centar,0622719583,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Gradilište,Pančevo,25.12.2026 14:00,8,1,HOURLY,800 RSD,2026-11-25 07:00
+OG-00449,Aero Pomoć,060 484 2788,RAD U KARGO TERMINALU!!!,Sortiranje paketa u cargo terminalu aerodroma.,Aerodrom,Aerodrom Nikola Tesla,2027-01-14 22:00,4,1,HOURLY,700 RSD,2026-11-30 08:00
+OG-00627,Berba Tim,0633741438,  Rad  u  plasteniku ,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,grocka  ,25.12.2026 09:00,8,2,satnica,500,2026-12-04 21:00
+OG-00652,Market Sunce,065/2714803,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,Ostalo,Grocka,2026-12-20 09:00,8,2,po satu,650 RSD,2026-11-30 12:00
+OG-00426,Kargo Servis,+381603678638,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",utovar-istovar,Stari grad,2027-01-21 06:00,6,2,satnica,850,2026-11-26 14:00
+OG-00221,Milan K.,,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",SELIDBE,Grocka,2026-12-17 22:00,10,4,HOURLY,800 din,2026-11-21 14:00
+OG-00712,Ana D.,0652871534,   ,Sortiranje paketa u cargo terminalu aerodroma.,Aerodrom,Surčin,12.01.2027 06:00,8,1,HOURLY,850,2026-11-19 19:00
+OG-00502,Dragan T.,0679877065,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Zvezdara,21.01.2027. 18:00,4,2,Po satu,750 din,2026-11-15 16:00
+OG-00560,Čista Sala,+381 64 2338687,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,ostalo,barajevo  ,2026-12-25 18:00,8,1,po satu,-550,2026-12-05 14:00
+OG-00593,Market Sunce,381652714803,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,MAGACIN I INVENTAR,SURČIN,2026-12-14 09:00,8,5,Po satu,550 din,2026-11-17 17:00
+OG-00071,Paleta d.o.o.,067 712 0868,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,RAKOVICA,2027-01-13 14:00,10,5,HOURLY,750,2026-12-01 15:00
+OG-00599,Paleta d.o.o.,+381 67 7120868,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Zvezdara,32.12.2026,6,2,HOURLY,800,2026-11-21 22:00
+OG-00233,Stefan J.,0615476583,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,Ostalo,BEOGRAD,19.01.2027 09:00,8,2,po satu,650,2026-11-23 08:00
+OG-00643,Ivana P.,+381628082668,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,čukarica  ,2027-01-18 18:00,8,4,po satu,-900,2026-11-17 12:00
+OG-00086,Dragan T.,0679877065,   ,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",ketering,Čukarica,28.12.2026 22:00,8,5,HOURLY,600,2026-11-21 11:00
+OG-00260,Jelena S.,062/9548432,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,UTOVAR I ISTOVAR,OBRENOVAC,31.12.2026 16:00,0,4,po satu,700 din,2026-11-24 10:00
+OG-00188,Ivana P.,0628082668,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,Bgd,2027-01-03 22:00,10,2,fiksno,6000 din,2026-11-30 10:00
+OG-00389,Marija V.,+381 68 1192619,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,Surčin,17.12.2026 09:00,6,1,HOURLY,800,2026-11-29 20:00
+OG-00401,Kamion Express,0677637601,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Чукарица,12.01.2027 06:00,10,2,HOURLY,0,2026-12-06 11:00
+OG-00477,Kargo Servis,381603678638,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",aerodrom,Surčin,2027-01-26 22:00,8,10,HOURLY,650 RSD,2026-12-12 20:00
+OG-00954,Marija V.,0681192619,POMOĆ PRI UTOVARU!!!,Utovar nameštaja iz fabrike u kamione za isporuku.,utovar/istovar,Stara Pazova,2027-01-05 08:00,6,4,HOURLY,650,2026-11-28 19:56
+OG-00850,Ketering Lipa,063 947 8454,HITNO: Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Grocka,18.01.2027 06:00,10,5,HOURLY,-600,2026-12-01 15:00
+OG-00552,Inventar Pro,063/6279418,  Inventar  u  prodavnici ,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,mladenovac  ,18.12.2026 14:00,4,10,po satu,600 din,2026-11-21 12:00
+OG-00346,Nikola R.,066 740 2509,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",drva,Sopot,29/12/2026 18:00,8,6,fiksno,8000,2026-12-02 18:00
+OG-00550,Milan K.,381602839607,Berba maline,"Sezonski posao: berba maline, rad od jutra.",sezonski,Grocka,03.01.2027 06:00,30,4,Po satu,650,2026-12-07 15:00
+OG-00949,Stefan J.,0615476583,Potreban radnik,"Potrebna dva vredna momka, javite se.",Ostalo,Dorcol,12.01.2027 06:00,8,3,satnica,750 din,2026-11-20 08:00
+OG-00254,Skladište Istok,+381617022674,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,MAGACIN I INVENTAR,VRAČAR,2027-01-14 18:00,8,1,HOURLY,800 RSD,2026-11-21 21:00
+OG-00940,Promo Agencija Klik,0611768805,  Deljenje  flajera ,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",drugo,Barajevo,2027-01-14 22:00,8,5,HOURLY,0,2026-11-25 21:00
+OG-00068,Ivana P.,0628082668,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",selidba,Obrenovac,29.12.2026 07:00,8,4,satnica,800,2026-11-21 19:00
+OG-00702,Event Tim,069/5667265,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,OSTALO,Barajevo,29.12.2026 22:00,4,1,HOURLY,700,2026-11-20 15:00
+OG-00481,Jelena S.,062 954 8432,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",sezonski,Mladenovac,2026-12-16 06:00,4,6,HOURLY,650,2026-11-21 16:00
+OG-00690,Renovacija Plus,011 469 6316,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,Palilula,01.01.2027 06:00,4,10,fiksno,15000 din,2026-12-03 19:00
+OG-00363,Čista Sala,064 233 8687,Hitno potrebni momci,"Potrebna dva vredna momka, javite se.",Sezonski poslovi,Barajevo,15.12.2026 16:00,8,2,po satu,600 din,2026-11-24 14:00
+OG-00629,Ana D.,065 287 1534,  Popis  robe  u  magacinu ,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",skladiste,Stara Pazova,2026-12-17 22:00,4,10,po satu,650 din,2026-11-27 13:00
+OG-00579,Nikola R.,0667402509,SELIDBA STANA!!!,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidbe,Barajevo,2027-01-28 09:00,8,4,HOURLY,750,2026-11-23 10:00
+OG-00660,Kamion Express,0677637601,  Selidba  stana ,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",,Земун,2027-01-06 06:00,8,2,HOURLY,750,2026-12-11 09:00
+OG-00020,Marija V.,0681192619,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,mladenovac  ,08/01/2027 09:00,8,2,satnica,900,2026-11-22 07:00
+OG-00422,Dragan T.,0679877065,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",,Sopot,2027-01-07 18:00,10,2,fiksno,6500 din,2026-11-19 11:00
+OG-00882,Svadbeni Salon Bela,061/3871230,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",ketering,rakovica  ,2027-01-03 08:00,8,3,Po satu,850 din,2026-12-10 11:00
+OG-00044,Milan K.,060 283 9607,  Slaganje  drva ,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Rakovica,21.12.2026 09:00,4,-2,HOURLY,700 din,2026-11-23 16:00
+OG-00603,Kargo Servis,060 367 8638,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",Aerodrom,Aerodrom Nikola Tesla,16.01.2027. 07:00,10,3,satnica,750 RSD,2026-12-08 11:00
+OG-00732,Jelena S.,0629548432,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,VOŽDOVAC,2027-01-10 18:00,10,1,po satu,1.100,2026-11-22 13:00
+OG-00920,Marija V.,068 119 2619,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Savski venac,21.01.2027. 16:00,10,6,Po satu,1000,2026-12-01 21:00
+OG-00156,Marija V.,068/1192619,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Pančevo,2027-01-07 16:00,8,6,dogovor,750,2026-11-16 09:00
+OG-00512,Zidar Plus,067/9996414,  Iznošenje  šuta ,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,Obrenovac,2027-01-02 22:00,6,4,HOURLY,750 RSD,2026-11-29 20:00
+OG-00968,Renovacija Plus,011 469 6316,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",selidba,sopot  ,25.12.2026 08:00,6,5,po satu,750,2026-12-04 11:42
+OG-00320,Čista Sala,064/2338687,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,Pančevo,28/01/2027 06:00,4,2,Po satu,750 din,2026-11-28 15:00
+OG-00546,Paleta d.o.o.,0677120868,POTREBAN RADNIK!!!,"Fizički posao, dobra dnevnica, detalji na telefon.",Utovar i istovar,Земун,21.12.2026 06:00,8,3,HOURLY,750 din,2026-11-28 22:00
+OG-00743,Kargo Servis,0603678638,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",aerodromski poslovi,surčin  ,21.12.2026 08:00,8,10,HOURLY,800,2026-12-09 20:00
+OG-00670,Kamion Express,+381677637601,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",selidba,STARI GRAD,03.01.2027. 09:00,8,1,HOURLY,900,2026-11-18 09:00
+OG-00742,Petar M.,0667700828,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,ostalo,Rakovica,2027-01-21 22:00,8,6,po satu,600,2026-12-02 09:00
+OG-00018,Renovacija Plus,011 469 6316,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",selidba,sopot  ,25.12.2026 08:00,6,5,po satu,750,2026-12-04 11:00
+OG-00961,Market Sunce,0652714803,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",razno,Pančevo,19.12.2026 16:00,8,2,po satu,550 RSD,2026-11-30 21:23
+OG-00563,Magacin Centar,+381 62 2719583,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,skladiste,Раковица,23.12.2026. 07:00,6,3,HOURLY,600,2026-12-06 12:00
+OG-00827,Renovacija Plus,011 469 6316,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,gradiliste,Pancevo,28/12/2026 08:00,6,2,satnica,1000,2026-11-26 10:00
+OG-00755,Ogrev Plus,0688038374,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",cepanje drva,Čukarica,15.01.2027 07:00,4,2,FIXED,6.500,2026-12-04 17:00
+OG-00186,Dunav Trans,0655661907,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Palilula,2026-12-20 06:00,6,3,HOURLY,700,2026-12-10 20:00
+OG-00835,Berba Tim,063 374 1438,Posao za vikend,"Fizički posao, dobra dnevnica, detalji na telefon.",sezonski,Obrenovac,2026-12-24 22:00,8,2,Po satu,550 RSD,2026-12-06 16:00
+OG-00107,Gala Ketering,+381643342608,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Čukarica,2026-12-24 07:00,8,2,po satu,700 din,2026-12-12 10:00
+OG-00002,Nikola R.,066 740 2509,Posao za vikend,"Potrebna dva vredna momka, javite se.",ketering i dogadjaji,mladenovac  ,19.12.2026 07:00,8,2,po satu,850,2026-11-16 14:00
+OG-00534,Petar M.,+381 66 7700828,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,Novi Sad,14.01.2027. 14:00,6,6,za ceo posao,8000,2026-11-18 10:00
+OG-00861,Marija V.,+381681192619,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,AERODROM,Surčin,22.01.2027 06:00,10,5,Po satu,700,2026-11-19 17:00
+OG-00474,Market Sunce,0652714803,RAD U MAGACINU!!!,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Rakovica,20.01.2027 14:00,8,2,Po satu,650 din,2026-11-15 09:00
+OG-00015,Gala Ketering,381643342608,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",ketering,beograd,19.12.2026 06:00,8,4,HOURLY,850,2026-12-01 22:00
+OG-00762,Paleta d.o.o.,381677120868,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,utovar/istovar,Obrenovac,2027-01-01 08:00,10,3,po satu,800 din,2026-11-18 20:00
+OG-00740,Dragan T.,0679877065,Hitno potrebni momci,"Potrebna dva vredna momka, javite se.",Selidbe,Vracar,17.01.2027 18:00,4,10,HOURLY,950 din,2026-11-17 14:00
+OG-00970,Event Tim,+381695667265,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,rakovica  ,27.01.2027 18:00,6,4,po satu,600,2026-12-11 14:18
+OG-00476,Jelena S.,0629548432,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,Grocka,21.12.2026 22:00,8,4,po satu,850,2026-12-01 11:00
+OG-00206,Stefan J.,+381615476583,  Pomoćni  radnik  na  gradilištu ,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,grocka  ,02.12.2026 08:00,6,6,Po satu,750,2026-11-10 10:00
+OG-00648,Promo Agencija Klik,0611768805,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,Centar,2027-01-10 07:00,0,6,Po satu,550,2026-11-20 12:00
+OG-00035,Petar M.,+381 66 7700828,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidbe,PALILULA,30.12.2026 18:00,4,1,HOURLY,850,2026-12-09 19:00
+OG-00425,Inventar Pro,0636279418,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",skladiste,STARA PAZOVA,2027-01-03 08:00,4,1,HOURLY,750,2026-11-27 21:00
+OG-00078,Stefan J.,+381615476583,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,OSTALO,pančevo  ,2027-01-21 08:00,8,2,po satu,500 din,2026-11-21 13:00
+OG-00209,Ana D.,+381652871534,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidbe,VRAČAR,25.01.2027. 06:00,8,3,po satu,750,2026-11-22 16:00
+OG-00224,Dunav Trans,+381 65 5661907,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",,St Pazova,11.01.2027 08:00,8,6,HOURLY,800,2026-11-18 11:00
+OG-00519,Market Sunce,381652714803,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,palilula  ,28.01.2027 14h,8,5,HOURLY,700,2026-12-04 21:00
+OG-00659,Paleta d.o.o.,0677120868,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,STARI GRAD,19.12.2026 14:00,8,2,HOURLY,800,2026-12-02 15:00
+OG-00461,Gradnja Nova d.o.o.,0601499914,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,LAZAREVAC,2027-01-17 07:00,10,2,HOURLY,1050 din,2026-12-03 14:00
+OG-00785,Inventar Pro,063/6279418,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,MAGACIN I INVENTAR,Surčin,2026-13-05,8,5,Po satu,700,2026-11-16 15:00
+OG-00132,Milan K.,060 283 9607,Deljenje flajera,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,Zemun,14.01.2027 14h,4,6,satnica,500,2026-11-30 21:00
+OG-00155,Milan K.,060 283 9607,Rad u kargo terminalu,Sortiranje paketa u cargo terminalu aerodroma.,AERODROM,Surcin,08/01/2027 06:00,4,3,po satu,750,2026-11-29 08:00
+OG-00608,Drvara Sopot,+381644684531,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Beograd,2027-01-20 16:00,4,5,HOURLY,850,2026-11-30 10:00
+OG-00189,Nikola R.,0667402509,Berba jabuka,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",Gradilište,Barajevo,12/01/2027 18:00,8,2,HOURLY,550 din,2026-12-01 12:00
+OG-00159,Dragan T.,0679877065,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,sopot  ,2026-12-29 06:00,8,3,po satu,750,2026-11-18 08:00
+OG-00662,Sava Logistika d.o.o.,+381605614226,HITNO: Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,St Pazova,01.01.2027 16h,8,3,HOURLY,750,2026-12-03 08:00
+OG-00673,Stanogradnja,+381654514944,IZNOŠENJE ŠUTA!!!,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,Zemun,23.12.2026 22:00,8,2,satnica,850,2026-12-07 20:00
+OG-00292,Nikola R.,+381 66 7402509,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Dorcol,26/12/2026 09:00,8,2,satnica,700,2026-12-11 14:00
+OG-00856,Gala Ketering,0643342608,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",ketering,Lazarevac,29.12.2026 06:00,8,2,HOURLY,850,2026-12-07 10:00
+OG-00004,Selidbe Pajić,069 543 7923,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,stari grad  ,28.12.2026 09:00,8,3,ukupno,6.000,2026-12-01 21:00
+OG-00031,Dragan T.,0679877065,POPIS ROBE U MAGACINU!!!,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",magacin,Mladenovac,18.12.2026 9h,8,5,Po satu,700 din,2026-11-27 11:00
+OG-00763,Čista Sala,0642338687,Deljenje flajera,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Selidbe,novi beograd  ,2026-12-22 16:00,8,10,po satu,550 RSD,2026-11-30 21:00
+OG-00227,Ketering Lipa,+381 63 9478454,KONOBAR ZA SVADBU!!!,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Zvezdara,2026-12-22 09:00,8,5,satnica,650,2026-11-18 07:00
+OG-00207,Magacin Centar,+381622719583,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,Zvezdara,22.01.2027. 06:00,8,5,HOURLY,600,2026-12-05 11:00
+OG-00072,Ana D.,0652871534,POMOĆNI RADNIK NA GRADILIŠTU!!!,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",gradiliste,Mladenovac,2026-12-19 16:00,4,4,satnica,1.000,2026-12-12 19:00
+OG-00447,Paleta d.o.o.,0677120868,HITNO: Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,GROCKA,19.01.2027 08:00,6,2,HOURLY,800,2026-12-12 21:00
+OG-00332,Banket Sala Ruža,066 232 2047,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Gradilište,Aerodrom Nikola Tesla,08.01.2027 14h,8,2,Po satu,650,2026-11-26 17:00
+OG-00454,Ivana P.,0628082668,HITNO: Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Grocka,11.01.2027. 16:00,4,10,FIXED,7.000,2026-12-01 20:00
+OG-00925,Sava Logistika d.o.o.,060 561 4226,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,Borca,2026-12-14 14:00,6,6,po satu,650,2026-11-24 18:00
+OG-00754,Kargo Servis,+381603678638,Rad u kargo terminalu,Sortiranje paketa u cargo terminalu aerodroma.,aerodrom,surčin  ,2027-01-11 14:00,6,2,satnica,800 din,2026-11-23 22:00
+OG-00130,Stefan J.,0615476583,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,PALILULA,08.01.2027 16:00,8,2,HOURLY,850,2026-12-12 17:00
+OG-00351,Nikola R.,+381667402509,  Istovar  šlepera ,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Obrenovac,25.01.2027 06:00,4,3,Po satu,700,2026-11-25 12:00
+OG-00276,Stefan J.,0615476583,Berba maline,"Sezonski posao: berba maline, rad od jutra.",Sezonski poslovi,Barajevo,24.12.2026 06:00,8,10,satnica,500,2026-11-18 11:00
+OG-00337,Gradnja Nova d.o.o.,060 149 9914,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,PALILULA,2026-12-21 18:00,10,3,po satu,800,2026-11-23 18:00
+OG-00087,Ketering Lipa,0639478454,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Pancevo,31.12.2026. 08:00,8,5,HOURLY,850,2026-11-15 15:00
+OG-00329,Nikola R.,+381 66 7402509,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Barajevo,16.01.2027 16:00,8,3,HOURLY,850 din,2026-12-10 17:00
+OG-00340,Stefan J.,,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,sopot  ,09.01.2027 22:00,6,1,Po satu,550,2026-11-29 18:00
+OG-00495,Selidbe Pajić,,  Selidba  stana ,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,Sopot,11.01.2027 09:00,8,4,HOURLY,850 din,2026-11-30 14:00
+OG-00010,Event Tim,069 566 7265,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,Ostalo,Voždovac,2027-01-20 06:00,0,2,HOURLY,650,2026-12-08 17:00
+OG-00738,Sava Logistika d.o.o.,+381605614226,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,fizicki poslovi,Vračar,21/01/2027 16:00,8,6,satnica,700,2026-11-22 13:00
+OG-00693,Dragan T.,067 987 7065,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",skladiste,Rakovica,08.12.2026. 08:00,8,2,HOURLY,750,2026-12-11 07:00
+OG-00948,Kamion Express,067/7637601,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",SELIDBE,Grocka,2027-01-07 09:00,10,3,po satu,950 RSD,2026-12-12 18:00
+OG-00906,Stanogradnja,+381 65 4514944,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",gradiliste,Novi Beograd,18.01.2027 18:00,4,2,HOURLY,1100 din,2026-12-03 07:00
+OG-00305,Petar M.,066/7700828,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,magacin,OBRENOVAC,2026-12-14 08:00,6,3,satnica,700 din,2026-12-07 11:00
+OG-00830,Banket Sala Ruža,066 232 2047,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",ketering i dogadjaji,Lazarevac,2027-01-04 14:00,8,10,HOURLY,750,2026-12-05 19:00
+OG-00879,Drvara Sopot,+381 64 4684531,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",,lazarevac  ,08.01.2027 06:00,8,3,ukupno,5000,2026-11-19 19:00
+OG-00301,Berba Tim,0633741438,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,mladenovac  ,22.12.2026. 09:00,8,4,Po satu,650,2026-11-27 19:00
+OG-00931,Aero Pomoć,060 484 2788,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,Aerodrom Nikola Tesla,2027-01-20 06:00,4,1,Po satu,650 RSD,2026-11-15 22:00
+OG-00529,Dunav Trans,+381655661907,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Novi Beograd,24.01.2027 06:00,8,4,Po satu,600 din,2026-12-05 18:00
+OG-00180,Ivana P.,381628082668,  Selidba  stana ,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,Surčin,22.12.2026 7h,8,6,Po satu,850 RSD,2026-12-04 13:00
+OG-00234,Nikola R.,066 740 2509,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",drugo,Rakovica,2027-01-14 09:00,8,2,Po satu,700 din,2026-12-03 11:00
+OG-00194,Stanogradnja,0654514944,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,Zemun,2027-01-11 16:00,4,5,Po satu,900,2026-12-02 12:00
+OG-00687,Skladište Istok,+381617022674,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,GROCKA,27.12.2026 07:00,8,2,HOURLY,650 din,2026-11-20 17:00
+OG-00067,Gala Ketering,064 334 2608,KONOBARI ZA PROSLAVU!!!,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Barajevo,18.12.2026. 08:00,8,4,satnica,750,2026-12-10 21:00
+OG-00001,Milan K.,0602839607,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,NOVI BEOGRAD,sutra ujutru,10,3,Po satu,650,2026-12-01 12:00
+OG-00258,Banket Sala Ruža,0662322047,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,Sopot,2027-01-21 08:00,6,4,Po satu,600 RSD,2026-12-01 07:00
+OG-00947,Drvara Sopot,0644684531,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Barajevo,24.01.2027 06:00,10,1,za ceo posao,3500,2026-11-21 15:00
+OG-00023,Voćar Grocka,0697067228,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",SEZONSKI POSLOVI,Barajevo,22.01.2027 16:00,10,2,Po satu,600 din,2026-11-26 20:00
+OG-00187,Brzi Kombi Selidbe,068/2458591,  Selidba  kancelarije ,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,Čukarica,20/12/2026 22:00,4,2,FIXED,7000,2026-11-19 18:00
+OG-00851,Marija V.,+381 68 1192619,POSAO ZA VIKEND!!!,"Potrebna dva vredna momka, javite se.",Ostalo,obrenovac  ,15.01.2027 08:00,8,1,HOURLY,550,2026-11-15 18:00
+OG-00140,Stefan J.,0615476583,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,Aerodrom,2027-01-16 08:00,10,10,FIXED,11000,2026-12-12 08:00
+OG-00048,Stefan J.,+381615476583,  Pomoć  pri  utovaru ,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Mladenovac,2027-01-02 22:00,8,4,HOURLY,800,2026-12-09 19:00
+OG-00145,Sava Logistika d.o.o.,060/5614226,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,UTOVAR I ISTOVAR,Surčin,2027-01-09 08:00,8,10,Po satu,850,2026-11-18 11:00
+OG-00967,Ivana P.,0628082668,KONOBAR ZA SVADBU!!!,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",svadbe,Novi Beograd,2026-12-17 09:00,8,1,po satu,700,2026-11-21 17:13
+OG-00874,Aero Pomoć,060 484 2788,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,AERODROM,Surčin,14.12.2026 07:00,10,3,satnica,9000 din,2026-11-16 11:00
+OG-00230,Dragan T.,0679877065,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",Aerodrom,Surcin,18.01.2027. 18:00,4,2,po satu,800 din,2026-12-05 16:00
+OG-00164,Kamion Express,067 763 7601,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,Palilula,21.12.2026 09:00,8,3,Po satu,900,2026-11-24 07:00
+OG-00823,Market Sunce,065 271 4803,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,MAGACIN I INVENTAR,Vracar,2026-12-25 09:00,4,2,Po satu,750 din,2026-12-10 18:00
+OG-00485,Sava Logistika d.o.o.,060/5614226,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,Vračar,16.12.2026. 16:00,10,6,Po satu,700,2026-12-12 16:00
+OG-00450,Brzi Kombi Selidbe,+381 68 2458591,  Selidba  stana ,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",Selidbe,Obrenovac,25/01/2027 22:00,8,1,HOURLY,950,2026-11-22 09:00
+OG-00170,Milan K.,381602839607,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,magacin,ZEMUN,2026-12-29 08:00,8,4,po satu,650,2026-11-18 10:00
+OG-00265,Ivana P.,0628082668,  Istovar  šlepera ,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Stara Pazova,2026-12-19 08:00,8,2,satnica,800,2026-11-29 11:00
+OG-00797,Ogrev Plus,068 803 8374,HITNO: Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",drva,Grocka,2027-01-12 16:00,4,6,po satu,850,2026-12-09 13:00
+OG-00386,Paleta d.o.o.,067/7120868,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,rakovica  ,18.01.2027 18:00,4,2,po satu,750,2026-11-17 19:00
+OG-00995,Gradnja Nova d.o.o.,381601499914,HITNO: montaža skele!!,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Pančevo,31.12.2026. 07:00,8,5,HOURLY,1000 din,2026-11-22 22:00
+OG-00405,Stefan J.,061 547 6583,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,Savski venac,22.01.2027. 22:00,8,5,HOURLY,800,2026-11-16 09:00
+OG-00611,Jelena S.,062 954 8432,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",ketering,Surčin,2027-01-16 07:00,8,4,po satu,850,2026-11-26 19:00
+OG-00246,Paleta d.o.o.,0677120868,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Ketering i događaji,Novi Beograd,07/01/2027 16:00,6,10,po satu,700,2026-11-17 19:00
+OG-00782,Kamion Express,+381 67 7637601,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Aerodrom,2027-01-25 22:00,8,3,HOURLY,800 din,2026-12-02 19:00
+OG-00600,Magacin Centar,0622719583,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,magacin,Grocka,15.12.2026 16:00,6,10,Po satu,800,2026-12-12 12:00
+OG-00895,Sava Logistika d.o.o.,060/5614226,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,utovar/istovar,lazarevac  ,2027-01-19 06:00,8,10,HOURLY,750 RSD,2026-11-22 21:00
+OG-00991,Zidar Plus,+381679996414,dnevnica!!,"Potrebna dva vredna momka, javite se.",Gradilište,Borca,2027-01-10 16:00,10,4,HOURLY,1000,2026-12-02 02:00
+OG-00041,Ivana P.,062 808 2668,   ,Utovar nameštaja iz fabrike u kamione za isporuku.,UTOVAR I ISTOVAR,stari grad  ,14.01.2027 06:00,6,10,Po satu,700,2026-12-03 19:00
+OG-00266,Sava Logistika d.o.o.,+381605614226,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,utovar/istovar,Zemun,2027-01-17 06:00,10,5,po satu,650 din,2026-12-03 12:00
+OG-00911,Sava Logistika d.o.o.,381605614226,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Grocka,2026-12-28 16:00,8,3,HOURLY,650,2026-12-08 20:00
+OG-00752,Marija V.,+381 68 1192619,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Gradilište,Stara Pazova,03.01.2027 22:00,10,6,satnica,650,2026-11-22 18:00
+OG-00580,Sava Logistika d.o.o.,060/5614226,  Utovar  kamiona ,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Zemun,23.12.2026 14:00,8,2,satnica,0,2026-11-24 10:00
+OG-00216,Stanogradnja,0654514944,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",GRADILIŠTE,Stara Pazova,2026-12-20 14:00,6,1,Po satu,-750,2026-11-20 18:00
+OG-00788,Svadbeni Salon Bela,381613871230,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,Voždovac,2026-12-19 08:00,4,2,satnica,800,2026-12-02 19:00
+OG-00218,Sava Logistika d.o.o.,+381605614226,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,Grocka,2026-12-18 18:00,8,4,po satu,700,2026-12-01 08:00
+OG-00491,Paleta d.o.o.,067 712 0868,Posao za vikend,"Potrebna dva vredna momka, javite se.",Utovar i istovar,Surčin,22.12.2026. 14:00,8,4,HOURLY,650,2026-12-02 20:00
+OG-00148,Marija V.,068 119 2619,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,pančevo  ,2027-01-04 07:00,10,10,HOURLY,650,2026-12-01 22:00
+OG-00195,Milan K.,060 283 9607,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,PANČEVO,09/01/2027 22:00,8,2,Po satu,-1050,2026-12-01 22:00
+OG-00223,Ana D.,0652871534,SELIDBA STANA!!!,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,NOVI BEOGRAD,2027-01-27 18:00,8,10,satnica,800,2026-12-12 17:00
+OG-00248,Dragan T.,+381 67 9877065,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,AERODROM,Surčin,2026-12-19 14:00,10,1,Po satu,800,2026-12-03 14:00
+OG-00501,Logistik Zemun,0112423630,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,utovar-istovar,Stara Pazova,27.12.2026. 18:00,6,4,satnica,800 din,2026-11-18 07:00
+OG-00443,Gala Ketering,064/3342608,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",dogadjaji,Stari grad,2026-12-26 06:00,6,10,Po satu,600,2026-12-09 13:00
+OG-00369,Petar M.,+381667700828,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,OSTALO,VRAČAR,26.12.2026. 16:00,8,1,po satu,600,2026-11-23 20:00
+OG-00027,Kamion Express,0677637601,Dnevnica,"Fizički posao, dobra dnevnica, detalji na telefon.",Utovar i istovar,VRAČAR,2027-01-14 18:00,6,2,HOURLY,750 din,2026-11-29 20:00
+OG-00168,Magacin Centar,,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,UTOVAR I ISTOVAR,Pančevo,2027-01-25 07:00,4,6,po satu,600,2026-12-05 08:00
+OG-00816,Berba Tim,0633741438,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",sezonski,Obrenovac,24.01.2027 7h,8,6,HOURLY,650 din,2026-12-08 07:00
+OG-00578,Ogrev Plus,0688038374,HITNO: Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",DRVA,barajevo  ,23.01.2027 07:00,8,6,HOURLY,850,2026-11-23 13:00
+OG-00973,Nikola R.,066 740 2509,Pomoć pri utovaru (potrebno više radnika),Utovar nameštaja iz fabrike u kamione za isporuku.,istovar,Раковица,2027-01-24 06:00,8,3,HOURLY,750 RSD,2026-12-02 01:00
+OG-00865,Voćar Grocka,+381697067228,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,Obrenovac,02.01.2027 22h,4,3,dogovor,650 din,2026-11-26 21:00
+OG-00251,Dunav Trans,381655661907,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,utovar-istovar,ZVEZDARA,01.01.2027 07:00,8,6,HOURLY,800,2026-11-19 10:00
+OG-00667,Zidar Plus,067 999 6414,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,gradjevina,Stari grad,16.12.2026 22:00,8,6,po satu,900,2026-12-05 11:00
+OG-00556,Event Tim,0695667265,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",dogadjaji,Barajevo,21.01.2027 06:00,4,3,satnica,850,2026-11-29 17:00
+OG-00091,Nikola R.,+381 66 7402509,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,Voždovac,14.12.2026 06:00,8,3,HOURLY,650,2026-11-22 19:00
+OG-00486,Market Sunce,+381652714803,Dnevnica,"Fizički posao, dobra dnevnica, detalji na telefon.",Ostalo,Novi Sad,04.01.2027 09:00,8,5,HOURLY,650,2026-11-25 19:00
+OG-00490,Nikola R.,066 740 2509,HITNO: Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Sopot,01.01.2027 14:00,10,3,satnica,700,2026-12-05 13:00
+OG-00249,Promo Agencija Klik,+381611768805,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,razno,Zvezdara,2026-12-27 08:00,6,1,HOURLY,550,2026-11-18 21:00
+OG-00959,Selidbe Pajić,+381695437923,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,BARAJEVO,2026-12-15 16:00,8,3,po satu,950,2026-12-04 14:33
+OG-00794,Skladište Istok,0617022674,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",inventar,stara pazova  ,02/01/2027 16:00,8,10,HOURLY,650 RSD,2026-11-17 22:00
+OG-00480,Milan K.,0602839607,HITNO: Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",skela,Zvezdara,23.12.2026 16:00,8,2,HOURLY,900 din,2026-11-15 10:00
+OG-00700,Ivana P.,062 808 2668,Berba maline,"Sezonski posao: berba maline, rad od jutra.",poljoprivreda,Grocka,24.12.2026. 09:00,8,4,Po satu,550,2026-11-22 15:00
+OG-00937,Dunav Trans,065 566 1907,HITNO: Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,utovar/istovar,Чукарица,25/01/2027 22:00,8,2,HOURLY,800,2026-12-09 21:00
+OG-00561,Svadbeni Salon Bela,061 387 1230,  Konobar  za  svadbu ,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",KETERING I DOGAĐAJI,Lazarevac,25.12.2026. 14:00,8,2,HOURLY,650,2026-12-05 18:00
+OG-00852,Promo Agencija Klik,0611768805,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",OSTALO,obrenovac  ,12.01.2027 16:00,8,6,HOURLY,750 din,2026-11-24 10:00
+OG-00822,Banket Sala Ruža,0662322047,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Batajnica,2026-12-21 09:00,10,5,satnica,750,2026-12-01 10:00
+OG-00573,Brzi Kombi Selidbe,0682458591,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidbe,Čukarica,03/12/2026 08:00,8,6,FIXED,11000,2026-11-10 10:00
+OG-00664,Logistik Zemun,+381112423630,HITNO: Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,ZVEZDARA,2027-01-22 16:00,4,6,satnica,700 RSD,2026-12-09 12:00
+OG-00919,Voćar Grocka,+381697067228,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,Obrenovac,2026-12-22 18:00,8,10,HOURLY,500 RSD,2026-12-09 08:00
+OG-00622,Brzi Kombi Selidbe,+381 68 2458591,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,Rakovica,07.01.2027 07:00,8,2,satnica,750,2026-11-25 15:00
+OG-00331,Plastenik Obrenovac,0685408072,BERBA JABUKA!!!,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",sezonski,Barajevo,2027-01-22 09:00,6,2,po satu,9000,2026-11-22 14:00
+OG-00200,Ana D.,065 287 1534,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Mladenovac,19.01.2027 08:00,8,6,HOURLY,900,2026-12-09 19:00
+OG-00727,Event Tim,069/5667265,  Deljenje  flajera ,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,PALILULA,2027-01-05 16:00,10,3,HOURLY,700,2026-11-28 08:00
+OG-00568,Plastenik Obrenovac,068/5408072,Berba maline,"Sezonski posao: berba maline, rad od jutra.",sezonski,Sopot,2026-12-27 09:00,6,10,Po satu,650,2026-11-21 11:00
+OG-00654,Logistik Zemun,011 242 3630,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,NOVI BEOGRAD,23.12.2026 16:00,8,10,Po satu,750 din,2026-12-10 09:00
+OG-00863,Paleta d.o.o.,+381677120868,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Savski venac,30/12/2026 18:00,8,1,satnica,650,2026-11-24 19:00
+OG-00746,Čista Sala,0642338687,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,OSTALO,Sopot,14.01.2027 14:00,4,6,satnica,650 din,2026-11-24 22:00
+OG-00839,Kargo Servis,0603678638,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,aerodrom,Aerodrom Nikola Tesla,2027-01-24 16:00,8,1,HOURLY,800 din,2026-12-03 10:00
+OG-00220,Marija V.,068 119 2619,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",DRVA,Rakovica,23.01.2027 16:00,8,1,satnica,600,2026-11-15 14:00
+OG-00595,Nikola R.,066 740 2509,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Rakovica,2027-01-24 06:00,8,3,satnica,750,2026-12-01 22:00
+OG-00415,Ana D.,0652871534,Rad u kargo terminalu,Sortiranje paketa u cargo terminalu aerodroma.,AERODROM,Surčin,23/12/2026 06:00,8,6,HOURLY,900,2026-11-24 11:00
+OG-00308,Ivana P.,0628082668,KETERING POMOĆ!!!,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,Voždovac,2027-01-24 22:00,8,6,Po satu,650,2026-12-02 15:00
+OG-00446,Stefan J.,0615476583,  Montaža  skele ,Postavljanje i skidanje skele na stambenoj zgradi.,gradjevina,Stari grad,2027-01-23 09:00,8,3,satnica,900 RSD,2026-11-20 19:00
+OG-00745,Selidbe Pajić,0695437923,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",,Mladenovac,04.01.2027 16h,4,1,po satu,900,2026-12-07 16:00
+OG-00923,Inventar Pro,+381636279418,RAD U MAGACINU!!!,Komisioniranje i pakovanje porudžbina u skladištu.,MAGACIN I INVENTAR,Novi Sad,05/01/2027 06:00,8,6,satnica,700,2026-11-22 11:00
+OG-00590,Kargo Servis,060 367 8638,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",fizicki poslovi,Surčin,12.01.2027. 18:00,6,3,HOURLY,700,2026-11-17 13:00
+OG-00538,Petar M.,0667700828,RAD U MAGACINU!!!,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Stara Pazova,2027-01-09 08:00,8,5,HOURLY,550,2026-11-29 09:00
+OG-00915,Aero Pomoć,0604842788,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,Surčin,2027-01-11 14:00,8,2,satnica,700,2026-12-12 08:00
+OG-00905,Čista Sala,0642338687,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,Ostalo,Grocka,23.12.2026. 09:00,6,6,po satu,0,2026-12-02 08:00
+OG-00737,Ketering Lipa,063 947 8454,KONOBAR ZA SVADBU!!!,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,STARI GRAD,2027-01-17 16:00,4,3,satnica,850 RSD,2026-12-03 17:00
+OG-00926,Brzi Kombi Selidbe,0682458591,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidba,Stara Pazova,2026-12-24 07:00,10,10,HOURLY,800,2026-11-23 13:00
+OG-00775,Drvara Sopot,0644684531,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Grocka,05.01.2027. 22:00,10,10,HOURLY,700,2026-11-29 09:00
+OG-00686,Ana D.,0652871534,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",drva,Rakovica,11.01.2027 07:00,8,4,ukupno,3000 RSD,2026-11-28 15:00
+OG-00598,Drvara Sopot,381644684531,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",cepanje drva,Grocka,27.01.2027 07:00,10,4,fiksno,6.000,2026-12-08 13:00
+OG-00805,Inventar Pro,+381 63 6279418,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,MAGACIN I INVENTAR,GROCKA,12.01.2027 22:00,10,1,HOURLY,750,2026-12-05 13:00
+OG-00328,Milan K.,0602839607,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,ostalo,Mladenovac,2027-01-13 06:00,8,2,po satu,500 din,2026-12-09 17:00
+OG-00100,Jelena S.,062 954 8432,Dnevnica,"Potrebna dva vredna momka, javite se.",GRADILIŠTE,Čukarica,2027-01-01 16:00,8,5,satnica,1000 din,2026-12-01 12:00
+OG-00219,Marija V.,+381681192619,KONOBAR ZA SVADBU!!!,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",KETERING I DOGAĐAJI,Obrenovac,12.01.2027. 09:00,8,10,Po satu,700 din,2026-12-03 16:00
+OG-00705,Inventar Pro,063 627 9418,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,savski venac  ,2027-01-08 16:00,8,4,po satu,750,2026-12-05 10:00
+OG-00271,Nikola R.,+381 66 7402509,KONOBARI ZA PROSLAVU!!!,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,GROCKA,2027-01-09 08:00,8,2,po satu,600 din,2026-12-06 15:00
+OG-00884,Inventar Pro,0636279418,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,novi beograd  ,24.01.2027 09:00,8,2,HOURLY,650,2026-11-25 22:00
+OG-00058,Ana D.,065 287 1534,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",UTOVAR I ISTOVAR,Grocka,15.01.2027 14:00,8,6,Po satu,850 din,2026-12-05 11:00
+OG-00272,Ogrev Plus,068 803 8374,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",ogrev,Barajevo,27.12.2026 22:00,8,3,HOURLY,7.500,2026-12-09 15:00
+OG-00581,Kargo Servis,060 367 8638,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,AERODROM,Surcin,2026-12-17 06:00,6,3,Po satu,800 RSD,2026-12-11 10:00
+OG-00453,Petar M.,0667700828,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Lazarevac,24.01.2027 07:00,10,3,HOURLY,750,2026-11-19 17:00
+OG-00315,Gala Ketering,+381643342608,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Zvezdara,2027-01-16 08:00,8,1,HOURLY,750,2026-11-16 12:00
+OG-00888,Čista Sala,,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,Ostalo,Rakovica,24.01.2027 6h,8,1,HOURLY,750 din,2026-11-26 17:00
+OG-00886,Selidbe Pajić,+381695437923,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidba,Savski venac,2026-11-30 08:00,8,4,FIXED,15000 din,2026-12-02 12:00
+OG-00252,Jelena S.,+381 62 9548432,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,beograd,2027-01-22 08:00,10,6,HOURLY,800 RSD,2026-11-20 15:00
+OG-00215,Ivana P.,062 808 2668,SLAGANJE DRVA!!!,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Sopot,2026-12-31 18:00,10,2,HOURLY,700 RSD,2026-12-09 07:00
+OG-00077,Selidbe Pajić,+381 69 5437923,  Selidba  kancelarije ,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",selidba,beograd,2026-12-19 22:00,10,1,Po satu,1000,2026-11-23 13:00
+OG-00310,Petar M.,0667700828,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",utovar istovar,stara pazova  ,28.12.2026. 22:00,8,5,HOURLY,650 RSD,2026-12-06 11:00
+OG-00262,Paleta d.o.o.,067 712 0868,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",utovar-istovar,Mladenovac,20.12.2026 14:00,6,4,po satu,800,2026-12-06 22:00
+OG-00184,Jelena S.,0629548432,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Barajevo,25.01.2027 14:00,8,2,za ceo posao,6000,2026-12-05 16:00
+OG-00846,Renovacija Plus,0114696316,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",gradjevina,Rakovica,02.01.2027 22:00,10,4,po satu,900,2026-11-17 15:00
+OG-00870,Flajer Tim,+381657730428,  Promoter  u  tržnom  centru ,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,Lazarevac,05.01.2027. 07:00,8,1,satnica,700,2026-12-05 17:00
+OG-00064,Svadbeni Salon Bela,0613871230,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Vozdovac,28.12.2026 14:00,4,6,HOURLY,850,2026-12-04 09:00
+OG-00586,Ana D.,065 287 1534,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,Stara Pazova,02.01.2027 07:00,10,6,Po satu,750 din,2026-12-07 07:00
+OG-00451,Marija V.,068/1192619,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",GRADILIŠTE,Savski venac,28.01.2027 22:00,10,2,po satu,700,2026-11-20 18:00
+OG-00540,Kamion Express,0677637601,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",UTOVAR I ISTOVAR,Grocka,2027-01-21 09:00,6,10,Po satu,800 RSD,2026-11-25 11:00
+OG-00356,Dragan T.,+381679877065,SLAGANJE ROBE NA POLICE!!!,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,STARI GRAD,2026-12-15 08:00,8,3,satnica,750,2026-11-15 19:00
+OG-00056,Nikola R.,0667402509,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,Barajevo,2027-01-22 16:00,8,1,dogovor,1000,2026-12-06 21:00
+OG-00691,Aero Pomoć,+381604842788,Potreban radnik,"Potrebna dva vredna momka, javite se.",AERODROM,surčin  ,02.01.2027 18:00,8,5,satnica,750,2026-11-17 22:00
+OG-00324,Dragan T.,+381679877065,POPIS ROBE U MAGACINU!!!,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",MAGACIN I INVENTAR,SAVSKI VENAC,25.12.2026. 06:00,30,10,po satu,800,2026-11-27 16:00
+OG-00097,Petar M.,066/7700828,POMOĆ NA TERMINALU!!!,Pomoć putnicima sa koferima na terminalu aerodroma.,aerodrom,Surčin,18.12.2026 22h,8,4,satnica,800,2026-12-12 17:00
+OG-00509,Berba Tim,+381 63 3741438,Berba maline,"Sezonski posao: berba maline, rad od jutra.",berba,grocka  ,19.12.2026 06:00,10,10,satnica,650,2026-12-11 17:00
+OG-00985,Nikola R.,381667402509,Degustacija u marketu - hitno,Hostese za degustaciju i promociju u marketu.,drugo,Stara Pazova,2026-12-27 08:00,4,5,Po satu,550,2026-12-08 17:00
+OG-00909,Renovacija Plus,+381 11 4696316,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,Pančevo,2027-01-16 16:00,8,6,Po satu,800,2026-11-17 11:00
+OG-00651,Sava Logistika d.o.o.,060 561 4226,Potreban radnik,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",skladiste,Niš,15.12.2026 9h,8,6,HOURLY,600,2026-11-24 10:00
+OG-00236,Ana D.,0652871534,Deljenje flajera,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,Mirijevo,18.12.2026 16:00,10,6,HOURLY,600,2026-12-03 11:00
+OG-00452,Voćar Grocka,069 706 7228,Dnevnica,"Potrebna dva vredna momka, javite se.",berba,Obrenovac,2027-01-06 18:00,8,1,satnica,650,2026-12-02 13:00
+OG-00070,Sava Logistika d.o.o.,060/5614226,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Voždovac,22.12.2026 16:00,8,5,satnica,550,2026-11-24 21:00
+OG-00005,Kargo Servis,0603678638,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Vozd,31.12.2026 09:00,8,3,Po satu,850 din,2026-12-12 17:00
+OG-00980,Kamion Express,067/7637601,HITNO: utovar kamiona!!,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Palilula,2027-01-11 14:00,8,1,po satu,750 din,2026-11-26 16:00
+OG-00204,Stanogradnja,+381654514944,MONTAŽA SKELE!!!,Postavljanje i skidanje skele na stambenoj zgradi.,GRADILIŠTE,Zvezdara,sutra ujutru,8,4,po satu,1050 din,2026-12-05 16:00
+OG-00384,Marija V.,+381 68 1192619,RAD U KARGO TERMINALU!!!,Sortiranje paketa u cargo terminalu aerodroma.,aerodrom,Surčin,25/12/2026 07:00,10,2,po satu,850,2026-11-24 08:00
+OG-00073,Marija V.,0681192619,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,novi beograd  ,2026-12-20 16:00,6,10,keš,950 RSD,2026-12-03 19:00
+OG-00028,Magacin Centar,062/2719583,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",UTOVAR I ISTOVAR,Mladenovac,2026-12-21 09:00,6,10,HOURLY,750,2026-11-20 21:00
+OG-00819,Kamion Express,+381 67 7637601,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Zvezdara,25.12.2026 14:00,4,1,satnica,650 RSD,2026-11-23 14:00
+OG-00517,Gradnja Nova d.o.o.,0601499914,  Montaža  skele ,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Grocka,19.01.2027 18:00,8,2,po satu,900,2026-11-20 11:00
+OG-00375,Nikola R.,+381667402509,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",GRADILIŠTE,Zemun,16.12.2026 06:00,8,4,po satu,750,2026-11-21 21:00
+OG-00065,Ogrev Plus,068 803 8374,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Lazarevac,17.12.2026 16:00,8,2,za ceo posao,5500 RSD,2026-11-24 07:00
+OG-00362,Jelena S.,+381629548432,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,mladenovac  ,06/01/2027 14:00,8,6,HOURLY,0,2026-12-03 13:00
+OG-00916,Skladište Istok,061 702 2674,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,magacin,Obrenovac,2027-01-22 07:00,8,2,satnica,550,2026-11-20 09:00
+OG-00135,Logistik Zemun,011 242 3630,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Novi Beograd,08.01.2027 7h,8,5,HOURLY,700,2026-12-11 10:00
+OG-00761,Skladište Istok,0617022674,  Rad  u  magacinu ,Komisioniranje i pakovanje porudžbina u skladištu.,popis,Surčin,2026-12-21 22:00,30,10,HOURLY,550,2026-12-02 22:00
+OG-00928,Magacin Centar,0622719583,  Utovar  kamiona ,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Čukarica,08/01/2027 18:00,8,2,HOURLY,900,2026-11-26 20:00
+OG-00899,Berba Tim,0633741438,Berba maline,"Sezonski posao: berba maline, rad od jutra.",Sezonski poslovi,Sopot,27.01.2027 07:00,6,6,Po satu,600,2026-12-08 18:00
+OG-00158,Petar M.,066 770 0828,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Sezonski poslovi,mladenovac  ,31.12.2026. 08:00,10,2,po satu,650,2026-11-22 21:00
+OG-00917,Ana D.,0652871534,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Mladenovac,31.12.2026 07:00,6,2,Po satu,1100 din,2026-11-15 13:00
+OG-00866,Svadbeni Salon Bela,0613871230,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,Stari grad,14.01.2027 08:00,8,1,po satu,700,2026-11-15 13:00
+OG-00930,Aero Pomoć,0604842788,Rad u kargo terminalu,Sortiranje paketa u cargo terminalu aerodroma.,Gradilište,SURČIN,2026-12-19 07:00,10,1,HOURLY,650 din,2026-12-03 19:00
+OG-00011,Stefan J.,0615476583,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",Aerodrom,Surčin,2027-01-20 09:00,4,2,Po satu,850 din,2026-11-27 10:00
+OG-00459,Nikola R.,0667402509,HITNO: Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,gradjevinski radovi,Pančevo,17.01.2027 08:00,4,1,po satu,900 din,2026-12-07 08:00
+OG-00032,Ana D.,+381652871534,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,Savski venac,13.01.2027 18:00,8,6,fiksno,11000,2026-12-09 07:00
+OG-00434,Milan K.,060 283 9607,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,Ostalo,Dedinje,22.12.2026 09:00,6,1,HOURLY,500,2026-11-18 18:00
+OG-00555,Svadbeni Salon Bela,+381613871230,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",dogadjaji,Savski,2027-01-12 06:00,8,6,Po satu,750,2026-11-18 20:00
+OG-00318,Banket Sala Ruža,066 232 2047,  Konobar  za  svadbu ,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Voždovac,26.01.2027 06:00,8,6,HOURLY,850,2026-12-10 10:00
+OG-00143,Stefan J.,061 547 6583,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,Dedinje,2027-01-01 08:00,8,2,Po satu,600,2026-12-11 18:00
+OG-00431,Ivana P.,062 808 2668,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",istovar,Savski,2027-01-19 18:00,8,10,satnica,600 RSD,2026-11-23 11:00
+OG-00106,Marija V.,+381681192619,HITNO: Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Obrenovac,2026-12-26 08:00,6,-2,satnica,800 din,2026-12-09 19:00
+OG-00419,Dragan T.,+381679877065,Deljenje flajera,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",ostalo,Вождовац,20.01.2027 22:00,8,1,HOURLY,550,2026-12-07 16:00
+OG-00241,Aero Pomoć,0604842788,Rad u kargo terminalu,Sortiranje paketa u cargo terminalu aerodroma.,aerodrom,Surčin,19.01.2027 22:00,10,3,Po satu,9.000,2026-12-02 19:00
+OG-00013,Promo Agencija Klik,381611768805,  Potreban  radnik ,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",drugo,PANČEVO,18.12.2026 16:00,8,4,?,550 RSD,2026-11-21 15:00
+OG-00390,Magacin Centar,062 271 9583,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Obrenovac,2027-01-09 07:00,6,4,HOURLY,650 RSD,2026-11-25 09:00
+OG-00891,Skladište Istok,061/7022674,RAD U MAGACINU!!!,Komisioniranje i pakovanje porudžbina u skladištu.,MAGACIN I INVENTAR,novi beograd  ,27.01.2027. 14:00,8,4,po satu,600 RSD,2026-11-27 10:00
+OG-00996,Stanogradnja,0654514944,HITNO IZNOŠENJE ŠUTA,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,Zemun,23.12.2026 22:00,8,2,HOURLY,850,2026-12-09 02:00
+OG-00323,Jelena S.,0629548432,   ,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,Zvezdara,2026-12-19 06:00,8,6,HOURLY,650,2026-12-12 10:00
+OG-00857,Kargo Servis,+381603678638,Rad u kargo terminalu,Sortiranje paketa u cargo terminalu aerodroma.,Aerodrom,Surčin,16.12.2026 18:00,8,2,HOURLY,900 din,2026-11-16 11:00
+OG-00507,Market Sunce,0652714803,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",razno,Pančevo,19.12.2026 16:00,8,2,po satu,550 RSD,2026-11-30 21:00
+OG-00632,Ketering Lipa,0639478454,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Rakovica,28.01.2027. 16:00,4,3,satnica,650 din,2026-12-08 20:00
+OG-00506,Jelena S.,+381629548432,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Zvezdara,28.01.2027 08:00,8,2,HOURLY,750,2026-11-16 14:00
+OG-00127,Market Sunce,0652714803,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,novi beograd  ,22.01.2027. 14:00,4,2,po satu,750,2026-11-21 15:00
+OG-00153,Dragan T.,0679877065,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,LAZAREVAC,01.12.2026 08:00,8,5,Po satu,750,2026-11-10 10:00
+OG-00807,Ketering Lipa,+381639478454,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,GROCKA,2026-12-21 18:00,8,3,HOURLY,850,2026-12-02 08:00
+OG-00703,Milan K.,060 283 9607,HITNO: Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",KETERING I DOGAĐAJI,Čukarica,06.01.2027. 14:00,4,5,HOURLY,750 din,2026-12-01 12:00
+OG-00803,Paleta d.o.o.,067 712 0868,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Звездара,24.01.2027. 16:00,8,5,po satu,700 din,2026-12-03 07:00
+OG-00172,Selidbe Pajić,+381695437923,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",preseljenje,Barajevo,10/01/2027 22:00,8,2,satnica,800,2026-12-07 12:00
+OG-00161,Sava Logistika d.o.o.,+381 60 5614226,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Sopot,24.01.2027 16:00,8,5,HOURLY,700 din,2026-12-02 22:00
+OG-00416,Nikola R.,066 740 2509,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Sopot,25.12.2026 9h,8,1,po satu,800,2026-12-12 21:00
+OG-00408,Dragan T.,+381679877065,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Mirijevo,03/01/2027 07:00,10,2,po satu,800,2026-12-01 10:00
+OG-00859,Kargo Servis,0603678638,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",Aerodrom,SURČIN,04.01.2027 08:00,6,5,HOURLY,750,2026-11-22 20:00
+OG-00290,Magacin Centar,062 271 9583,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,utovar-istovar,ZVEZDARA,2027-01-11 16:00,8,3,po satu,600 din,2026-12-11 08:00
+OG-00291,Jelena S.,+381629548432,KONOBAR ZA SVADBU!!!,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Obrenovac,2027-01-09 18:00,10,5,HOURLY,900,2026-12-07 08:00
+OG-00217,Milan K.,0602839607,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,Zvezdara,28.12.2026 18:00,6,6,satnica,700 din,2026-11-20 08:00
+OG-00543,Gradnja Nova d.o.o.,060 149 9914,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,gradiliste,Pancevo,2027-01-22 22:00,10,-2,po satu,900,2026-11-29 08:00
+OG-00359,Drvara Sopot,+381644684531,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Grocka,2026-12-18 14:00,4,2,Po satu,800 din,2026-12-01 08:00
+OG-00988,Kamion Express,0677637601,UTOVAR KAMIONA - HITNO!!!,"Potrebni radnici za utovar robe u kamion, palete i kutije.",utovar,Rakovica,2026-12-30 09:00,8,4,po satu,750,2026-12-05 08:00
+OG-00357,Ivana P.,062 808 2668,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,surčin  ,08.12.2026 08:00,10,2,po satu,800,2026-12-09 11:00
+OG-00399,Inventar Pro,063/6279418,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",,Vračar,2027-01-02 22:00,8,4,Po satu,600,2026-11-30 14:00
+OG-00610,Ogrev Plus,381688038374,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",ogrev,Grocka,2027-01-14 08:00,10,2,HOURLY,700 RSD,2026-12-01 10:00
+OG-00562,Banket Sala Ruža,0662322047,  Konobar  za  svadbu ,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",ketering,Zemun,2027-01-24 18:00,4,5,HOURLY,900,2026-12-11 15:00
+OG-00736,Stanogradnja,+381654514944,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Novi Beograd,2027-01-23 09:00,6,1,po satu,850 din,2026-11-23 22:00
+OG-00858,Market Sunce,0652714803,HITNO: Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",MAGACIN I INVENTAR,Surčin,13.01.2027. 06:00,4,2,po satu,700,2026-11-17 12:00
+OG-00966,Flajer Tim,065 773 0428,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,ostalo,Surčin,18.01.2027 09:00,8,3,Po satu,550,2026-11-22 15:32
+OG-00779,Gradnja Nova d.o.o.,+381601499914,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,Rakovica,15.01.2027 09:00,8,6,satnica,750 din,2026-12-04 17:00
+OG-00872,Promo Agencija Klik,061 176 8805,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,Ostalo,palilula  ,19.01.2027. 06:00,8,-2,po satu,550,2026-12-02 08:00
+OG-00772,Kargo Servis,060 367 8638,Rad u kargo terminalu,Sortiranje paketa u cargo terminalu aerodroma.,aerodrom,Surčin,09/01/2027 18:00,0,1,Po satu,900,2026-12-05 07:00
+OG-00128,Ketering Lipa,381639478454,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",catering,palilula  ,2027-01-24 14:00,8,6,Po satu,650,2026-12-11 08:00
+OG-00093,Marija V.,+381 68 1192619,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",selidbe,Palilula,01.01.2027 18:00,8,2,FIXED,6000,2026-12-03 20:00
+OG-00527,Event Tim,069 566 7265,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",konobar,Rakovica,2027-01-17 06:00,8,2,satnica,700 din,2026-12-10 19:00
+OG-00231,Dragan T.,+381679877065,ISTOVAR ŠLEPERA!!!,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",utovar-istovar,Čukarica,13/01/2027 16:00,8,5,HOURLY,850,2026-11-22 07:00
+OG-00338,Event Tim,+381695667265,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,Obrenovac,2027-01-22 18:00,8,2,HOURLY,700 RSD,2026-11-26 17:00
+OG-00774,Kargo Servis,060 367 8638,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Vračar,2026-12-19 07:00,10,2,satnica,-650,2026-12-03 21:00
+OG-00711,Ana D.,+381652871534,DNEVNICA!!!,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",gradiliste,Zvezdara,20.01.2027 09:00,8,2,satnica,900 din,2026-12-04 16:00
+OG-00986,Jelena S.,062 954 8432,Popis robe u magacinu - hitno,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",MAGACIN I INVENTAR,rakovica  ,20.01.2027 22:00,10,6,po satu,750,2026-11-25 03:00
+OG-00620,Logistik Zemun,+381 11 2423630,   ,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,Sopot,24.01.2027. 18:00,8,10,satnica,600,2026-11-17 15:00
+OG-00571,Kargo Servis,060/3678638,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",utovar-istovar,Zvezdara,2026-12-26 18:00,4,5,Po satu,750,2026-11-25 19:00
+OG-00766,Drvara Sopot,064/4684531,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Lazarevac,2026-12-20 08:00,6,4,HOURLY,700,2026-12-06 13:00
+OG-00293,Jelena S.,0629548432,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,Bgd,04.01.2027 06:00,10,2,po satu,800,2026-11-27 08:00
+OG-00327,Petar M.,0667700828,SELIDBA STANA!!!,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidbe,Sopot,21.12.2026 16:00,8,4,HOURLY,800,2026-12-01 10:00
+OG-00789,Event Tim,0695667265,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,RAKOVICA,2027-01-06 16:00,6,2,satnica,600,2026-11-29 14:00
+OG-00918,Svadbeni Salon Bela,0613871230,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Mirijevo,19/01/2027 16:00,8,3,HOURLY,700,2026-12-02 12:00
+OG-00605,Stefan J.,+381615476583,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,OBRENOVAC,07.01.2027 07:00,8,3,Po satu,600,2026-11-30 19:00
+OG-00646,Paleta d.o.o.,+381 67 7120868,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Mladenovac,15/12/2026 14:00,10,2,HOURLY,800,2026-12-08 15:00
+OG-00934,Dunav Trans,0655661907,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Vracar,2027-01-28 14:00,8,1,HOURLY,650 din,2026-11-24 17:00
+OG-00264,Dunav Trans,065 566 1907,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",UTOVAR I ISTOVAR,Stara Pazova,2027-01-16 18:00,8,1,HOURLY,700,2026-12-03 09:00
+OG-00330,Ivana P.,+381 62 8082668,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,Vračar,05.01.2027 16:00,8,2,ukupno,15000 din,2026-12-02 12:00
+OG-00678,Gala Ketering,381643342608,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",dogadjaji,Dorcol,2027-01-25 14:00,8,6,Po satu,700,2026-12-01 08:00
+OG-00951,Milan K.,060 283 9607,  Selidba  stana ,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidbe,Вождовац,19.01.2027 14:00,4,5,Po satu,800,2026-12-11 14:19
+OG-00505,Inventar Pro,381636279418,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,magacin,Novi Beograd,2026-12-24 18:00,10,10,Po satu,650,2026-12-08 18:00
+OG-00358,Dragan T.,0679877065,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",AERODROM,Aerodrom,2027-01-06 06:00,10,6,Po satu,850,2026-11-18 08:00
+OG-00475,Ana D.,+381652871534,  Cepanje  drva ,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",DRVA,Sopot,25.12.2026 07:00,8,3,Po satu,750,2026-11-18 07:00
+OG-00137,Ivana P.,062/8082668,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Obrenovac,28.01.2027 22:00,8,10,po satu,800 din,2026-12-03 17:00
+OG-00829,Paleta d.o.o.,0677120868,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Bgd,2026-12-23 06:00,4,3,po satu,850,2026-12-03 08:00
+OG-00441,Stefan J.,+381615476583,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",sezonski,mladenovac  ,27.12.2026. 08:00,10,4,satnica,550,2026-12-07 22:00
+OG-00547,Stefan J.,+381 61 5476583,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,RAKOVICA,28/01/2027 14:00,6,10,po satu,600 RSD,2026-11-21 09:00
+OG-00734,Milan K.,0602839607,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",drva,Rakovica,30.12.2026 16:00,8,1,HOURLY,750,2026-11-16 15:00
+OG-00836,Selidbe Pajić,0695437923,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,Rakovica,09.12.2026. 08:00,8,5,HOURLY,950,2026-11-10 10:00
+OG-00051,Event Tim,0695667265,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,N.Beograd,2026-12-24 06:00,8,4,Po satu,700,2026-12-11 11:00
+OG-00854,Voćar Grocka,+381 69 7067228,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",poljoprivreda,OBRENOVAC,2027-01-18 16:00,8,6,HOURLY,650,2026-11-17 17:00
+OG-00402,Voćar Grocka,069/7067228,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",SEZONSKI POSLOVI,Sopot,15.12.2026 14:00,10,3,satnica,600,2026-11-29 08:00
+OG-00192,Ana D.,065 287 1534,HITNO: Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",konobar,Stari grad,2027-01-22 14:00,4,2,HOURLY,800,2026-12-04 12:00
+OG-00665,Market Sunce,0652714803,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,OSTALO,Zvezdara,2026-12-23 06:00,8,2,satnica,600,2026-12-03 22:00
+OG-00589,Ana D.,0652871534,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,skladiste,lazarevac  ,2027-01-26 09:00,8,6,HOURLY,600,2026-12-02 08:00
+OG-00956,Dragan T.,0679877065,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,Zemun,22.01.2027. 18:00,8,2,HOURLY,900 din,2026-11-20 09:39
+OG-00237,Marija V.,+381681192619,  Slaganje  robe  na  police ,Slaganje robe na police i sređivanje lagera u magacinu.,magacin,Zemun,24.01.2027. 22:00,6,5,HOURLY,650,2026-12-08 20:00
+OG-00376,Kamion Express,067 763 7601,Posao za vikend,"Potrebna dva vredna momka, javite se.",SELIDBE,obrenovac  ,08.01.2027 16:00,10,6,satnica,700 din,2026-11-22 15:00
+OG-00612,Milan K.,0602839607,  Pomoć  pri  utovaru ,Utovar nameštaja iz fabrike u kamione za isporuku.,UTOVAR I ISTOVAR,palilula  ,2027-01-24 22:00,8,2,satnica,650,2026-12-09 08:00
+OG-00713,Aero Pomoć,+381604842788,  Pomoć  na  terminalu ,Pomoć putnicima sa koferima na terminalu aerodroma.,aerodromski poslovi,Surčin,23/12/2026 06:00,4,2,HOURLY,850 din,2026-12-11 16:00
+OG-00479,Marija V.,068 119 2619,   ,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,Mladenovac,14.01.2027 18:00,6,10,po satu,600,2026-11-26 22:00
+OG-00583,Magacin Centar,0622719583,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,,Pančevo,27.12.2026 09:00,8,5,Po satu,550,2026-11-27 20:00
+OG-00848,Voćar Grocka,069 706 7228,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,Obrenovac,08.01.2027 07:00,8,6,po satu,650,2026-12-09 12:00
+OG-00776,Marija V.,060 123 45 67 89 1,Dnevnica,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",Sezonski poslovi,Obrenovac,27.12.2026 14:00,10,4,po satu,600,2026-12-03 13:00
+OG-00472,Petar M.,0667700828,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",Drva,Lazarevac,2027-01-10 07:00,4,-2,Po satu,900,2026-11-19 14:00
+OG-00786,Gradnja Nova d.o.o.,060/1499914,  Montaža  skele ,Postavljanje i skidanje skele na stambenoj zgradi.,gradiliste,Vračar,01.01.2027 22:00,4,10,po satu,800,2026-11-19 07:00
+OG-00981,Paleta d.o.o.,0677120868,  istovar  šlepera!! ,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Звездара,24.01.2027. 16:00,8,5,satnica,700,2026-12-03 22:00
+OG-00706,Sava Logistika d.o.o.,060 561 4226,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,Grocka,26.01.2027 22:00,8,2,HOURLY,650,2026-11-28 21:00
+OG-00162,Renovacija Plus,+381114696316,POMOĆ OKO SELIDBE!!!,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",SELIDBE,Pančevo,28.01.2027 14:00,4,6,FIXED,13000,2026-11-30 14:00
+OG-00904,Skladište Istok,061/7022674,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,Vračar,25.01.2027 22:00,8,4,po satu,800,2026-11-23 18:00
+OG-00269,Jelena S.,+381 62 9548432,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",gradjevinski radovi,Savski,2027-01-07 06:00,8,1,HOURLY,900,2026-11-15 14:00
+OG-00623,Dunav Trans,+381655661907,  Radnici  za  istovar  robe ,Istovar kombija i nošenje džakova do magacinske rampe.,utovar istovar,Surčin,24/12/2026 06:00,8,2,po satu,700,2026-11-18 18:00
+OG-00024,Milan K.,060 283 9607,HITNO: Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,MAGACIN I INVENTAR,Karaburma,26.12.2026 08:00,10,6,HOURLY,700,2026-11-27 16:00
+OG-00139,Ketering Lipa,0639478454,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",ketering,SAVSKI VENAC,26.12.2026 7h,8,5,HOURLY,600 din,2026-11-19 14:00
+OG-00374,Marija V.,+381 68 1192619,  Rad  u  plasteniku ,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,Grocka,28.12.2026. 18:00,8,2,HOURLY,650,2026-11-15 16:00
+OG-00147,Paleta d.o.o.,0677120868,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,SAVSKI VENAC,16/12/2026 14:00,8,2,HOURLY,600,2026-12-10 22:00
+OG-00030,Milan K.,060 283 9607,RAD U KARGO TERMINALU!!!,Sortiranje paketa u cargo terminalu aerodroma.,Aerodrom,SURČIN,2026-12-18 22:00,8,3,HOURLY,900,2026-12-05 14:00
+OG-00655,Kargo Servis,060 367 8638,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Novi Beograd,06.01.2027 09:00,6,1,satnica,600 RSD,2026-11-19 09:00
+OG-00855,Čista Sala,+381642338687,Deljenje flajera,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,Voždovac,18.12.2026 16:00,8,3,HOURLY,550,2026-12-01 08:00
+OG-00759,Svadbeni Salon Bela,+381613871230,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Vračar,23.12.2026 07:00,8,10,HOURLY,750,2026-11-18 12:00
+OG-00061,Nikola R.,0667402509,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",KETERING I DOGAĐAJI,LAZAREVAC,28.12.2026 18:00,4,5,Po satu,750 din,2026-12-07 14:00
+OG-00169,Marija V.,068 119 2619,Dnevnica,"Potrebna dva vredna momka, javite se.",Utovar i istovar,VOŽDOVAC,2026-12-15 06:00,10,4,HOURLY,850,2026-12-04 22:00
+OG-00122,Čista Sala,064 233 8687,PROMOTER U TRŽNOM CENTRU!!!,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,Novi Beograd,2027-01-27 14:00,6,2,po satu,9000,2026-12-07 21:00
+OG-00607,Promo Agencija Klik,061 176 8805,ČIŠĆENJE POSLE DOGAĐAJA!!!,Čišćenje sale i spremanje posle koncerta.,Ostalo,Beograd,20.12.2026. 07:00,10,1,HOURLY,700,2026-11-22 13:00
+OG-00045,Petar M.,0667700828,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",sezonski,Grocka,06/01/2027 09:00,8,1,po satu,550,2026-12-11 13:00
+OG-00601,Ogrev Plus,0688038374,Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",DRVA,SOPOT,21.01.2027. 18:00,8,10,satnica,900,2026-12-06 08:00
+OG-00864,Inventar Pro,0636279418,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",magacin,Pančevo,2027-01-25 16:00,6,3,Po satu,700,2026-12-12 14:00
+OG-00012,Svadbeni Salon Bela,+381 61 3871230,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,novi beograd  ,08.01.2027 14:00,10,4,satnica,650,2026-11-21 17:00
+OG-00124,Gradnja Nova d.o.o.,0601499914,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,zvezdara  ,18.01.2027 16:00,8,2,satnica,950,2026-11-22 22:00
+OG-00602,Inventar Pro,063/6279418,  Inventar  u  prodavnici ,Popis artikala i inventar u prodavnici tokom noći.,magacin,Palilula,07.01.2027. 18:00,4,5,Po satu,800 din,2026-11-25 14:00
+OG-00559,Milan K.,+381 60 2839607,  Rad  u  kargo  terminalu ,Sortiranje paketa u cargo terminalu aerodroma.,aerodrom,surčin  ,04.01.2027. 18:00,4,10,HOURLY,700,2026-12-05 13:00
+OG-00639,Sava Logistika d.o.o.,+381 60 5614226,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",utovar,Aerodrom Nikola Tesla,2027-01-04 08:00,10,5,po satu,750 RSD,2026-11-26 17:00
+OG-00849,Kargo Servis,060 367 8638,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,UTOVAR I ISTOVAR,Obrenovac,2026-12-30 08:00,6,3,satnica,750,2026-11-26 12:00
+OG-00273,Aero Pomoć,060/4842788,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,Surčin,24.01.2027 14h,8,4,HOURLY,700,2026-12-09 09:00
+OG-00440,Ketering Lipa,0639478454,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",ketering,Stara Pazova,2026-12-19 22:00,4,2,po satu,600,2026-11-16 11:00
+OG-00649,Voćar Grocka,0697067228,BERBA JABUKA!!!,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",Sezonski poslovi,Mladenovac,2027-01-24 06:00,6,3,HOURLY,500 din,2026-11-27 07:00
+OG-00663,Dragan T.,0679877065,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",selidbe,Grocka,01.01.2027 06:00,4,2,FIXED,13000,2026-11-25 20:00
+OG-00090,Ana D.,0652871534,Berba maline,"Sezonski posao: berba maline, rad od jutra.",Sezonski poslovi,Mladenovac,2027-01-05 07:00,4,4,HOURLY,650,2026-11-23 13:00
+OG-00657,Ana D.,065/2871534,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Grocka,2026-12-15 08:00,8,2,satnica,6500,2026-12-06 09:00
+OG-00544,Event Tim,+381695667265,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,rakovica  ,27.01.2027 18:00,6,4,po satu,600,2026-12-11 13:00
+OG-00749,Selidbe Pajić,0695437923,POMOĆ OKO SELIDBE!!!,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",SELIDBE,Stara Pazova,31.12.2026. 08:00,8,2,HOURLY,700,2026-11-28 21:00
+OG-00871,Gala Ketering,064 334 2608,  Konobar  za  svadbu ,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",catering,Novi Beograd,11.01.2027 14:00,8,1,satnica,750 din,2026-11-21 15:00
+OG-00046,Ana D.,0652871534,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",istovar,Pančevo,14.12.2026 07:00,8,10,Po satu,800,2026-11-24 11:00
+OG-00380,Petar M.,066 770 0828,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,Mladenovac,27.01.2027. 07:00,6,10,HOURLY,750 din,2026-11-22 07:00
+OG-00009,Petar M.,381667700828,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,Niš,12.01.2027 14:00,8,10,Po satu,700 RSD,2026-11-27 07:00
+OG-00445,Svadbeni Salon Bela,061 387 1230,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",ketering,Palilula,2026-12-26 18:00,6,2,satnica,750 RSD,2026-11-22 10:00
+OG-00245,Sava Logistika d.o.o.,381605614226,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Surčin,2026-12-24 09:00,8,2,HOURLY,850,2026-11-21 10:00
+OG-00853,Čista Sala,064 233 8687,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,ostalo,Mladenovac,26.12.2026. 22:00,4,250,HOURLY,650,2026-11-26 11:00
+OG-00406,Ivana P.,0628082668,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,Grocka,26/01/2027 14:00,8,3,HOURLY,650,2026-12-09 21:00
+OG-00043,Petar M.,+381 66 7700828,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,Mladenovac,2027-01-13 16:00,8,5,HOURLY,1100 RSD,2026-11-27 14:00
+OG-00243,Nikola R.,zovi posle 17h,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,Ostalo,sopot  ,2026-12-24 18:00,4,5,Po satu,550,2026-12-05 12:00
+OG-00403,Jelena S.,062 954 8432,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,,Stari grad,2026-12-14 07:00,8,2,po satu,800 din,2026-12-06 10:00
+OG-00054,Nikola R.,0667402509,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,surčin  ,04.01.2027. 18:00,10,2,po satu,700,2026-11-17 22:00
+OG-00868,Stanogradnja,0654514944,MONTAŽA SKELE!!!,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Mladenovac,13.01.2027. 18:00,8,2,HOURLY,950,2026-11-18 11:00
+OG-00339,Event Tim,0695667265,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",KETERING I DOGAĐAJI,Stara Pazova,04.01.2027. 08:00,8,5,Po satu,650,2026-11-27 09:00
+OG-00050,Stefan J.,061 547 6583,Berba maline,"Sezonski posao: berba maline, rad od jutra.",Sezonski poslovi,Barajevo,18.12.2026 22:00,8,3,satnica,550,2026-11-24 16:00
+OG-00411,Zidar Plus,067 999 6414,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,Stari grad,17.11.2026 08:00,10,1,HOURLY,850,2026-11-20 16:00
+OG-00530,Logistik Zemun,+381 11 2423630,  Radnici  za  istovar  robe ,Istovar kombija i nošenje džakova do magacinske rampe.,utovar/istovar,Stara Pazova,16.01.2027 18:00,6,2,HOURLY,850,2026-12-03 14:00
+OG-00398,Paleta d.o.o.,+381677120868,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,Barajevo,2026-12-25 18:00,4,4,po satu,850,2026-11-25 19:00
+OG-00222,Stefan J.,061 547 6583,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,AERODROM,SURČIN,2027-01-15 07:00,10,6,po satu,0,2026-11-29 09:00
+OG-00007,Stefan J.,061 547 6583,SELIDBA KANCELARIJE!!!,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",SELIDBE,Grocka,po dogovoru,8,10,fiksno,9000 din,2026-11-16 19:00
+OG-00460,Gradnja Nova d.o.o.,,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,Palilula,2027-01-26 08:00,4,4,satnica,1100 RSD,2026-11-19 07:00
+OG-00569,Renovacija Plus,011 469 6316,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",gradiliste,Lazarevac,26/11/2026 08:00,4,5,po satu,1100,2026-11-28 20:00
+OG-00833,Kamion Express,381677637601,HITNO: Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidbe,Čukarica,2027-01-26 07:00,6,2,za ceo posao,15.000,2026-11-20 18:00
+OG-00896,Berba Tim,063/3741438,Posao za vikend,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",SEZONSKI POSLOVI,Obrenovac,06.01.2027 18:00,8,250,satnica,650,2026-11-26 21:00
+OG-00383,Marija V.,0681192619,SLAGANJE DRVA!!!,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Gradilište,Rakovica,16.12.2026 18:00,10,1,HOURLY,800,2026-12-04 08:00
+OG-00133,Milan K.,060 283 9607,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,Ostalo,Vozdovac,01.01.2027 22h,4,2,Po satu,700,2026-11-16 16:00
+OG-00017,Milan K.,060/2839607,POMOĆ NA TERMINALU!!!,Pomoć putnicima sa koferima na terminalu aerodroma.,AERODROM,Surcin,2026-12-16 16:00,6,3,HOURLY,750,2026-11-19 08:00
+OG-00309,Nikola R.,066/7402509,Slaganje drva,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Чукарица,15/01/2027 16:00,8,2,ukupno,4500 din,2026-12-01 09:00
+OG-00548,Dragan T.,0000000000,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Lazarevac,31.12.2026 07:00,8,10,HOURLY,800,2026-11-15 13:00
+OG-00758,Event Tim,+381695667265,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,ostalo,Pančevo,28.12.2026 18h,8,10,HOURLY,700,2026-12-07 10:00
+OG-00908,Paleta d.o.o.,+381 67 7120868,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,Utovar i istovar,MLADENOVAC,2027-01-21 09:00,8,10,HOURLY,800,2026-12-08 11:00
+OG-00394,Sava Logistika d.o.o.,060 561 4226,ISTOVAR ŠLEPERA!!!,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",fizicki poslovi,Lazarevac,2027-01-23 22:00,10,3,HOURLY,650,2026-11-15 10:00
+OG-00768,Berba Tim,063 374 1438,  Berba  maline ,"Sezonski posao: berba maline, rad od jutra.",Sezonski poslovi,Grocka,18.01.2027 18:00,8,4,HOURLY,650 din,2026-11-22 19:00
+OG-00142,Petar M.,0667700828,  Deljenje  flajera ,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,Lazarevac,05.01.2027 22:00,10,4,satnica,700,2026-12-07 22:00
+OG-00014,Ana D.,065 287 1534,POPIS ROBE U MAGACINU!!!,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",magacin,Pančevo,30.12.2026 08:00,4,2,satnica,550 din,2026-11-24 10:00
+OG-00238,Ketering Lipa,+381 63 9478454,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Obrenovac,21/01/2027 08:00,8,3,HOURLY,700 RSD,2026-11-19 12:00
+OG-00978,Promo Agencija Klik,0611768805,Dostava letaka - hitno,Ubacivanje letaka u poštanske sandučiće.,ostalo,ZVEZDARA,2026-12-27 08:00,6,1,HOURLY,550,2026-11-19 05:00
+OG-00003,Petar M.,0667700828,POMOĆNI RADNIK NA GRADILIŠTU!!!,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",gradjevina,Surčin,2026-12-27 18:00,10,3,po satu,1100,2026-12-02 12:00
+OG-00385,Logistik Zemun,0112423630,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,Stara Pazova,2027-01-27 16:00,10,2,po satu,800,2026-12-07 13:00
+OG-00901,Brzi Kombi Selidbe,+381 68 2458591,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,Barajevo,2026-12-19 22:00,4,2,HOURLY,900,2026-12-07 16:00
+OG-00778,Jelena S.,+381629548432,POPIS ROBE U MAGACINU!!!,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Magacin i inventar,Rakovica,20.01.2027. 22:00,10,6,HOURLY,750 din,2026-11-24 12:00
+OG-00720,Aero Pomoć,0604842788,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",AERODROM,Surčin,07/01/2027 08:00,4,1,HOURLY,800,2026-11-30 22:00
+OG-00335,Dragan T.,+381 67 9877065,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",selidbe,Zemun,20.12.2026 09:00,8,6,satnica,750 RSD,2026-12-03 11:00
+OG-00255,Paleta d.o.o.,067 712 0868,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,utovar-istovar,Savski venac,2026-12-26 09:00,6,1,HOURLY,600,2026-11-19 07:00
+OG-00185,Stefan J.,061 547 6583,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",Ketering i događaji,Чукарица,25.01.2027 09:00,8,2,HOURLY,850 din,2026-12-12 20:00
+OG-00893,Gala Ketering,0643342608,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Раковица,24.01.2027 18:00,8,1,po satu,600,2026-11-21 13:00
+OG-00136,Ivana P.,0628082668,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Voždovac,2027-01-16 22:00,6,2,satnica,750,2026-11-16 11:00
+OG-00418,Sava Logistika d.o.o.,060 561 4226,UTOVAR KAMIONA!!!,"Potrebni radnici za utovar robe u kamion, palete i kutije.",UTOVAR I ISTOVAR,Vracar,2027-01-12 22:00,8,5,Po satu,800,2026-12-06 16:00
+OG-00397,Kargo Servis,060 367 8638,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,BEOGRAD,19.01.2027. 14:00,8,1,HOURLY,750,2026-12-10 20:00
+OG-00824,Dunav Trans,065/5661907,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,fizicki poslovi,Вождовац,15.12.2026 08:00,6,4,HOURLY,750 din,2026-12-04 13:00
+OG-00498,Dragan T.,+381679877065,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,Aerodrom,Aerodrom Nikola Tesla,2026-12-14 08:00,6,4,satnica,800,2026-12-09 08:00
+OG-00812,Milan K.,060 283 9607,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Sopot,14/12/2026 18:00,8,1,satnica,1100,2026-12-09 15:00
+OG-00898,Aero Pomoć,+381 60 4842788,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",AERODROM,Surčin,30.12.2026 06:00,10,2,HOURLY,850,2026-12-01 11:00
+OG-00432,Brzi Kombi Selidbe,0682458591,  Selidba  kancelarije ,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,Vračar,27/01/2027 18:00,4,5,HOURLY,900,2026-12-02 14:00
+OG-00279,Marija V.,0681192619,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",aerodromski poslovi,Surčin,18.01.2027 09:00,8,6,po satu,900,2026-11-25 14:00
+OG-00591,Nikola R.,0667402509,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Utovar i istovar,Pazova,07.01.2027. 18:00,8,10,po satu,700,2026-11-29 13:00
+OG-00250,Jelena S.,+381629548432,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,ostalo,Звездара,2027-01-18 18:00,8,10,HOURLY,650,2026-12-11 15:00
+OG-00747,Milan K.,060 283 9607,  Selidba  stana ,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",selidbe,Вождовац,19.01.2027 14:00,4,5,Po satu,800,2026-12-11 13:00
+OG-00348,Gradnja Nova d.o.o.,0601499914,IZNOŠENJE ŠUTA!!!,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,Lazarevac,2026-12-20 08:00,8,2,HOURLY,800 din,2026-11-25 07:00
+OG-00587,Banket Sala Ruža,066 232 2047,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Surčin,27.12.2026. 18:00,4,3,Po satu,850 RSD,2026-11-24 13:00
+OG-00633,Ana D.,+381652871534,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Voždovac,2026-12-21 14:00,8,10,HOURLY,750,2026-11-20 13:00
+OG-00990,Skladište Istok,061 702 2674,INVENTAR U PRODAVNICI - HITNO!!!,Popis artikala i inventar u prodavnici tokom noći.,skladiste,Rakovica,04.01.2027. 06:00,10,4,po satu,700 din,2026-12-08 19:00
+OG-00076,Svadbeni Salon Bela,0613871230,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",KETERING I DOGAĐAJI,novi beograd  ,11.01.2027 22:00,8,2,satnica,650,2026-11-16 18:00
+OG-00764,Kamion Express,067 763 7601,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Sezonski poslovi,BARAJEVO,2027-01-17 07:00,8,2,HOURLY,750,2026-11-24 13:00
+OG-00975,Market Sunce,0652714803,HITNO: Slaganje robe na police - hitno,Slaganje robe na police i sređivanje lagera u magacinu.,MAGACIN I INVENTAR,čukarica  ,24.01.2027 22:00,4,1,HOURLY,750,2026-11-16 19:00
+OG-00297,Skladište Istok,061/7022674,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,Čukarica,15.01.2027. 16:00,4,2,HOURLY,550,2026-11-29 22:00
+OG-00066,Dragan T.,0679877065,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,Zemun,22.01.2027. 18:00,8,2,HOURLY,900 din,2026-11-20 09:00
+OG-00769,Svadbeni Salon Bela,0613871230,HITNO: Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Zemun,06.01.2027 22:00,6,1,HOURLY,800,2026-11-15 18:00
+OG-00455,Voćar Grocka,069/7067228,  Rad  u  plasteniku ,"Sezonski rad u plasteniku, sadnja i branje povrća.",sezonski,Mladenovac,24.12.2026. 07:00,4,2,HOURLY,600,2026-12-04 18:00
+OG-00082,Jelena S.,0629548432,KONOBAR ZA SVADBU!!!,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Stara Pazova,2026-12-11 08:00,8,6,satnica,800,2026-11-10 10:00
+OG-00202,Renovacija Plus,381114696316,  Iznošenje  šuta ,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,vračar  ,2026-12-27 18:00,8,5,Po satu,850 din,2026-12-10 19:00
+OG-00656,Renovacija Plus,+381114696316,Pomoćni radnik na gradilištu,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",GRADILIŠTE,Voždovac,22.12.2026 06:00,10,2,Po satu,750,2026-11-26 18:00
+OG-00141,Jelena S.,+381629548432,  Rad  u  magacinu ,Komisioniranje i pakovanje porudžbina u skladištu.,skladiste,Pančevo,29.12.2026 09:00,8,4,po satu,650 din,2026-11-25 18:00
+OG-00792,Plastenik Obrenovac,+381685408072,Rad u plasteniku,"Sezonski rad u plasteniku, sadnja i branje povrća.",Sezonski poslovi,barajevo  ,2026-12-15 09:00,6,2,Po satu,600,2026-12-06 16:00
+OG-00922,Renovacija Plus,0114696316,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",SELIDBE,Barajevo,30.12.2026 22:00,10,10,Po satu,850,2026-11-25 22:00
+OG-00914,Inventar Pro,,SLAGANJE ROBE NA POLICE!!!,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,Novi Beograd,31.12.2026 09:00,8,10,satnica,650 din,2026-11-22 16:00
+OG-01000,Nikola R.,381667402509,  Konobri  za  proslavu ,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",KETERING I DOGAĐAJI,Surčin,18.01.2027. 08:00,6,4,Po satu,850,2026-11-16 11:00
+OG-00545,Skladište Istok,+381617022674,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,palilula  ,21/01/2027 22:00,4,2,HOURLY,650,2026-12-05 15:00
+OG-00885,Sava Logistika d.o.o.,+381605614226,  Istovar  šlepera ,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Magacin i inventar,Čukarica,2026-12-30 14:00,6,4,po satu,700,2026-11-24 14:00
+OG-00059,Nikola R.,0667402509,Degustacija u marketu,Hostese za degustaciju i promociju u marketu.,Ostalo,Zvezdara,18.12.2026 08:00,8,5,satnica,600,2026-11-27 13:00
+OG-00809,Banket Sala Ruža,066 232 2047,Konobari za proslavu,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Selidbe,grocka  ,18.12.2026 08:00,10,4,Po satu,750,2026-12-09 12:00
+OG-00715,Gala Ketering,0643342608,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",ketering,Grocka,2027-01-07 18:00,4,10,Po satu,850,2026-11-28 11:00
+OG-00744,Kargo Servis,060/3678638,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",utovar,Barajevo,15.01.2027 08:00,8,6,HOURLY,900,2026-12-07 12:00
+OG-00492,Magacin Centar,062/2719583,HITNO: Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",fizicki poslovi,Surčin,03.01.2027. 07:00,8,2,po satu,800,2026-12-10 07:00
+OG-00304,Stefan J.,061/5476583,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,AERODROM,Surčin,04.01.2027. 22:00,6,3,HOURLY,65 din,2026-11-24 09:00
+OG-00286,Jelena S.,+381629548432,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",SELIDBE,Mladenovac,2027-01-11 14:00,8,4,HOURLY,800,2026-11-23 19:00
+OG-00729,Ana D.,065 287 1534,Rad u kargo terminalu,Sortiranje paketa u cargo terminalu aerodroma.,Sezonski poslovi,Surčin,16.01.2027 09:00,8,2,HOURLY,750,2026-12-09 16:00
+OG-00373,Event Tim,0695667265,  Hitno  potrebni  momci ,"Posao na jedan dan, plaćanje odmah. Sve info telefonom.",OSTALO,OBRENOVAC,2027-01-24 22:00,4,6,HOURLY,500 din,2026-11-21 15:00
+OG-00280,Stefan J.,+381 61 5476583,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Magacin i inventar,STARI GRAD,21.12.2026 16:00,10,1,Po satu,750,2026-11-17 22:00
+OG-00489,Skladište Istok,381617022674,Inventar u prodavnici,Popis artikala i inventar u prodavnici tokom noći.,Magacin i inventar,Pančevo,12.01.2027. 16:00,6,2,satnica,650,2026-11-20 07:00
+OG-00488,Stefan J.,061 547 6583,HITNO: Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",,Vračar,10.01.2027 14:00,8,5,Po satu,850,2026-12-03 22:00
+OG-00008,Marija V.,+381681192619,POMOĆNI RADNIK NA GRADILIŠTU!!!,"Pomoćni poslovi na gradilištu, nošenje cigli i mešanje betona.",Gradilište,PANČEVO,19/12/2026 06:00,6,6,HOURLY,850,2026-11-18 08:00
+OG-00695,Stefan J.,0615476583,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Barajevo,26/12/2026 18:00,48,5,HOURLY,750 RSD,2026-12-06 13:00
+OG-00482,Petar M.,+381667700828,RAD U KARGO TERMINALU!!!,Sortiranje paketa u cargo terminalu aerodroma.,Aerodrom,Surčin,28.01.2027 14:00,8,2,satnica,800 RSD,2026-11-20 16:00
+OG-00927,Magacin Centar,0622719583,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Aerodrom,18.01.2027 08:00,6,3,po satu,600,2026-11-18 09:00
+OG-00616,Marija V.,068 119 2619,Dnevnica,"Potrebna dva vredna momka, javite se.",utovar-istovar,Grocka,19.01.2027 14:00,4,5,dogovor,700,2026-12-10 12:00
+OG-00232,Gradnja Nova d.o.o.,060 149 9914,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Barajevo,17.12.2026 14:00,8,5,po satu,1100 din,2026-11-25 14:00
+OG-00322,Promo Agencija Klik,+381 61 1768805,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,Ostalo,Sopot,18.01.2027 16:00,8,4,Po satu,750,2026-12-02 22:00
+OG-00019,Ana D.,065/2871534,Selidba kancelarije,"Preseljenje kancelarije, nošenje stolova i ormara do kombija.",Selidbe,Mladenovac,2027-01-07 07:00,6,3,Po satu,900,2026-11-23 12:00
+OG-00151,Milan K.,060/2839607,KONOBARI ZA PROSLAVU!!!,"Konobari za firmsku proslavu, rad za šankom i posluživanje.",Ketering i događaji,Mladenovac,24.12.2026 14:00,10,4,po satu,750,2026-11-16 10:00
+OG-00163,Ivana P.,0628082668,KONOBAR ZA SVADBU!!!,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",svadbe,Novi Beograd,2026-12-17 09:00,8,1,po satu,700,2026-11-21 17:00
+OG-00689,Svadbeni Salon Bela,+381613871230,KETERING POMOĆ!!!,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,PALILULA,17.12.2026 09:00,8,1,po satu,750 din,2026-12-11 17:00
+OG-00701,Skladište Istok,+381 61 7022674,Popis robe u magacinu,"Godišnji popis inventara u magacinu, brojanje i unos na listu.",Selidbe,ČUKARICA,03.01.2027 8h,4,2,HOURLY,800 din,2026-12-07 22:00
+OG-00818,Ivana P.,0628082668,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",,Pancevo,2026-12-15 18:00,8,4,HOURLY,750,2026-11-20 09:00
+OG-00466,Drvara Sopot,+381 64 4684531,   ,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",DRVA,Lazarevac,2027-01-09 14:00,6,1,FIXED,8000,2026-12-11 22:00
+OG-00303,Dragan T.,067 987 7065,Deljenje flajera,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,Rakovica,sutra ujutru,6,4,HOURLY,550 RSD,2026-11-21 20:00
+OG-00034,Milan K.,0602839607,   ,"Sezonski posao: berba maline, rad od jutra.",Sezonski poslovi,mladenovac  ,19.12.2026 06:00,6,10,HOURLY,650,2026-11-19 07:00
+OG-00413,Event Tim,069 566 7265,DELJENJE FLAJERA!!!,"Deljenje flajera po Novom Beogradu, rad na otvorenom.",Ostalo,Kragujevac,2027-01-18 16:00,4,5,po satu,500 din,2026-11-15 19:00
+OG-00672,Marija V.,0681192619,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,Чукарица,02.01.2027. 16:00,6,5,HOURLY,650 din,2026-11-21 15:00
+OG-00609,Banket Sala Ruža,0662322047,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",KETERING I DOGAĐAJI,Niš,28/12/2026 14:00,10,10,HOURLY,750 din,2026-12-02 13:00
+OG-00115,Jelena S.,062/9548432,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",prtljag,surčin  ,2026-12-26 06:00,8,4,Po satu,650 din,2026-11-16 16:00
+OG-00123,Kargo Servis,0603678638,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,utovar/istovar,Palilula,02.01.2027. 14:00,10,2,HOURLY,650 din,2026-12-06 18:00
+OG-00674,Plastenik Obrenovac,060 12,Berba maline,"Sezonski posao: berba maline, rad od jutra.",Sezonski poslovi,Grocka,2027-01-09 09:00,8,6,po satu,550,2026-11-29 11:00
+OG-00191,Marija V.,0681192619,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,gradiliste,Stari grad,2027-01-16 22:00,8,6,Po satu,1050,2026-11-18 15:00
+OG-00247,Magacin Centar,0622719583,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,Magacin i inventar,Zvezdara,2027-01-17 16:00,8,3,po satu,700,2026-12-09 10:00
+OG-00409,Nikola R.,0667402509,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,Aerodrom,Mladenovac,2027-01-13 08:00,4,5,HOURLY,950,2026-12-04 14:00
+OG-00820,Svadbeni Salon Bela,061 387 1230,Konobar za svadbu,"Potrebni konobari za svadbu u subotu, posluživanje gostiju.",Ketering i događaji,Palilula,2026-12-24 14:00,8,3,HOURLY,750 RSD,2026-11-22 13:00
+OG-00167,Jelena S.,+381 62 9548432,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",,Mladenovac,2027-01-24 22:00,8,10,HOURLY,900,2026-11-30 17:00
+OG-00352,Sava Logistika d.o.o.,060 561 4226,Rad u magacinu,Komisioniranje i pakovanje porudžbina u skladištu.,Magacin i inventar,Stara Pazova,27.01.2027 22:00,6,5,satnica,750,2026-11-18 19:00
+OG-00049,Jelena S.,0629548432,Utovar kamiona,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Ketering i događaji,Lazarevac,24.12.2026. 07:00,6,2,HOURLY,650,2026-12-05 13:00
+OG-00575,Ivana P.,062 808 2668,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",GRADILIŠTE,Lazarevac,08.01.2027 07:00,6,5,HOURLY,900 RSD,2026-11-15 11:00
+OG-00347,Marija V.,+381681192619,  Istovar  šlepera ,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",Sezonski poslovi,Novi Beograd,2026-12-18 09:00,6,4,Po satu,700 din,2026-11-24 15:00
+OG-00567,Zidar Plus,067 999 6414,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",gradiliste,novi beograd  ,2027-01-06 07:00,8,3,HOURLY,700 din,2026-11-22 10:00
+OG-00283,Selidbe Pajić,+381695437923,Hitno potrebni momci,"Potrebna dva vredna momka, javite se.",SELIDBE,Zvezdara,22.01.2027 14:00,8,3,fiksno,7000,2026-12-11 20:00
+OG-00551,Gradnja Nova d.o.o.,+381 60 1499914,Iznošenje šuta,"Iznošenje šuta posle renoviranja, rad na gradilištu.",Gradilište,Mladenovac,26.12.2026 18:00,4,1,satnica,800 din,2026-11-16 15:00
+OG-00344,Jelena S.,+381 62 9548432,  Iznošenje  šuta ,"Iznošenje šuta posle renoviranja, rad na gradilištu.",GRADILIŠTE,Stara Pazova,17.01.2027 22:00,4,10,HOURLY,750 RSD,2026-11-28 16:00
+OG-00099,Jelena S.,062 954 8432,Montaža skele,Postavljanje i skidanje skele na stambenoj zgradi.,gradiliste,Bgd,15.01.2027 22:00,4,10,Po satu,850,2026-11-29 13:00
+OG-00103,Kamion Express,0677637601,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,utovar/istovar,Lazarevac,2026-12-22 09:00,4,4,HOURLY,650,2026-11-25 22:00
+OG-00388,Sava Logistika d.o.o.,060/5614226,ISTOVAR ŠLEPERA!!!,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,BARAJEVO,2027-01-14 22:00,8,1,Po satu,800,2026-12-04 15:00
+OG-00400,Dragan T.,381679877065,HITNO: Cepanje drva,"Cepanje i slaganje drva u dvorištu kuće, oko 5 metara drva.",DRVA,Rakovica,26.12.2026. 08:00,10,4,FIXED,6500 din,2026-12-01 07:00
+OG-00831,Berba Tim,063/3741438,Berba maline,"Sezonski posao: berba maline, rad od jutra.",Sezonski poslovi,Sopot,2026-12-28 07:00,4,2,HOURLY,650,2026-11-17 18:00
+OG-00149,Berba Tim,063 374 1438,  Berba  jabuka ,"Berba jabuka u voćnjaku, prevoz iz Beograda obezbeđen.",SEZONSKI POSLOVI,Sopot,10.01.2027 18:00,8,2,satnica,700,2026-12-03 13:00
+OG-00933,Plastenik Obrenovac,+381 68 5408072,Berba maline,"Sezonski posao: berba maline, rad od jutra.",sezonski poslovi,Obrenovac,03.12.2026 08:00,4,2,po satu,550,2026-11-10 10:00
+OG-00877,Petar M.,0667700828,BERBA MALINE!!!,"Sezonski posao: berba maline, rad od jutra.",,Mladenovac,03.01.2027 22:00,6,2,HOURLY,550 RSD,2026-11-26 22:00
+OG-00698,Paleta d.o.o.,+381 67 7120868,Pomoć pri utovaru,Utovar nameštaja iz fabrike u kamione za isporuku.,Utovar i istovar,voždovac  ,16.01.2027 14:00,8,6,satnica,0,2026-11-29 15:00
+OG-00205,Stefan J.,061/5476583,Pomoć oko selidbe,"Pomoć pri seljenju, rastavljanje ormara i nošenje kauča.",Selidbe,Mladenovac,2026-12-14 07:00,6,3,za ceo posao,7000,2026-11-28 09:00
+OG-00994,Ogrev Plus,0688038374,  HITNO  SLAGANJE  DRVA ,"Slaganje drva za ogrev u šupu, posao za dva radnika.",Drva,Sopot,13.01.2027 09:00,6,2,za ceo posao,7000,2026-11-19 22:00
+OG-00081,Ana D.,0652871534,Dostava letaka,Ubacivanje letaka u poštanske sandučiće.,Ostalo,Barajevo,10.01.2027. 18:00,8,10,satnica,80,2026-11-16 22:00
+OG-00228,Event Tim,069 566 7265,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",OSTALO,Bgd,26.12.2026 07:00,8,2,HOURLY,750,2026-12-11 09:00
+OG-00887,Event Tim,+381695667265,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",Ostalo,Palilula,14.01.2027. 08:00,0,2,HOURLY,500,2026-12-02 22:00
+OG-00289,Nikola R.,0667402509,Pomoć na terminalu,Pomoć putnicima sa koferima na terminalu aerodroma.,aerodromski poslovi,Aerodrom Nikola Tesla,17.12.2026. 08:00,6,4,po satu,650,2026-12-10 07:00
+OG-00907,Ivana P.,381628082668,Utovar prtljaga na aerodromu,"Rukovanje prtljagom na aerodromu Nikola Tesla, noćna smena.",Aerodrom,Beograd,30.12.2026 09:00,4,6,satnica,800 din,2026-11-30 09:00
+OG-00645,Kargo Servis,060/3678638,  Utovar  kamiona ,"Potrebni radnici za utovar robe u kamion, palete i kutije.",Utovar i istovar,Obrenovac,22/12/2026 14:00,8,4,po satu,750 RSD,2026-11-16 11:00
+OG-00710,Nikola R.,+381 66 7402509,Istovar šlepera,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",utovar/istovar,Lazarevac,05.01.2027 22:00,8,6,HOURLY,800,2026-11-24 16:00
+OG-00843,Dunav Trans,065 566 1907,Radnici za istovar robe,Istovar kombija i nošenje džakova do magacinske rampe.,istovar,SAVSKI VENAC,22.01.2027. 14:00,4,5,po satu,800 din,2026-11-19 19:00
+OG-00741,Renovacija Plus,0114696316,MONTAŽA SKELE!!!,Postavljanje i skidanje skele na stambenoj zgradi.,Gradilište,Stara Pazova,03.01.2027 22:00,4,3,HOURLY,1050,2026-11-24 14:00
+OG-00860,Čista Sala,0642338687,Promoter u tržnom centru,"Promocija novog proizvoda, deljenje flajera kupcima.",Magacin i inventar,Звездара,23.01.2027. 08:00,8,10,satnica,550 din,2026-11-24 09:00
+OG-00554,Ketering Lipa,063 947 8454,HITNO: Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",catering,Voždovac,17/12/2026 22:00,8,6,HOURLY,0,2026-11-16 19:00
+OG-00095,Milan K.,060 283 9607,Slaganje robe na police,Slaganje robe na police i sređivanje lagera u magacinu.,magacin,zemun  ,05.01.2027 09:00,10,2,HOURLY,650,2026-11-17 10:00
+OG-00630,Brzi Kombi Selidbe,+381682458591,Selidba stana,"Selidba dvosobnog stana, nošenje nameštaja sa trećeg sprata.",SELIDBE,Zemun Polje,10.01.2027 07:00,8,2,po satu,700 din,2026-11-27 18:00
+OG-00717,Promo Agencija Klik,0611768805,Čišćenje posle događaja,Čišćenje sale i spremanje posle koncerta.,OSTALO,Dorcol,15/01/2027 16:00,6,5,satnica,750 RSD,2026-11-23 07:00
+OG-00614,Svadbeni Salon Bela,061/3871230,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,zvezdara  ,2026-12-21 06:00,8,10,po satu,650,2026-12-05 19:00
+OG-00121,Petar M.,+381667700828,  Istovar  šlepera ,"Istovar šlepera sa građevinskim materijalom, rad sa paletama.",UTOVAR I ISTOVAR,Savski venac,15.12.2026 07:00,6,10,HOURLY,900,2026-11-25 15:00
+OG-00733,Banket Sala Ruža,381662322047,Ketering pomoć,"Pomoć u keteringu na eventu, postavljanje stolova i banketa.",KETERING I DOGAĐAJI,OBRENOVAC,2026-12-31 06:00,8,2,po satu,850,2026-12-12 21:00
+OG-00696,Nikola R.,0667402509,  Rad  u  kargo  terminalu ,Sortiranje paketa u cargo terminalu aerodroma.,Aerodrom,Surčin,02.12.2026 08:00,8,2,HOURLY,750 din,2026-11-10 10:00

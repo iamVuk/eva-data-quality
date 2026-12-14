@@ -1,0 +1,15 @@
+tip,ozbiljnost,broj,opis
+KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,25,Upisana kategorija ne odgovara naslovu i opisu
+NEDOSTAJE_KATEGORIJA,UPOZORENJE,23,Kategorija prazna - alat predlaže kategoriju
+DATUM_U_PROSLOSTI,GREŠKA,22,Posao počinje pre datuma provere (oglas je istekao)
+NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,21,Iznos je 0 ili negativan
+SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,20,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+PRAZNO_OBAVEZNO_POLJE,GREŠKA,20,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+NEPOZNATA_OPSTINA,GREŠKA,13,Opština nije u šifarniku
+NEISPRAVAN_DATUM,GREŠKA,13,Datum početka ne može da se pročita
+NEREALNA_SATNICA,GREŠKA,13,Satnica ispod 300 ili iznad 3000 din
+NEISPRAVNO_TRAJANJE,GREŠKA,12,Trajanje nije između 1 i 16 sati
+POCETAK_PRE_OBJAVE,GREŠKA,12,Posao počinje pre nego što je oglas objavljen
+NEPOZNAT_TIP_PLACANJA,GREŠKA,9,Tip plaćanja nije 'po satu' ni 'fiksno'
+NEISPRAVAN_BROJ_RADNIKA,GREŠKA,8,Broj radnika nije između 1 i 100
+NEISPRAVAN_TELEFON,GREŠKA,8,Telefon nije u ispravnom srpskom formatu

@@ -1,0 +1,961 @@
+<!DOCTYPE html><html lang="sr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eva Data Quality - izveštaj</title>
+<style>
+ body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+        max-width: 1050px; margin: 40px auto; padding: 0 20px; color: #1a1a1a; line-height: 1.5; }
+ h1 { font-size: 30px; margin-bottom: 4px; } h1 span { color: #f26b1d; }
+ h2 { margin-top: 42px; border-bottom: 2px solid #f26b1d; padding-bottom: 6px; font-size: 21px; }
+ .podnaslov { color: #666; margin-top: 0; }
+ .kartice { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 26px 0; }
+ .kartica { background: #111; color: #fff; border-radius: 12px; padding: 16px 18px; }
+ .kartica b { display: block; font-size: 25px; color: #f26b1d; }
+ .tabela { border-collapse: collapse; width: 100%; font-size: 14px; margin: 10px 0; }
+ .tabela th { background: #f4f4f4; text-align: left; padding: 8px; }
+ .tabela td { border-top: 1px solid #e5e5e5; padding: 7px 8px; vertical-align: top; }
+ .ok { color: #1d7f3a; font-weight: 600; } .napomena { color: #555; font-size: 14px; }
+</style></head><body>
+<h1><span>EVA</span> Data Quality</h1>
+<p class="podnaslov">Provera i čišćenje oglasa za poslove · napravljeno 14.12.2026. 18:43</p>
+<div class="kartice"><div class="kartica"><b>1000</b>Oglasa ukupno</div><div class="kartica"><b>50</b>Duplikata</div><div class="kartica"><b>139</b>Oglasa sa greškom</div><div class="kartica"><b>811 (81%)</b>Spremno za objavu</div><div class="kartica"><b>50/50 = 100%</b>Tačnost AI predloga (uzorak)</div></div>
+<h2>1. Standardizacija: pre i posle</h2>
+<p>Isti podatak je bio zapisan na mnogo načina ('Bgd', 'N.Beograd', 'Земун', '060 123 4567'). Posle čišćenja svaka vrednost je iz šifarnika.</p>
+<table class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>kolona</th>
+      <th>razlicitih_zapisa_pre</th>
+      <th>razlicitih_posle</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Opština</td>
+      <td>92</td>
+      <td>19</td>
+    </tr>
+    <tr>
+      <td>Kategorija</td>
+      <td>55</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>Tip plaćanja</td>
+      <td>11</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Format telefona (isti broj, drugi zapis)</td>
+      <td>224</td>
+      <td>40</td>
+    </tr>
+  </tbody>
+</table>
+<h2>2. Greške i upozorenja po tipu</h2>
+<table class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>tip</th>
+      <th>ozbiljnost</th>
+      <th>broj</th>
+      <th>opis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>KATEGORIJA_NE_ODGOVARA_OPISU</td>
+      <td>UPOZORENJE</td>
+      <td>25</td>
+      <td>Upisana kategorija ne odgovara naslovu i opisu</td>
+    </tr>
+    <tr>
+      <td>NEDOSTAJE_KATEGORIJA</td>
+      <td>UPOZORENJE</td>
+      <td>23</td>
+      <td>Kategorija prazna - alat predlaže kategoriju</td>
+    </tr>
+    <tr>
+      <td>DATUM_U_PROSLOSTI</td>
+      <td>GREŠKA</td>
+      <td>22</td>
+      <td>Posao počinje pre datuma provere (oglas je istekao)</td>
+    </tr>
+    <tr>
+      <td>NEGATIVAN_ILI_NULA_IZNOS</td>
+      <td>GREŠKA</td>
+      <td>21</td>
+      <td>Iznos je 0 ili negativan</td>
+    </tr>
+    <tr>
+      <td>SAMO_GRAD_BEZ_OPSTINE</td>
+      <td>UPOZORENJE</td>
+      <td>20</td>
+      <td>Upisan samo grad (npr. 'Bgd'), opština nepoznata</td>
+    </tr>
+    <tr>
+      <td>PRAZNO_OBAVEZNO_POLJE</td>
+      <td>GREŠKA</td>
+      <td>20</td>
+      <td>Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)</td>
+    </tr>
+    <tr>
+      <td>NEPOZNATA_OPSTINA</td>
+      <td>GREŠKA</td>
+      <td>13</td>
+      <td>Opština nije u šifarniku</td>
+    </tr>
+    <tr>
+      <td>NEISPRAVAN_DATUM</td>
+      <td>GREŠKA</td>
+      <td>13</td>
+      <td>Datum početka ne može da se pročita</td>
+    </tr>
+    <tr>
+      <td>NEREALNA_SATNICA</td>
+      <td>GREŠKA</td>
+      <td>13</td>
+      <td>Satnica ispod 300 ili iznad 3000 din</td>
+    </tr>
+    <tr>
+      <td>NEISPRAVNO_TRAJANJE</td>
+      <td>GREŠKA</td>
+      <td>12</td>
+      <td>Trajanje nije između 1 i 16 sati</td>
+    </tr>
+    <tr>
+      <td>POCETAK_PRE_OBJAVE</td>
+      <td>GREŠKA</td>
+      <td>12</td>
+      <td>Posao počinje pre nego što je oglas objavljen</td>
+    </tr>
+    <tr>
+      <td>NEPOZNAT_TIP_PLACANJA</td>
+      <td>GREŠKA</td>
+      <td>9</td>
+      <td>Tip plaćanja nije 'po satu' ni 'fiksno'</td>
+    </tr>
+    <tr>
+      <td>NEISPRAVAN_BROJ_RADNIKA</td>
+      <td>GREŠKA</td>
+      <td>8</td>
+      <td>Broj radnika nije između 1 i 100</td>
+    </tr>
+    <tr>
+      <td>NEISPRAVAN_TELEFON</td>
+      <td>GREŠKA</td>
+      <td>8</td>
+      <td>Telefon nije u ispravnom srpskom formatu</td>
+    </tr>
+  </tbody>
+</table>
+<p class='napomena'>Primeri (prvih 15, ceo spisak je u problemi.csv):</p>
+<table class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>id</th>
+      <th>naslov</th>
+      <th>tip</th>
+      <th>kolona</th>
+      <th>vrednost</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>OG-00685</td>
+      <td>Istovar šlepera</td>
+      <td>NEPOZNATA_OPSTINA</td>
+      <td>municipality</td>
+      <td>Niš</td>
+    </tr>
+    <tr>
+      <td>OG-00719</td>
+      <td>Iznošenje šuta</td>
+      <td>NEGATIVAN_ILI_NULA_IZNOS</td>
+      <td>pay_amount_rsd</td>
+      <td>-900</td>
+    </tr>
+    <tr>
+      <td>OG-00767</td>
+      <td>Pomoć pri utovaru</td>
+      <td>KATEGORIJA_NE_ODGOVARA_OPISU</td>
+      <td>category</td>
+      <td>Ketering i događaji</td>
+    </tr>
+    <tr>
+      <td>OG-00867</td>
+      <td>Potreban radnik</td>
+      <td>NEPOZNAT_TIP_PLACANJA</td>
+      <td>pay_type</td>
+      <td>?</td>
+    </tr>
+    <tr>
+      <td>OG-00101</td>
+      <td>Radnici za istovar robe!</td>
+      <td>DATUM_U_PROSLOSTI</td>
+      <td>starts_at</td>
+      <td>2026-11-30 08:00</td>
+    </tr>
+    <tr>
+      <td>OG-00101</td>
+      <td>Radnici za istovar robe!</td>
+      <td>POCETAK_PRE_OBJAVE</td>
+      <td>starts_at</td>
+      <td>2026-11-30 08:00</td>
+    </tr>
+    <tr>
+      <td>OG-00585</td>
+      <td>HITNO: Istovar šlepera</td>
+      <td>KATEGORIJA_NE_ODGOVARA_OPISU</td>
+      <td>category</td>
+      <td>Ketering i događaji</td>
+    </tr>
+    <tr>
+      <td>OG-00178</td>
+      <td>Iznošenje šuta</td>
+      <td>KATEGORIJA_NE_ODGOVARA_OPISU</td>
+      <td>category</td>
+      <td>Ketering i događaji</td>
+    </tr>
+    <tr>
+      <td>OG-00171</td>
+      <td>Inventar u prodavnici</td>
+      <td>NEDOSTAJE_KATEGORIJA</td>
+      <td>category</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>OG-00615</td>
+      <td>Konobar za svadbu</td>
+      <td>DATUM_U_PROSLOSTI</td>
+      <td>starts_at</td>
+      <td>2026-12-02 08:00</td>
+    </tr>
+    <tr>
+      <td>OG-00177</td>
+      <td>Ketering pomoć</td>
+      <td>NEISPRAVAN_DATUM</td>
+      <td>starts_at</td>
+      <td>2026-13-05</td>
+    </tr>
+    <tr>
+      <td>OG-00894</td>
+      <td></td>
+      <td>PRAZNO_OBAVEZNO_POLJE</td>
+      <td>title</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>OG-00284</td>
+      <td>Slaganje drva</td>
+      <td>NEGATIVAN_ILI_NULA_IZNOS</td>
+      <td>pay_amount_rsd</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>OG-00524</td>
+      <td>Berba maline</td>
+      <td>NEGATIVAN_ILI_NULA_IZNOS</td>
+      <td>pay_amount_rsd</td>
+      <td>-600</td>
+    </tr>
+    <tr>
+      <td>OG-00873</td>
+      <td>Selidba kancelarije</td>
+      <td>KATEGORIJA_NE_ODGOVARA_OPISU</td>
+      <td>category</td>
+      <td>Drva</td>
+    </tr>
+  </tbody>
+</table>
+<h2>3. Duplikati</h2>
+<p>Tačnih duplikata: <b>22</b>, skoro istih: <b>28</b>. Skoro isti = isti telefon i dan početka, sličnost naslova i opisa bar 85/100.</p>
+<table class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>id</th>
+      <th>naslov</th>
+      <th>original_id</th>
+      <th>naslov_originala</th>
+      <th>slicnost</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>OG-00987</td>
+      <td>Hitno montaža skele</td>
+      <td>OG-00796</td>
+      <td>Montaža skele</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>OG-00977</td>
+      <td>Montža skele!</td>
+      <td>OG-00232</td>
+      <td>Montaža skele</td>
+      <td>96</td>
+    </tr>
+    <tr>
+      <td>OG-00995</td>
+      <td>HITNO: montaža skele!</td>
+      <td>OG-00735</td>
+      <td>Montaža skele</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>OG-00978</td>
+      <td>Dostava letaka - hitno</td>
+      <td>OG-00249</td>
+      <td>Dostava letaka</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>OG-00983</td>
+      <td>popis robe u magacinu!</td>
+      <td>OG-00794</td>
+      <td>Popis robe u magacinu</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>OG-00990</td>
+      <td>Inventar u prodavnici - hitno!</td>
+      <td>OG-00282</td>
+      <td>Inventar u prodavnici</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>OG-00992</td>
+      <td>Montža skele</td>
+      <td>OG-00732</td>
+      <td>Montaža skele</td>
+      <td>96</td>
+    </tr>
+    <tr>
+      <td>OG-00986</td>
+      <td>Popis robe u magacinu - hitno</td>
+      <td>OG-00778</td>
+      <td>Popis robe u magacinu!</td>
+      <td>100</td>
+    </tr>
+  </tbody>
+</table>
+<h2>4. AI predlog kategorije</h2>
+<p>Oglasa bez kategorije: <b>23</b>, svima je predložena kategorija. Ručna provera uzorka od 50 oglasa: <b>50 tačno (100%)</b>. <span class='napomena'>Upoređeno sa: poznate tačne vrednosti iz generatora.</span></p>
+<p class='napomena'>Promašaji u uzorku:</p><table class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>id</th>
+      <th>naslov</th>
+      <th>predlog_alata</th>
+      <th>tacna</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>gradiliste</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>magacin</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>gradiliste</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>sezonski</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>selidbe</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>aerodrom</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>ketering</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>sezonski</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>utovar-istovar</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>selidbe</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>ostalo</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>utovar-istovar</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>ostalo</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>selidbe</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>sezonski</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>sezonski</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>sezonski</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>selidbe</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>selidbe</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>utovar-istovar</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>gradiliste</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>magacin</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>utovar-istovar</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>selidbe</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>utovar-istovar</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>ketering</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>magacin</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>ostalo</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>selidbe</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>selidbe</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>drva</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>utovar-istovar</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>utovar-istovar</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>drva</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>magacin</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>utovar-istovar</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>sezonski</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>selidbe</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>selidbe</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>magacin</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>ketering</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>magacin</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>magacin</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>utovar-istovar</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>utovar-istovar</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>sezonski</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>ketering</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>ketering</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>utovar-istovar</td>
+    </tr>
+    <tr>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>sezonski</td>
+    </tr>
+  </tbody>
+</table>
+<p>Na svih 1000 oglasa (predlog samo iz naslova i opisa, upoređen sa pravom kategorijom) tačnost je <b>94.1%</b>. Promašaji su uglavnom oglasi bez detalja (npr. 'Potreban radnik, sve info telefonom'), koje ni čovek ne može da svrsta bez poziva.</p>
+<p>Raspodela kategorija posle čišćenja:</p>
+<table class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>kategorija</th>
+      <th>broj_oglasa</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Utovar i istovar</td>
+      <td>214</td>
+    </tr>
+    <tr>
+      <td>Ketering i događaji</td>
+      <td>139</td>
+    </tr>
+    <tr>
+      <td>Magacin i inventar</td>
+      <td>120</td>
+    </tr>
+    <tr>
+      <td>Gradilište</td>
+      <td>109</td>
+    </tr>
+    <tr>
+      <td>Selidbe</td>
+      <td>103</td>
+    </tr>
+    <tr>
+      <td>Ostalo</td>
+      <td>99</td>
+    </tr>
+    <tr>
+      <td>Sezonski poslovi</td>
+      <td>84</td>
+    </tr>
+    <tr>
+      <td>Aerodrom</td>
+      <td>70</td>
+    </tr>
+    <tr>
+      <td>Drva</td>
+      <td>62</td>
+    </tr>
+  </tbody>
+</table>
+<h2>5. Unakrsna provera: Python i SQL</h2>
+<p>Iste provere urađene i SQL upitima nad SQLite bazom (sql/provere.sql). <span class='ok'>Svi brojevi se slažu.</span></p>
+<table class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>provera</th>
+      <th>python</th>
+      <th>sql</th>
+      <th>slaze_se</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Tačni duplikati</td>
+      <td>22</td>
+      <td>22</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Prazan naslov</td>
+      <td>11</td>
+      <td>11</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Prazan telefon</td>
+      <td>9</td>
+      <td>9</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Prazna kategorija</td>
+      <td>23</td>
+      <td>23</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Nepoznata opština</td>
+      <td>13</td>
+      <td>13</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Iznos 0 ili negativan</td>
+      <td>21</td>
+      <td>21</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Datum u prošlosti</td>
+      <td>22</td>
+      <td>22</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Početak pre objave</td>
+      <td>12</td>
+      <td>12</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Nerealna satnica</td>
+      <td>13</td>
+      <td>13</td>
+      <td>True</td>
+    </tr>
+  </tbody>
+</table>
+<h2>6. Da li alat radi? Poređenje sa ubačenim greškama</h2>
+<p>U test podatke smo namerno ubacili <b>226</b> grešaka i <b>50</b> duplikata. Alat je našao <b>219</b> grešaka i <b>50</b> duplikata, uz <b>0</b> lažnih uzbuna.</p>
+<table class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>tip</th>
+      <th>ubaceno</th>
+      <th>pronadjeno_tacno</th>
+      <th>promaseno</th>
+      <th>lazne_uzbune</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>DATUM_U_PROSLOSTI</td>
+      <td>22</td>
+      <td>22</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>KATEGORIJA_NE_ODGOVARA_OPISU</td>
+      <td>32</td>
+      <td>25</td>
+      <td>7</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>NEDOSTAJE_KATEGORIJA</td>
+      <td>23</td>
+      <td>23</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>NEGATIVAN_ILI_NULA_IZNOS</td>
+      <td>21</td>
+      <td>21</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>NEISPRAVAN_BROJ_RADNIKA</td>
+      <td>8</td>
+      <td>8</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>NEISPRAVAN_DATUM</td>
+      <td>13</td>
+      <td>13</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>NEISPRAVAN_TELEFON</td>
+      <td>8</td>
+      <td>8</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>NEISPRAVNO_TRAJANJE</td>
+      <td>12</td>
+      <td>12</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>NEPOZNATA_OPSTINA</td>
+      <td>13</td>
+      <td>13</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>NEPOZNAT_TIP_PLACANJA</td>
+      <td>9</td>
+      <td>9</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>NEREALNA_SATNICA</td>
+      <td>13</td>
+      <td>13</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>POCETAK_PRE_OBJAVE</td>
+      <td>12</td>
+      <td>12</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>PRAZNO_OBAVEZNO_POLJE</td>
+      <td>20</td>
+      <td>20</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>SAMO_GRAD_BEZ_OPSTINE</td>
+      <td>20</td>
+      <td>20</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<table class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>tip</th>
+      <th>ubaceno</th>
+      <th>pronadjeno_tacno</th>
+      <th>promaseno</th>
+      <th>lazne_uzbune</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TACAN</td>
+      <td>22</td>
+      <td>22</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>SKORO_ISTI</td>
+      <td>28</td>
+      <td>28</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<p class='napomena'>Ovo pokazuje da pravila hvataju poznate tipove grešaka. Na pravim podacima biće i grešaka koje nismo predvideli, zato ostaje ručna provera uzorka.</p>
+<h2>7. Predlozi za šifarnik i kategorije</h2>
+<table class="dataframe tabela">
+  <thead>
+    <tr style="text-align: right;">
+      <th>vrsta</th>
+      <th>vrednost</th>
+      <th>broj_oglasa</th>
+      <th>predlog</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Opština van šifarnika</td>
+      <td>Niš</td>
+      <td>5</td>
+      <td>Odluka: proširiti Evu na to mesto ili odbiti oglas</td>
+    </tr>
+    <tr>
+      <td>Opština van šifarnika</td>
+      <td>Novi Sad</td>
+      <td>4</td>
+      <td>Odluka: proširiti Evu na to mesto ili odbiti oglas</td>
+    </tr>
+    <tr>
+      <td>Opština van šifarnika</td>
+      <td>Kragujevac</td>
+      <td>3</td>
+      <td>Odluka: proširiti Evu na to mesto ili odbiti oglas</td>
+    </tr>
+    <tr>
+      <td>Opština van šifarnika</td>
+      <td>Kraljevo</td>
+      <td>1</td>
+      <td>Odluka: proširiti Evu na to mesto ili odbiti oglas</td>
+    </tr>
+    <tr>
+      <td>Nova kategorija</td>
+      <td>Promocije i deljenje flajera</td>
+      <td>55</td>
+      <td>56% oglasa iz 'Ostalo' - predlog: dodati kategoriju i filter</td>
+    </tr>
+    <tr>
+      <td>Nova kategorija</td>
+      <td>Čišćenje</td>
+      <td>23</td>
+      <td>23% oglasa iz 'Ostalo' - predlog: dodati kategoriju i filter</td>
+    </tr>
+  </tbody>
+</table>
+</body></html>

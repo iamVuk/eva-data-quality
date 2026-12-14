@@ -1,0 +1,10 @@
+provera,python,sql,slaze_se
+Tačni duplikati,22,22,True
+Prazan naslov,11,11,True
+Prazan telefon,9,9,True
+Prazna kategorija,23,23,True
+Nepoznata opština,13,13,True
+Iznos 0 ili negativan,21,21,True
+Datum u prošlosti,22,22,True
+Početak pre objave,12,12,True
+Nerealna satnica,13,13,True

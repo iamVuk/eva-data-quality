@@ -1,0 +1,220 @@
+id,tip,ozbiljnost,kolona,vrednost,poruka
+OG-00685,NEPOZNATA_OPSTINA,GREŠKA,municipality,Niš,Opština nije u šifarniku
+OG-00719,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,-900,Iznos je 0 ili negativan
+OG-00767,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Ketering i događaji,Upisana kategorija ne odgovara naslovu i opisu
+OG-00867,NEPOZNAT_TIP_PLACANJA,GREŠKA,pay_type,?,Tip plaćanja nije 'po satu' ni 'fiksno'
+OG-00101,DATUM_U_PROSLOSTI,GREŠKA,starts_at,2026-11-30 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00101,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,2026-11-30 08:00,Posao počinje pre nego što je oglas objavljen
+OG-00585,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Ketering i događaji,Upisana kategorija ne odgovara naslovu i opisu
+OG-00178,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Ketering i događaji,Upisana kategorija ne odgovara naslovu i opisu
+OG-00171,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00615,DATUM_U_PROSLOSTI,GREŠKA,starts_at,2026-12-02 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00177,NEISPRAVAN_DATUM,GREŠKA,starts_at,2026-13-05,Datum početka ne može da se pročita
+OG-00894,PRAZNO_OBAVEZNO_POLJE,GREŠKA,title,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00284,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,0,Iznos je 0 ili negativan
+OG-00524,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,-600,Iznos je 0 ili negativan
+OG-00873,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Drva,Upisana kategorija ne odgovara naslovu i opisu
+OG-00825,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,-12000,Iznos je 0 ili negativan
+OG-00684,DATUM_U_PROSLOSTI,GREŠKA,starts_at,2026-11-19 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00684,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,2026-11-19 08:00,Posao počinje pre nego što je oglas objavljen
+OG-00355,DATUM_U_PROSLOSTI,GREŠKA,starts_at,2026-12-01 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00355,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,2026-12-01 08:00,Posao počinje pre nego što je oglas objavljen
+OG-00244,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00499,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00463,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,65 din,Satnica ispod 300 ili iznad 3000 din
+OG-00022,NEPOZNAT_TIP_PLACANJA,GREŠKA,pay_type,?,Tip plaćanja nije 'po satu' ni 'fiksno'
+OG-00942,NEPOZNATA_OPSTINA,GREŠKA,municipality,Novi Sad,Opština nije u šifarniku
+OG-00336,PRAZNO_OBAVEZNO_POLJE,GREŠKA,title,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00442,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,0,Trajanje nije između 1 i 16 sati
+OG-00225,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,beograd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00890,NEISPRAVAN_TELEFON,GREŠKA,employer_phone,+381 00 0000000,Telefon nije u ispravnom srpskom formatu
+OG-00932,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,beograd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00462,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00213,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,9000 RSD,Satnica ispod 300 ili iznad 3000 din
+OG-00692,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,Beograd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00342,NEISPRAVAN_DATUM,GREŠKA,starts_at,sutra ujutru,Datum početka ne može da se pročita
+OG-00539,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,beograd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00341,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00683,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Gradilište,Upisana kategorija ne odgovara naslovu i opisu
+OG-00069,NEISPRAVAN_TELEFON,GREŠKA,employer_phone,000 000 0000,Telefon nije u ispravnom srpskom formatu
+OG-00731,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00716,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00370,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,6.500,Satnica ispod 300 ili iznad 3000 din
+OG-00730,PRAZNO_OBAVEZNO_POLJE,GREŠKA,employer_phone,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00092,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,0,Iznos je 0 ili negativan
+OG-00671,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00378,DATUM_U_PROSLOSTI,GREŠKA,starts_at,04.12.2026 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00378,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,04.12.2026 08:00,Posao počinje pre nego što je oglas objavljen
+OG-00564,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,9.000,Satnica ispod 300 ili iznad 3000 din
+OG-00484,PRAZNO_OBAVEZNO_POLJE,GREŠKA,employer_phone,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00900,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Utovar i istovar,Upisana kategorija ne odgovara naslovu i opisu
+OG-00062,DATUM_U_PROSLOSTI,GREŠKA,starts_at,28.11.2026 8h,Posao počinje pre datuma provere (oglas je istekao)
+OG-00062,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,28.11.2026 8h,Posao počinje pre nego što je oglas objavljen
+OG-00203,NEISPRAVAN_DATUM,GREŠKA,starts_at,2026-13-05,Datum početka ne može da se pročita
+OG-00875,NEISPRAVAN_TELEFON,GREŠKA,employer_phone,060 123 45 67 89 1,Telefon nije u ispravnom srpskom formatu
+OG-00404,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,-800,Iznos je 0 ili negativan
+OG-00314,NEISPRAVAN_DATUM,GREŠKA,starts_at,32.12.2026,Datum početka ne može da se pročita
+OG-00748,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,-800,Iznos je 0 ili negativan
+OG-00781,NEPOZNAT_TIP_PLACANJA,GREŠKA,pay_type,keš,Tip plaćanja nije 'po satu' ni 'fiksno'
+OG-00468,NEPOZNATA_OPSTINA,GREŠKA,municipality,Kragujevac,Opština nije u šifarniku
+OG-00640,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Utovar i istovar,Upisana kategorija ne odgovara naslovu i opisu
+OG-00910,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,80,Satnica ispod 300 ili iznad 3000 din
+OG-00414,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00513,NEISPRAVAN_DATUM,GREŠKA,starts_at,2026-13-05,Datum početka ne može da se pročita
+OG-00377,DATUM_U_PROSLOSTI,GREŠKA,starts_at,2026-11-19 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00377,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,2026-11-19 08:00,Posao počinje pre nego što je oglas objavljen
+OG-00257,NEISPRAVAN_TELEFON,GREŠKA,employer_phone,060 12,Telefon nije u ispravnom srpskom formatu
+OG-00154,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,30,Trajanje nije između 1 i 16 sati
+OG-00837,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,BEOGRAD,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00129,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Ketering i događaji,Upisana kategorija ne odgovara naslovu i opisu
+OG-00334,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00471,NEPOZNATA_OPSTINA,GREŠKA,municipality,Kragujevac,Opština nije u šifarniku
+OG-00704,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Gradilište,Upisana kategorija ne odgovara naslovu i opisu
+OG-00214,DATUM_U_PROSLOSTI,GREŠKA,starts_at,15.11.2026 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00214,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,15.11.2026 08:00,Posao počinje pre nego što je oglas objavljen
+OG-00913,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00514,NEISPRAVAN_DATUM,GREŠKA,starts_at,2026-13-05,Datum početka ne može da se pročita
+OG-00379,PRAZNO_OBAVEZNO_POLJE,GREŠKA,title,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00522,NEPOZNATA_OPSTINA,GREŠKA,municipality,Kraljevo,Opština nije u šifarniku
+OG-00723,NEISPRAVAN_BROJ_RADNIKA,GREŠKA,workers_needed,0,Broj radnika nije između 1 i 100
+OG-00787,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,BEOGRAD,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00278,NEISPRAVAN_DATUM,GREŠKA,starts_at,2026-13-05,Datum početka ne može da se pročita
+OG-00726,DATUM_U_PROSLOSTI,GREŠKA,starts_at,2026-12-10 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00558,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,48,Trajanje nije između 1 i 16 sati
+OG-00634,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,Beograd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00577,DATUM_U_PROSLOSTI,GREŠKA,starts_at,09/12/2026 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00574,NEPOZNATA_OPSTINA,GREŠKA,municipality,Niš,Opština nije u šifarniku
+OG-00021,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Gradilište,Upisana kategorija ne odgovara naslovu i opisu
+OG-00221,PRAZNO_OBAVEZNO_POLJE,GREŠKA,employer_phone,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00712,PRAZNO_OBAVEZNO_POLJE,GREŠKA,title,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00560,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,-550,Iznos je 0 ili negativan
+OG-00599,NEISPRAVAN_DATUM,GREŠKA,starts_at,32.12.2026,Datum početka ne može da se pročita
+OG-00233,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,BEOGRAD,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00643,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,-900,Iznos je 0 ili negativan
+OG-00086,PRAZNO_OBAVEZNO_POLJE,GREŠKA,title,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00260,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,0,Trajanje nije između 1 i 16 sati
+OG-00188,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,Bgd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00401,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,0,Iznos je 0 ili negativan
+OG-00850,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,-600,Iznos je 0 ili negativan
+OG-00550,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,30,Trajanje nije između 1 i 16 sati
+OG-00940,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,0,Iznos je 0 ili negativan
+OG-00660,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00422,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00044,NEISPRAVAN_BROJ_RADNIKA,GREŠKA,workers_needed,-2,Broj radnika nije između 1 i 100
+OG-00156,NEPOZNAT_TIP_PLACANJA,GREŠKA,pay_type,dogovor,Tip plaćanja nije 'po satu' ni 'fiksno'
+OG-00534,NEPOZNATA_OPSTINA,GREŠKA,municipality,Novi Sad,Opština nije u šifarniku
+OG-00015,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,beograd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00206,DATUM_U_PROSLOSTI,GREŠKA,starts_at,02.12.2026 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00648,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,0,Trajanje nije između 1 i 16 sati
+OG-00224,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00785,NEISPRAVAN_DATUM,GREŠKA,starts_at,2026-13-05,Datum početka ne može da se pročita
+OG-00608,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,Beograd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00189,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Gradilište,Upisana kategorija ne odgovara naslovu i opisu
+OG-00332,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Gradilište,Upisana kategorija ne odgovara naslovu i opisu
+OG-00340,PRAZNO_OBAVEZNO_POLJE,GREŠKA,employer_phone,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00495,PRAZNO_OBAVEZNO_POLJE,GREŠKA,employer_phone,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00010,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,0,Trajanje nije između 1 i 16 sati
+OG-00693,DATUM_U_PROSLOSTI,GREŠKA,starts_at,08.12.2026. 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00693,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,08.12.2026. 08:00,Posao počinje pre nego što je oglas objavljen
+OG-00879,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00001,NEISPRAVAN_DATUM,GREŠKA,starts_at,sutra ujutru,Datum početka ne može da se pročita
+OG-00874,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,9000 din,Satnica ispod 300 ili iznad 3000 din
+OG-00246,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Ketering i događaji,Upisana kategorija ne odgovara naslovu i opisu
+OG-00041,PRAZNO_OBAVEZNO_POLJE,GREŠKA,title,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00752,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Gradilište,Upisana kategorija ne odgovara naslovu i opisu
+OG-00580,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,0,Iznos je 0 ili negativan
+OG-00216,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,-750,Iznos je 0 ili negativan
+OG-00195,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,-1050,Iznos je 0 ili negativan
+OG-00168,PRAZNO_OBAVEZNO_POLJE,GREŠKA,employer_phone,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00865,NEPOZNAT_TIP_PLACANJA,GREŠKA,pay_type,dogovor,Tip plaćanja nije 'po satu' ni 'fiksno'
+OG-00486,NEPOZNATA_OPSTINA,GREŠKA,municipality,Novi Sad,Opština nije u šifarniku
+OG-00573,DATUM_U_PROSLOSTI,GREŠKA,starts_at,03/12/2026 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00331,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,9000,Satnica ispod 300 ili iznad 3000 din
+OG-00745,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00923,NEPOZNATA_OPSTINA,GREŠKA,municipality,Novi Sad,Opština nije u šifarniku
+OG-00905,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,0,Iznos je 0 ili negativan
+OG-00272,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,7.500,Satnica ispod 300 ili iznad 3000 din
+OG-00888,PRAZNO_OBAVEZNO_POLJE,GREŠKA,employer_phone,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00886,DATUM_U_PROSLOSTI,GREŠKA,starts_at,2026-11-30 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00886,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,2026-11-30 08:00,Posao počinje pre nego što je oglas objavljen
+OG-00252,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,beograd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00077,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,beograd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00056,NEPOZNAT_TIP_PLACANJA,GREŠKA,pay_type,dogovor,Tip plaćanja nije 'po satu' ni 'fiksno'
+OG-00324,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,30,Trajanje nije između 1 i 16 sati
+OG-00651,NEPOZNATA_OPSTINA,GREŠKA,municipality,Niš,Opština nije u šifarniku
+OG-00204,NEISPRAVAN_DATUM,GREŠKA,starts_at,sutra ujutru,Datum početka ne može da se pročita
+OG-00073,NEPOZNAT_TIP_PLACANJA,GREŠKA,pay_type,keš,Tip plaćanja nije 'po satu' ni 'fiksno'
+OG-00362,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,0,Iznos je 0 ili negativan
+OG-00761,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,30,Trajanje nije između 1 i 16 sati
+OG-00158,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Sezonski poslovi,Upisana kategorija ne odgovara naslovu i opisu
+OG-00930,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Gradilište,Upisana kategorija ne odgovara naslovu i opisu
+OG-00106,NEISPRAVAN_BROJ_RADNIKA,GREŠKA,workers_needed,-2,Broj radnika nije između 1 i 100
+OG-00241,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,9.000,Satnica ispod 300 ili iznad 3000 din
+OG-00013,NEPOZNAT_TIP_PLACANJA,GREŠKA,pay_type,?,Tip plaćanja nije 'po satu' ni 'fiksno'
+OG-00323,PRAZNO_OBAVEZNO_POLJE,GREŠKA,title,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00153,DATUM_U_PROSLOSTI,GREŠKA,starts_at,01.12.2026 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00543,NEISPRAVAN_BROJ_RADNIKA,GREŠKA,workers_needed,-2,Broj radnika nije između 1 i 100
+OG-00357,DATUM_U_PROSLOSTI,GREŠKA,starts_at,08.12.2026 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00357,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,08.12.2026 08:00,Posao počinje pre nego što je oglas objavljen
+OG-00399,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00872,NEISPRAVAN_BROJ_RADNIKA,GREŠKA,workers_needed,-2,Broj radnika nije između 1 i 100
+OG-00772,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,0,Trajanje nije između 1 i 16 sati
+OG-00774,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,-650,Iznos je 0 ili negativan
+OG-00620,PRAZNO_OBAVEZNO_POLJE,GREŠKA,title,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00293,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,Bgd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00829,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,Bgd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00836,DATUM_U_PROSLOSTI,GREŠKA,starts_at,09.12.2026. 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00479,PRAZNO_OBAVEZNO_POLJE,GREŠKA,title,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00583,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00776,NEISPRAVAN_TELEFON,GREŠKA,employer_phone,060 123 45 67 89 1,Telefon nije u ispravnom srpskom formatu
+OG-00472,NEISPRAVAN_BROJ_RADNIKA,GREŠKA,workers_needed,-2,Broj radnika nije između 1 i 100
+OG-00122,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,9000,Satnica ispod 300 ili iznad 3000 din
+OG-00607,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,Beograd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00657,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,6500,Satnica ispod 300 ili iznad 3000 din
+OG-00009,NEPOZNATA_OPSTINA,GREŠKA,municipality,Niš,Opština nije u šifarniku
+OG-00853,NEISPRAVAN_BROJ_RADNIKA,GREŠKA,workers_needed,250,Broj radnika nije između 1 i 100
+OG-00243,NEISPRAVAN_TELEFON,GREŠKA,employer_phone,zovi posle 17h,Telefon nije u ispravnom srpskom formatu
+OG-00403,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00411,DATUM_U_PROSLOSTI,GREŠKA,starts_at,17.11.2026 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00411,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,17.11.2026 08:00,Posao počinje pre nego što je oglas objavljen
+OG-00222,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,0,Iznos je 0 ili negativan
+OG-00007,NEISPRAVAN_DATUM,GREŠKA,starts_at,po dogovoru,Datum početka ne može da se pročita
+OG-00460,PRAZNO_OBAVEZNO_POLJE,GREŠKA,employer_phone,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00569,DATUM_U_PROSLOSTI,GREŠKA,starts_at,26/11/2026 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00569,POCETAK_PRE_OBJAVE,GREŠKA,starts_at,26/11/2026 08:00,Posao počinje pre nego što je oglas objavljen
+OG-00896,NEISPRAVAN_BROJ_RADNIKA,GREŠKA,workers_needed,250,Broj radnika nije između 1 i 100
+OG-00383,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Gradilište,Upisana kategorija ne odgovara naslovu i opisu
+OG-00548,NEISPRAVAN_TELEFON,GREŠKA,employer_phone,0000000000,Telefon nije u ispravnom srpskom formatu
+OG-00397,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,BEOGRAD,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00764,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Sezonski poslovi,Upisana kategorija ne odgovara naslovu i opisu
+OG-00082,DATUM_U_PROSLOSTI,GREŠKA,starts_at,2026-12-11 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00914,PRAZNO_OBAVEZNO_POLJE,GREŠKA,employer_phone,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00885,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Magacin i inventar,Upisana kategorija ne odgovara naslovu i opisu
+OG-00809,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Selidbe,Upisana kategorija ne odgovara naslovu i opisu
+OG-00304,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,65 din,Satnica ispod 300 ili iznad 3000 din
+OG-00729,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Sezonski poslovi,Upisana kategorija ne odgovara naslovu i opisu
+OG-00280,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Magacin i inventar,Upisana kategorija ne odgovara naslovu i opisu
+OG-00488,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00695,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,48,Trajanje nije između 1 i 16 sati
+OG-00616,NEPOZNAT_TIP_PLACANJA,GREŠKA,pay_type,dogovor,Tip plaćanja nije 'po satu' ni 'fiksno'
+OG-00701,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Selidbe,Upisana kategorija ne odgovara naslovu i opisu
+OG-00818,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00466,PRAZNO_OBAVEZNO_POLJE,GREŠKA,title,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00303,NEISPRAVAN_DATUM,GREŠKA,starts_at,sutra ujutru,Datum početka ne može da se pročita
+OG-00034,PRAZNO_OBAVEZNO_POLJE,GREŠKA,title,,"Obavezno polje je prazno (naslov, telefon, opština, datum, iznos, tip plaćanja)"
+OG-00413,NEPOZNATA_OPSTINA,GREŠKA,municipality,Kragujevac,Opština nije u šifarniku
+OG-00609,NEPOZNATA_OPSTINA,GREŠKA,municipality,Niš,Opština nije u šifarniku
+OG-00674,NEISPRAVAN_TELEFON,GREŠKA,employer_phone,060 12,Telefon nije u ispravnom srpskom formatu
+OG-00167,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00049,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Ketering i događaji,Upisana kategorija ne odgovara naslovu i opisu
+OG-00347,KATEGORIJA_NE_ODGOVARA_OPISU,UPOZORENJE,category,Sezonski poslovi,Upisana kategorija ne odgovara naslovu i opisu
+OG-00099,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,Bgd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00933,DATUM_U_PROSLOSTI,GREŠKA,starts_at,03.12.2026 08:00,Posao počinje pre datuma provere (oglas je istekao)
+OG-00877,NEDOSTAJE_KATEGORIJA,UPOZORENJE,category,,Kategorija prazna - alat predlaže kategoriju
+OG-00698,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,0,Iznos je 0 ili negativan
+OG-00081,NEREALNA_SATNICA,GREŠKA,pay_amount_rsd,80,Satnica ispod 300 ili iznad 3000 din
+OG-00228,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,Bgd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00887,NEISPRAVNO_TRAJANJE,GREŠKA,duration_hours,0,Trajanje nije između 1 i 16 sati
+OG-00907,SAMO_GRAD_BEZ_OPSTINE,UPOZORENJE,municipality,Beograd,"Upisan samo grad (npr. 'Bgd'), opština nepoznata"
+OG-00554,NEGATIVAN_ILI_NULA_IZNOS,GREŠKA,pay_amount_rsd,0,Iznos je 0 ili negativan
+OG-00696,DATUM_U_PROSLOSTI,GREŠKA,starts_at,02.12.2026 08:00,Posao počinje pre datuma provere (oglas je istekao)

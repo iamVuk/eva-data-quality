@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+izvestaj/eva_provere.db
+.venv/
