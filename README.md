@@ -1,5 +1,7 @@
 # Eva Data Quality
 
+Izveštaj online: https://iamvuk.github.io/eva-data-quality/izvestaj/izvestaj.html
+
 Mali Python alat koji **proverava i čisti oglase za poslove** pre nego što uđu u bazu platforme **Eva** (startap za jednokratne i povremene poslove u Beogradu: utovar, aerodrom, skela, konobarisanje, berba...).
 
 Alat standardizuje podatke, pronalazi duplikate i greške, predlaže kategoriju kada nedostaje i pravi izveštaj. Iste ključne provere urađene su i u **SQL-u**, a rezultat je proveren **testovima** i poređenjem sa namerno ubačenim greškama.
